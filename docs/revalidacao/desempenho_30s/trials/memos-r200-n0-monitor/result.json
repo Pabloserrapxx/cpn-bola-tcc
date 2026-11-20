@@ -1,0 +1,184 @@
+{
+  "app": "memos",
+  "mode": "monitor",
+  "target_rps": 200,
+  "duration_seconds": 30.0,
+  "workers": 16,
+  "summary": {
+    "requests": 6000,
+    "successes": 959,
+    "http_statuses": {
+      "200": 959,
+      "429": 5041
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 30.004555103,
+    "completed_rps": 199.9696372568474,
+    "successful_rps": 31.961813688219443,
+    "success_fraction": 0.15983333333333333,
+    "latency_ms": {
+      "count": 6000,
+      "mean": 3.4486568685,
+      "p50": 2.8607345,
+      "p95": 6.281757,
+      "p99": 14.002066,
+      "min": 1.721888,
+      "max": 34.106662
+    },
+    "successful_latency_ms": {
+      "count": 959,
+      "mean": 4.988148739311783,
+      "p50": 4.472398,
+      "p95": 7.747042,
+      "p99": 15.400029,
+      "min": 2.739166,
+      "max": 34.106662
+    },
+    "service_ms": {
+      "count": 6000,
+      "mean": 3.2786113005,
+      "p50": 2.7249214999999998,
+      "p95": 6.010011,
+      "p99": 13.491171,
+      "min": 1.629269,
+      "max": 33.971713
+    },
+    "client_queue_ms": {
+      "count": 6000,
+      "mean": 0.170045568,
+      "p50": 0.137718,
+      "p95": 0.231062,
+      "p99": 0.749641,
+      "min": 0.046383,
+      "max": 8.452359
+    }
+  },
+  "warmup": {
+    "requests": 30,
+    "successes": 30,
+    "http_statuses": {
+      "200": 30
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 3.0,
+    "completed_rps": 10.0,
+    "successful_rps": 10.0,
+    "success_fraction": 1.0,
+    "latency_ms": {
+      "count": 30,
+      "mean": 6.4432996,
+      "p50": 6.356331,
+      "p95": 9.843587,
+      "p99": 10.356352,
+      "min": 3.608216,
+      "max": 10.356352
+    },
+    "successful_latency_ms": {
+      "count": 30,
+      "mean": 6.4432996,
+      "p50": 6.356331,
+      "p95": 9.843587,
+      "p99": 10.356352,
+      "min": 3.608216,
+      "max": 10.356352
+    },
+    "service_ms": {
+      "count": 30,
+      "mean": 6.267840633333333,
+      "p50": 6.1697805,
+      "p95": 9.668492,
+      "p99": 10.109204,
+      "min": 3.489813,
+      "max": 10.109204
+    },
+    "client_queue_ms": {
+      "count": 30,
+      "mean": 0.17545896666666666,
+      "p50": 0.17066150000000002,
+      "p95": 0.29592,
+      "p99": 0.309041,
+      "min": 0.116758,
+      "max": 0.309041
+    }
+  },
+  "resources": {
+    "api": {
+      "cpu_seconds": 2.82,
+      "cpu_percent_one_core": 9.391173150895797,
+      "rss_start_bytes": 34500608,
+      "rss_end_bytes": 43900928,
+      "sampled_peak_rss_bytes": 44011520,
+      "samples": 300
+    },
+    "proxy": {
+      "cpu_seconds": 14.83,
+      "cpu_percent_one_core": 49.3869141233279,
+      "rss_start_bytes": 77262848,
+      "rss_end_bytes": 82083840,
+      "sampled_peak_rss_bytes": 82083840,
+      "samples": 300
+    }
+  },
+  "internal": {
+    "observed": 6000,
+    "expected_http_responses": 6000,
+    "complete": true,
+    "classifications": {
+      "fired": 959,
+      "outside_model": 5041
+    },
+    "replay_ms": {
+      "count": 6000,
+      "mean": 0.15195618933333332,
+      "p50": 0.070894,
+      "p95": 0.609583,
+      "p99": 0.868663,
+      "min": 0.031815,
+      "max": 2.161752
+    },
+    "fired_replay_ms": {
+      "count": 959,
+      "mean": 0.564271669447341,
+      "p50": 0.521921,
+      "p95": 0.899357,
+      "p99": 1.158879,
+      "min": 0.288733,
+      "max": 2.161752
+    },
+    "monitor_ms": {
+      "count": 6000,
+      "mean": 0.22738182716666666,
+      "p50": 0.1426195,
+      "p95": 0.711316,
+      "p99": 1.000245,
+      "min": 0.058957,
+      "max": 2.277591
+    }
+  },
+  "final_state": {
+    "sessions": 1,
+    "tokens": 2,
+    "counts": {
+      "events": 6032,
+      "fired": 990,
+      "divergent": 0,
+      "outside_model": 5042,
+      "not_processed": 0,
+      "capture_error": 0,
+      "transport_error": 0,
+      "expired_sessions": 0
+    }
+  },
+  "application": {
+    "host_pid": 166775,
+    "image_id": "sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94",
+    "image_reference": "golang@sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94",
+    "memos_commit": "ee5f617ea815ea079a41dde2f53193250a22c36a",
+    "app_version": "0.16.0",
+    "mode": "dev"
+  },
+  "repetition": 0,
+  "order_index": 1
+}

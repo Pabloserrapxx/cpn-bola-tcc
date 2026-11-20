@@ -1,0 +1,135 @@
+{
+  "app": "juice",
+  "mode": "proxy",
+  "target_rps": 10,
+  "duration_seconds": 30.0,
+  "workers": 16,
+  "summary": {
+    "requests": 300,
+    "successes": 300,
+    "http_statuses": {
+      "200": 300
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 30.0,
+    "completed_rps": 10.0,
+    "successful_rps": 10.0,
+    "success_fraction": 1.0,
+    "latency_ms": {
+      "count": 300,
+      "mean": 24.883021263333333,
+      "p50": 25.1966465,
+      "p95": 29.056362,
+      "p99": 35.818108,
+      "min": 11.460984,
+      "max": 48.071096
+    },
+    "successful_latency_ms": {
+      "count": 300,
+      "mean": 24.883021263333333,
+      "p50": 25.1966465,
+      "p95": 29.056362,
+      "p99": 35.818108,
+      "min": 11.460984,
+      "max": 48.071096
+    },
+    "service_ms": {
+      "count": 300,
+      "mean": 24.659601863333332,
+      "p50": 24.962924,
+      "p95": 28.843823,
+      "p99": 35.069836,
+      "min": 11.313699,
+      "max": 47.930424
+    },
+    "client_queue_ms": {
+      "count": 300,
+      "mean": 0.2234194,
+      "p50": 0.20795049999999998,
+      "p95": 0.288202,
+      "p99": 0.409369,
+      "min": 0.122213,
+      "max": 2.222431
+    }
+  },
+  "warmup": {
+    "requests": 30,
+    "successes": 30,
+    "http_statuses": {
+      "200": 30
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 3.0,
+    "completed_rps": 10.0,
+    "successful_rps": 10.0,
+    "success_fraction": 1.0,
+    "latency_ms": {
+      "count": 30,
+      "mean": 26.239230199999998,
+      "p50": 27.448053,
+      "p95": 29.875435,
+      "p99": 31.316625,
+      "min": 15.745194,
+      "max": 31.316625
+    },
+    "successful_latency_ms": {
+      "count": 30,
+      "mean": 26.239230199999998,
+      "p50": 27.448053,
+      "p95": 29.875435,
+      "p99": 31.316625,
+      "min": 15.745194,
+      "max": 31.316625
+    },
+    "service_ms": {
+      "count": 30,
+      "mean": 26.032935366666667,
+      "p50": 27.257781,
+      "p95": 29.629692,
+      "p99": 31.140506,
+      "min": 15.560143,
+      "max": 31.140506
+    },
+    "client_queue_ms": {
+      "count": 30,
+      "mean": 0.20629483333333334,
+      "p50": 0.19894,
+      "p95": 0.27162,
+      "p99": 0.291669,
+      "min": 0.139009,
+      "max": 0.291669
+    }
+  },
+  "resources": {
+    "api": {
+      "cpu_seconds": 7.4799999999999995,
+      "cpu_percent_one_core": 24.929967743644998,
+      "rss_start_bytes": 232464384,
+      "rss_end_bytes": 273387520,
+      "sampled_peak_rss_bytes": 273387520,
+      "samples": 300
+    },
+    "proxy": {
+      "cpu_seconds": 1.02,
+      "cpu_percent_one_core": 3.3995410559515906,
+      "rss_start_bytes": 73998336,
+      "rss_end_bytes": 74469376,
+      "sampled_peak_rss_bytes": 74469376,
+      "samples": 300
+    }
+  },
+  "internal": null,
+  "final_state": null,
+  "application": {
+    "host_pid": 88210,
+    "image_id": "sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+    "image_reference": "bkimminich/juice-shop@sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+    "memos_commit": null,
+    "app_version": "14.1.1",
+    "mode": "default"
+  },
+  "repetition": 5,
+  "order_index": 1
+}

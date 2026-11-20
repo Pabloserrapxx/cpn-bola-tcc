@@ -1,0 +1,182 @@
+{
+  "app": "juice",
+  "mode": "monitor",
+  "target_rps": 100,
+  "duration_seconds": 30.0,
+  "workers": 16,
+  "summary": {
+    "requests": 3000,
+    "successes": 3000,
+    "http_statuses": {
+      "200": 3000
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 30.00256681,
+    "completed_rps": 99.9914446986611,
+    "successful_rps": 99.9914446986611,
+    "success_fraction": 1.0,
+    "latency_ms": {
+      "count": 3000,
+      "mean": 115.27366884033333,
+      "p50": 12.834586,
+      "p95": 520.344898,
+      "p99": 628.613997,
+      "min": 9.597383,
+      "max": 673.008217
+    },
+    "successful_latency_ms": {
+      "count": 3000,
+      "mean": 115.27366884033333,
+      "p50": 12.834586,
+      "p95": 520.344898,
+      "p99": 628.613997,
+      "min": 9.597383,
+      "max": 673.008217
+    },
+    "service_ms": {
+      "count": 3000,
+      "mean": 55.052307447333334,
+      "p50": 12.7323805,
+      "p95": 176.583675,
+      "p99": 285.030426,
+      "min": 9.362313,
+      "max": 421.488071
+    },
+    "client_queue_ms": {
+      "count": 3000,
+      "mean": 60.221361393,
+      "p50": 0.1045435,
+      "p95": 368.508841,
+      "p99": 405.766767,
+      "min": 0.041064,
+      "max": 419.807022
+    }
+  },
+  "warmup": {
+    "requests": 30,
+    "successes": 30,
+    "http_statuses": {
+      "200": 30
+    },
+    "transport_errors": 0,
+    "invalid_bodies": 0,
+    "elapsed_seconds": 3.0,
+    "completed_rps": 10.0,
+    "successful_rps": 10.0,
+    "success_fraction": 1.0,
+    "latency_ms": {
+      "count": 30,
+      "mean": 29.165954566666667,
+      "p50": 29.265811499999998,
+      "p95": 32.353523,
+      "p99": 32.870512,
+      "min": 21.890277,
+      "max": 32.870512
+    },
+    "successful_latency_ms": {
+      "count": 30,
+      "mean": 29.165954566666667,
+      "p50": 29.265811499999998,
+      "p95": 32.353523,
+      "p99": 32.870512,
+      "min": 21.890277,
+      "max": 32.870512
+    },
+    "service_ms": {
+      "count": 30,
+      "mean": 28.890625433333334,
+      "p50": 28.996688,
+      "p95": 32.119115,
+      "p99": 32.65265,
+      "min": 21.769032,
+      "max": 32.65265
+    },
+    "client_queue_ms": {
+      "count": 30,
+      "mean": 0.2753291333333333,
+      "p50": 0.284773,
+      "p95": 0.356475,
+      "p99": 0.361558,
+      "min": 0.121245,
+      "max": 0.361558
+    }
+  },
+  "resources": {
+    "api": {
+      "cpu_seconds": 32.76,
+      "cpu_percent_one_core": 109.12756125942666,
+      "rss_start_bytes": 236728320,
+      "rss_end_bytes": 332128256,
+      "sampled_peak_rss_bytes": 610054144,
+      "samples": 301
+    },
+    "proxy": {
+      "cpu_seconds": 7.51,
+      "cpu_percent_one_core": 25.01672726063169,
+      "rss_start_bytes": 77516800,
+      "rss_end_bytes": 81043456,
+      "sampled_peak_rss_bytes": 81043456,
+      "samples": 301
+    }
+  },
+  "internal": {
+    "observed": 3000,
+    "expected_http_responses": 3000,
+    "complete": true,
+    "classifications": {
+      "fired": 3000
+    },
+    "replay_ms": {
+      "count": 3000,
+      "mean": 0.415927817,
+      "p50": 0.3833095,
+      "p95": 0.599455,
+      "p99": 0.674696,
+      "min": 0.242873,
+      "max": 0.971749
+    },
+    "fired_replay_ms": {
+      "count": 3000,
+      "mean": 0.415927817,
+      "p50": 0.3833095,
+      "p95": 0.599455,
+      "p99": 0.674696,
+      "min": 0.242873,
+      "max": 0.971749
+    },
+    "monitor_ms": {
+      "count": 3000,
+      "mean": 0.488196132,
+      "p50": 0.451528,
+      "p95": 0.694141,
+      "p99": 0.798699,
+      "min": 0.275953,
+      "max": 1.131166
+    }
+  },
+  "final_state": {
+    "sessions": 1,
+    "tokens": 2,
+    "counts": {
+      "events": 3031,
+      "fired": 3031,
+      "divergent": 0,
+      "outside_model": 0,
+      "not_processed": 0,
+      "capture_error": 0,
+      "transport_error": 0,
+      "expired_sessions": 0
+    }
+  },
+  "application": {
+    "host_pid": 121595,
+    "image_id": "sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+    "image_reference": "bkimminich/juice-shop@sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+    "memos_commit": null,
+    "app_version": "14.1.1",
+    "mode": "default"
+  },
+  "repetition": 5,
+  "order_index": 2
+}

@@ -1,0 +1,60 @@
+{
+  "base_commit": "77458ebba3a14a8b2f116af2320659f04aee8f61",
+  "base_tag": "tcc-base-experimental-2026-11-20",
+  "base_files_verified": {
+    "cpn_analysis.py": "4778309099bfb1d2121b4dcc9357e988c1fc62525bca2971a098c27b413d3e3a",
+    "cpn_bola.py": "786ced6ff7ccf016ab941dd09797e0838df92b49997957514a9017c1d2ca7b8b",
+    "cpn_cli.py": "813c74bc3f066d5d0200be133c04c2b7536c7c659627a1c9c3a13a8c2b7508a7",
+    "cpn_detection.py": "acfcc88251b0c59d3caf4e80f1efc32aa109b4a1b2d1dc997a342fa55de6f5d6",
+    "cpn_export.py": "4e3a215f7c9ceed2b96e93fa7da4ab7311156374f75bafada3440bbcdc0f1346",
+    "cpn_incremental.py": "5547950dacc2a0319b80579ef2db1f29897ace53f38efa92058d93ee75d32aeb",
+    "cpn_logs.py": "7fc9080946e8e4b2bc32eeed5e1ead6ab5fe74a796e107ae21798de57841e6ea",
+    "cpn_openapi.py": "16addc62f3810a228d47b89ec955da6e232f17485bf2870ad2f9047ce0c90298",
+    "cpn_performance.py": "af85aa307556f5967707e6a8fdc5163dffabab02d7d15b121b2b9cb36d73628e",
+    "cpn_runtime.py": "5363c68122c7a85bbd5f74f7cc10a8c6edc9d8da104ce973a875e4cc39b760c2",
+    "cpn_snakes.py": "be8e2a98de5d7aa8297d63f1633f5268ea9e61b72793f575178fe616b5032690",
+    "requirements.lock.txt": "d00fd8cef9c1e0fbd691d2e2477422bf7bf90607ef81170bea79a2cc6d6f924c",
+    "requirements.runtime.lock.txt": "6a95b158ea12465b042cb06ae96f5fa51bfb8e30ed55d92f3f0eebb76191e8f5",
+    "runtime/mitmproxy_addon.py": "d0ba783f38d8c76a7caf5a566cea09c9323d98722f876b2ba67586dcb6e0728a",
+    "scripts/benchmark_runtime.py": "e8eaef3f76de7f5a90e5d82880f8472d8fe77d3c50832d212182d1540e247afa",
+    "scripts/check_incremental.py": "eb92a34e651f4df16c0085af3d7d1ca08d3367b9581416e5adccf726a907e346",
+    "scripts/compare_links2cpn.py": "e623c0986ba04bb22201b28126d4928b33fa82abf4ee5196099082a3ac7ac252",
+    "scripts/comparison_fixtures.py": "3e29b0955b0e7bb0f19fd8a476c36e8a2a9de33753f5d2798b677f8825937af7",
+    "scripts/evaluate_real_detection.py": "eecef2de709ac04360324b3932dab7e90ee786b470a48af212170b8472e99380",
+    "scripts/feed_events.py": "f51d83f837a824f15933724517502f64caa73aecb3c9b8ee00f609b3dc25d7dc",
+    "scripts/links2cpn_worker.py": "0d19c6786b42a2855c6e566e3c8a545d601566b0ca62ace427b12c9331b42391",
+    "scripts/real_apps.py": "e9b03d0d73b0e079ff08e756aaf06e6dc6aef52e0af6d837b821457e71bb492d",
+    "scripts/run_proxy.py": "2d1cf799fdf900f26f65b22c53935e288d30cb2f15dcfdd56e8e2d88f15dfdfa"
+  },
+  "evidence_tools_sha256": {
+    "scripts/audit_detection_records.py": "51c62f07ff390a3a5689ad966c743190f61ac3d70ed5a3c9a76888701cb36e14",
+    "scripts/audit_performance_records.py": "c3bdbf9559ebf05d4e8acd21e8b0d943bc45220e5ecfe9cb77789e1e4ccfb440",
+    "scripts/benchmark_30s.py": "788b69999e68347f48bc53f5444f0b0eda9349fb3742f908c5ea64cc2dc7f706",
+    "scripts/check_live_owner_capture.py": "fa01a2cbed89d8b385b3e5e0eff5beec1fc937111fbb55106a62b7d853ed781d",
+    "scripts/collect_benchmark_decisions.py": "6cf627960c87ceafbdee9bdb9bb6b62c85b8655fb438290d659a4664f7bf9a42",
+    "scripts/revalidate_archived_logs.py": "77ac4f75aeb186a2abec21f9f71b21fec7c4285b969f558fa02fdf5da13a2c08"
+  },
+  "links2cpn": {
+    "commit": "d6092c3d85adaf96a0e83a90a3bd2d287cd51325",
+    "python": "3.9.25",
+    "requirements_sha256": "460b21afec4ba5518513a1eb31ab7c2427d3a2093f04581e56ae48c6da2506d6",
+    "verified_requirements": 51
+  },
+  "python": "3.12.3",
+  "mitmproxy": "12.3.0",
+  "applications": {
+    "juice": {
+      "app_version": "14.1.1",
+      "mode": "default",
+      "image_reference": "bkimminich/juice-shop@sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+      "memos_commit": null
+    },
+    "memos": {
+      "app_version": "0.16.0",
+      "mode": "dev",
+      "image_reference": "golang@sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94",
+      "memos_commit": "ee5f617ea815ea079a41dde2f53193250a22c36a"
+    }
+  },
+  "memos_binary_sha256": "86886f6d5058eee5bb3c4d05b9663307cf09a40a12941cc67cd3157344b23513"
+}

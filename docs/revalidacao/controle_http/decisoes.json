@@ -1,0 +1,232 @@
+{
+  "cases": {
+    "juice": {
+      "model": "juice.openapi.json",
+      "model_sha256": "026349730363f86eca6be9e1d31b5f61c7c0312fb050de763c58a3a332bcf495",
+      "input": "juice.jsonl",
+      "input_sha256": "90ce2d29bcd56828e8986689699933b1e4da24de116b7ddc3742c5ae4b3038cf",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880"
+        },
+        {
+          "record": 2,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880"
+        },
+        {
+          "record": 3,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880"
+        },
+        {
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880"
+        }
+      ],
+      "targets": [
+        {
+          "case_id": "juice-0",
+          "object_id": 6,
+          "expected_bola": false,
+          "scenario": "juice_own",
+          "record": 2,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880",
+          "http_status": 200,
+          "body_valid": true
+        },
+        {
+          "case_id": "juice-1",
+          "object_id": 6,
+          "expected_bola": false,
+          "scenario": "juice_own",
+          "record": 3,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880",
+          "http_status": 200,
+          "body_valid": true
+        },
+        {
+          "case_id": "juice-2",
+          "object_id": 6,
+          "expected_bola": false,
+          "scenario": "juice_own",
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "68464f95afea0778980f1034b73316bc0e212426d8c25744bee2aa5fabbcd880",
+          "http_status": 200,
+          "body_valid": true
+        }
+      ],
+      "application": {
+        "host_pid": 98355,
+        "image_id": "sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+        "image_reference": "bkimminich/juice-shop@sha256:b3449813580486f9f1087fba1c08f730df500a53abc394f61653cf716d467513",
+        "memos_commit": null,
+        "app_version": "14.1.1",
+        "mode": "default"
+      },
+      "metrics": {
+        "total": 3,
+        "attacks": 0,
+        "legitimate": 3,
+        "classified": 3,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "TN": 3,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": null
+      }
+    },
+    "memos": {
+      "model": "memos.openapi.json",
+      "model_sha256": "c5cf8a9fb55825bca3cb112795c533ff132d5ae3ee1b021b5cf0eda19202a0c2",
+      "input": "memos.jsonl",
+      "input_sha256": "a02de0939f71ba71ff366bdb4457946266377404a280c8cb9f985588201a352e",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "249f2d0609291eee1256c06a06ada32fd7d8c961033d7717bba3fbbb92b3af35"
+        },
+        {
+          "record": 2,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3"
+        },
+        {
+          "record": 3,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3"
+        },
+        {
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3"
+        },
+        {
+          "record": 5,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3"
+        }
+      ],
+      "targets": [
+        {
+          "case_id": "memos-0",
+          "object_id": 1,
+          "expected_bola": false,
+          "scenario": "memos_own",
+          "record": 3,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3",
+          "http_status": 200,
+          "body_valid": true
+        },
+        {
+          "case_id": "memos-1",
+          "object_id": 1,
+          "expected_bola": false,
+          "scenario": "memos_own",
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3",
+          "http_status": 200,
+          "body_valid": true
+        },
+        {
+          "case_id": "memos-2",
+          "object_id": 1,
+          "expected_bola": false,
+          "scenario": "memos_own",
+          "record": 5,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "a63f40f96460d2e4096fc48157959ac2956064279bad3a62589468c4414eabf3",
+          "http_status": 200,
+          "body_valid": true
+        }
+      ],
+      "application": {
+        "host_pid": 98894,
+        "image_id": "sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94",
+        "image_reference": "golang@sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94",
+        "memos_commit": "ee5f617ea815ea079a41dde2f53193250a22c36a",
+        "app_version": "0.16.0",
+        "mode": "dev"
+      },
+      "metrics": {
+        "total": 3,
+        "attacks": 0,
+        "legitimate": 3,
+        "classified": 3,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "TN": 3,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": null
+      }
+    }
+  },
+  "scope": "Controle positivo de funcionamento com operações legítimas sobre objetos próprios. A amostra só contém negativos para BOLA.",
+  "gabarito_sha256": "471cf747eb7a8005fa5feeac10496891819dd7dd6829c3f21634ff194b42bede"
+}

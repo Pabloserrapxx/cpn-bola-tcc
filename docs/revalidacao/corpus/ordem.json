@@ -1,0 +1,48 @@
+{
+  "model_sha256": "a9f73b036a5140774833506f7f9f8b179f3c1dc96406a0e8f0a33806218104f0",
+  "logs_sha256": "dc939d0cbe8759d5a15246f275104a73c3402fa18c854bd63c65ec988aaad81c",
+  "trace": "legitimo",
+  "scope": "Entrega em ordem imposta de dois eventos legítimos já registrados.",
+  "observations": {
+    "producao_antes": [
+      {
+        "source_record": 1,
+        "record": 1,
+        "status": "fired",
+        "fired": true,
+        "kind": null,
+        "predicted_bola": false,
+        "state_sha256": "6db8e4e97b0f81758ff9ee2203c5b7a34f2add3aed7e901ab697f31e57078aff"
+      },
+      {
+        "source_record": 2,
+        "record": 2,
+        "status": "fired",
+        "fired": true,
+        "kind": null,
+        "predicted_bola": false,
+        "state_sha256": "6db8e4e97b0f81758ff9ee2203c5b7a34f2add3aed7e901ab697f31e57078aff"
+      }
+    ],
+    "consulta_antes": [
+      {
+        "source_record": 2,
+        "record": 1,
+        "status": "divergent",
+        "fired": false,
+        "kind": "DIVERGENCIA_FLUXO_CONTROLE",
+        "predicted_bola": true,
+        "state_sha256": "6e8898eba1604ad07596d2f284c3ecba449b63b96e67fe18636e85860e276380"
+      },
+      {
+        "source_record": 1,
+        "record": 2,
+        "status": "fired",
+        "fired": true,
+        "kind": null,
+        "predicted_bola": false,
+        "state_sha256": "6db8e4e97b0f81758ff9ee2203c5b7a34f2add3aed7e901ab697f31e57078aff"
+      }
+    ]
+  }
+}

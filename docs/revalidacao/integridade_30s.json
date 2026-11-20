@@ -1,0 +1,962 @@
+{
+  "trials": 144,
+  "requests": 388800,
+  "http_statuses": {
+    "200": 251582,
+    "502": 1,
+    "None": 10,
+    "429": 137207
+  },
+  "transport_errors": 10,
+  "invalid_bodies": 0,
+  "successes": 251582,
+  "summaries_reproduced": true,
+  "runtime_integrity": false,
+  "trials_failing_runtime_integrity": [
+    "juice-r50-n0-monitor"
+  ],
+  "report_sha256": "01816f37355e3338b64a7c62859136f27ea8866185a21e9eab2e3391bb0711e2",
+  "files_sha256": {
+    "trials/juice-r10-n0-proxy/samples.jsonl": "7da63ef9bd5eb837276b57d79edf9eb4b01eaacdf71c2ca579cffbb71e5922bf",
+    "trials/juice-r10-n0-proxy/resources.json": "ab6aaa6666d5d99535a6b45dd999981df607f7811c0688c2f99b3f2cc9753c0e",
+    "trials/juice-r10-n0-proxy/result.json": "c14d6323f355ae7e77931b9de73f143afb4752a9ea76fed299d98f35ae3de273",
+    "trials/juice-r10-n0-direct/samples.jsonl": "3c357abb54f237f2a417a9d21a312826d5f0c8bc7c2e89f8ad307cc2b7da5902",
+    "trials/juice-r10-n0-direct/resources.json": "77cebc29d29fcee33dca6454468bce8f9dce6248497ba1ca3a19fbffe8bd3651",
+    "trials/juice-r10-n0-direct/result.json": "10b11fd485ee18f40de4a811b7b70ccf2c34fab02bfe50e6835025e309e1a64d",
+    "trials/juice-r10-n0-monitor/samples.jsonl": "395237600d4477159b48e4d80febc37fe5d71ac935f384125f94625cde9e860b",
+    "trials/juice-r10-n0-monitor/resources.json": "f070367d987eec716b3a7c603eff8b487e3cfce676e6e3fcec7af584615b5ca0",
+    "trials/juice-r10-n0-monitor/result.json": "a4056d61b4c3b2ab7630ceb05a7ae83cc7f39caedda2c4f1f4bf9cfa569ebb59",
+    "trials/juice-r10-n1-direct/samples.jsonl": "2116e9080c6156c2d67fbd8f9ed05a9070f71bdf69d516f7a6e0235fc26b35ab",
+    "trials/juice-r10-n1-direct/resources.json": "10ba1f23138e034864a0f9769a38080ec5d97e7963171a4aaeb6d2f9fd41b76d",
+    "trials/juice-r10-n1-direct/result.json": "f5a791eff208e8cc4d9778754c94f88dec1937b3dbd39e5653a1bb302b9f0c86",
+    "trials/juice-r10-n1-monitor/samples.jsonl": "48d9c3ed6301b538bfccbf59d80359552c906e85608174badac30c9be968b3c5",
+    "trials/juice-r10-n1-monitor/resources.json": "fc0925bc059d3e346a02e97ef9c8dad8f2f00eabb70a85d393a6e6f0a121ed95",
+    "trials/juice-r10-n1-monitor/result.json": "30043e105b14379c8c63b22b96dfd6eed1ad00915855b215bf0846add1a915b3",
+    "trials/juice-r10-n1-proxy/samples.jsonl": "031ff160c9e4e7db522091123b890582b3a9b6d03b36ef8416b04fb2db3c0842",
+    "trials/juice-r10-n1-proxy/resources.json": "9873264942cb8d37cc0a2d11c671ebd0f6d4dffb6958684f01b8b12f9a37dc95",
+    "trials/juice-r10-n1-proxy/result.json": "4808f2ab145fc7fff295644405b91dae24e2e4a80ba20b47a3905132d49a81ae",
+    "trials/juice-r10-n2-monitor/samples.jsonl": "8f736b7e9a118f558af84e79430afe6a01ea3433e71547c5d051e5d57274de26",
+    "trials/juice-r10-n2-monitor/resources.json": "10aec3f0692145e8577c786c64b2c75733ea227f927ee6f41c8b782ada4c879b",
+    "trials/juice-r10-n2-monitor/result.json": "228b70059faf45bfd803b19c3b595210369ca93703fb79ebbb0f35694682aace",
+    "trials/juice-r10-n2-proxy/samples.jsonl": "01943f91a6a3e6d1300e8c72d74e0d94dcbc6d499198ac92f1c1ad5a34fbb202",
+    "trials/juice-r10-n2-proxy/resources.json": "83998003ff23edf15640892d4b2ad8bd365998adb67299b354df3259d528d455",
+    "trials/juice-r10-n2-proxy/result.json": "a14bca1e357dcf6dff83a3fbb0a26124cb264bf7e611a2135b69ec904adaa523",
+    "trials/juice-r10-n2-direct/samples.jsonl": "8ed894be831c6eb920b13bba4e5cd04eb6e984f1730f221ed4341c50619cea9a",
+    "trials/juice-r10-n2-direct/resources.json": "c5ae859542b715298667742e3be569d2cb7400f1ba706d4c0cd32fa5575ac5b0",
+    "trials/juice-r10-n2-direct/result.json": "830e1e00cc965774746d38d0c2a0ffa9db631c1aa90792ba4bbd7a006d37414a",
+    "trials/juice-r10-n3-proxy/samples.jsonl": "a4ede1c180033a7762017e6306685b14f23808ddeac30188908716afce92291b",
+    "trials/juice-r10-n3-proxy/resources.json": "d2fdd4cb398aa04b58b2e8346eb55f6134e6a2ef2eb7c3cc0c89b6fcdc23b34d",
+    "trials/juice-r10-n3-proxy/result.json": "01f16cb40e6abf6e283e7653f80bc0e8ea598d02d6eb969d604a495993e6fef5",
+    "trials/juice-r10-n3-direct/samples.jsonl": "010f48fd10228600d76354924cb10a90fbc4e68ed5d0f39a29292256e2238a60",
+    "trials/juice-r10-n3-direct/resources.json": "336ac471cd5c11d930f284dc24f874f694d1c1bab12fe88f7df4416659170463",
+    "trials/juice-r10-n3-direct/result.json": "3c9cbdc4d78485ca08c91116bbf8740f9c809bd7c0f6b635be03971e97f4f13c",
+    "trials/juice-r10-n3-monitor/samples.jsonl": "1d85ed0aa2b45ce15cb81749e10a96c5d5239032be099563b438eae47985a3e6",
+    "trials/juice-r10-n3-monitor/resources.json": "3cd2cdc51eefc3ac4e0862c5d2378c2a8bbdbd673840a852da5cc28bff5a9bfc",
+    "trials/juice-r10-n3-monitor/result.json": "df96e6635c3fbdd767deac217a17fdcaf2ac0916826213ed3360d17742234345",
+    "trials/juice-r10-n4-direct/samples.jsonl": "061444f0a5dd423daaf8d2f8395fb2e2016ae43f59551ed9e3c7336a1a89ba40",
+    "trials/juice-r10-n4-direct/resources.json": "7f0967a7dfc119d6e33cee413274327e5169bae0da60f227af14ff53272575e9",
+    "trials/juice-r10-n4-direct/result.json": "da6f333af2c0a598dab5c02ef627cc657e0434fdd4b7b5de4c8634d14e43d1e9",
+    "trials/juice-r10-n4-monitor/samples.jsonl": "6598dd96fd8ce2a582c6fcfc7d4c2b4841c087d29c912b37aaaa24e1a134380a",
+    "trials/juice-r10-n4-monitor/resources.json": "f5c9fa15db6f703a2d0a4a8b90658da5e7c2c8081e93287eebc1baec1ff7470a",
+    "trials/juice-r10-n4-monitor/result.json": "bbb6940912a469abf6fa3045330a3f64f850ef39db7b585c5e5c02d973711965",
+    "trials/juice-r10-n4-proxy/samples.jsonl": "bd13c3b592a30926bafd4ba2df03465a1509e0ca0e35dc7111a7f2e216fec2d6",
+    "trials/juice-r10-n4-proxy/resources.json": "1dbdb52a7bc60e13387d4812cb565039ec31aab6b594e17596d9d1bbee8a9d16",
+    "trials/juice-r10-n4-proxy/result.json": "fce3efdbc0afdff197612f9a30795299ba9c274f3db09e9131f91795ffb8d541",
+    "trials/juice-r10-n5-monitor/samples.jsonl": "7eaf60ddecc2c1ab97ee2a20d8fb79e7ea82103ad579451712a3642d439b6f3e",
+    "trials/juice-r10-n5-monitor/resources.json": "3a1a6b0f6caea0db4cab044bb78a38c56d52670379d101a35dc42fcf54cb6e5c",
+    "trials/juice-r10-n5-monitor/result.json": "e287bc1a9115e54e6a17488abe2da7366ee5886b323d36139a27d32abbb8bf1f",
+    "trials/juice-r10-n5-proxy/samples.jsonl": "d9a897310f3939b876afe068dec85638e790e98226b7f669e0514a7b6d76d327",
+    "trials/juice-r10-n5-proxy/resources.json": "abbe12f4e4f547c37e78c3af24c9b05296bf4e769616dc7a5fcb42f335783132",
+    "trials/juice-r10-n5-proxy/result.json": "c023bb1e9ee94d1af90885ba3769ce9f5b4fff1b0dfe8ad3a04ce18e3f4eb272",
+    "trials/juice-r10-n5-direct/samples.jsonl": "bb15aafe4c4d2c0f3573281c2277b7e0ad73bbd0bed89b7c9c62ccf67c4be084",
+    "trials/juice-r10-n5-direct/resources.json": "3ba02d2d92f361f24c962e6f7fb5aae95b5a4c7e30475faae986aaefcea0243a",
+    "trials/juice-r10-n5-direct/result.json": "5a47b16a42616ce7134c4424bb507520866d91fa5fd5f27b2cc3340acf7cb66b",
+    "trials/juice-r50-n0-monitor/samples.jsonl": "c0f920ba733b9b31ddadbec861073f573749968bd5c2520858309a5ea3ddc8d7",
+    "trials/juice-r50-n0-monitor/resources.json": "dacf0698d88fcef1d0d5e8f540edd9bedcfd8f62083668972f3f3e7f1abe7e02",
+    "trials/juice-r50-n0-monitor/result.json": "bd83f3574ac7f4bdeab0bc88491375b21d1b7dd49ffd0502bfe2054d627fe036",
+    "trials/juice-r50-n0-proxy/samples.jsonl": "cf56354d845a7bae0deee9ae03c8d139d482104d243a8ff8bca289b75e2b76e9",
+    "trials/juice-r50-n0-proxy/resources.json": "1b0f32331d382689e1c9bff66a900bdb3555ae93392b05fed0d2931abc77ae65",
+    "trials/juice-r50-n0-proxy/result.json": "da2425a77c9519eeb2c4ef6b278e5df88c7f9b1a6acd15b2942affe6a63cb044",
+    "trials/juice-r50-n0-direct/samples.jsonl": "6abdd8694f6f797114cb4855b80770401b9358cc96514f7bd4057fe7dc785c40",
+    "trials/juice-r50-n0-direct/resources.json": "adf6ff87575be32f629832536f7d24fb314c908e2949d712815b4058100f87d0",
+    "trials/juice-r50-n0-direct/result.json": "9e853ac5b2ef5860f6c1da4cc9026b70b6338a899def05aadc391a6e9185f95b",
+    "trials/juice-r50-n1-proxy/samples.jsonl": "e1f8962d30fefa8e6c013a237b757008e1faf86e0f2cdd4fb014dcad3389eb96",
+    "trials/juice-r50-n1-proxy/resources.json": "71525242e3c98811cb371a2482e9d3f72d8a95f7fab235d5d27f4bff2877c9db",
+    "trials/juice-r50-n1-proxy/result.json": "74b0c96ccc45754496dfab25e5ef0dda78f9e405cd520b451d73bdfd5ca1a9f9",
+    "trials/juice-r50-n1-direct/samples.jsonl": "f456a61154c3a0eaebf1d378b333457aba9b0e56504a0744edcdda0c91091f9e",
+    "trials/juice-r50-n1-direct/resources.json": "97dcd55a4d18ebbd850b668873e8f5d890098c5c6d8e09510d9a00a931bdc8bf",
+    "trials/juice-r50-n1-direct/result.json": "3957e773ac23ea162a8a1080ab9e3c7b1b002ffd6126ff46807d2b3650e63730",
+    "trials/juice-r50-n1-monitor/samples.jsonl": "486f50eea6202e6907bf9a4cd83dae22f8bc2d77994901c36aabd86f1e3c03b7",
+    "trials/juice-r50-n1-monitor/resources.json": "d238ae5c9e2b20b9b45735172d64c5b916e3c84b73e1c01d9d18a826e6752e8a",
+    "trials/juice-r50-n1-monitor/result.json": "40f03abbb27b19b1dee01c809533378bf214e233dc9d2baab89c962be3eb21d4",
+    "trials/juice-r50-n2-direct/samples.jsonl": "c2eaef0bca303f22448db8b8b9e0d4051321bde2e760fa5c5d88e9db1c76c3f4",
+    "trials/juice-r50-n2-direct/resources.json": "f490e3c000f8e3793a49c2d9be934c0a1f84716d47197ca518d9e2afbeac6594",
+    "trials/juice-r50-n2-direct/result.json": "04b46f0f536830deb9737b068c21274c6a905c5a611100edbc9805d5994cbeb9",
+    "trials/juice-r50-n2-monitor/samples.jsonl": "715eb85a388f83eda11016c4881829438c8ec514c2fddb45e44193d33feb6ce6",
+    "trials/juice-r50-n2-monitor/resources.json": "48e7313ec8afbf308648ce9d454dea5bac50e8fd57691fef7f7455018f9b2749",
+    "trials/juice-r50-n2-monitor/result.json": "c78371cb2c922baffb48266ef23df48b9307fc1ecfd5bf921fbfabb59e6a5d2f",
+    "trials/juice-r50-n2-proxy/samples.jsonl": "74148ec56d1d1e2508228baffb567cecd6076610ab24fa84b12756ac9712cca1",
+    "trials/juice-r50-n2-proxy/resources.json": "fd473657d6aef7930de1c6410b1c665c0a2d0b25ccf455a0614846962c6d7b45",
+    "trials/juice-r50-n2-proxy/result.json": "1b91db123d35f2b95415ea9f138023bfa390b5b82481f05ce82b061fc5e6ed8f",
+    "trials/juice-r50-n3-monitor/samples.jsonl": "ebdf9a7260e3a9883cb43134a8a5cae92c8a126f00cd6707e61f07d5b9dee4ae",
+    "trials/juice-r50-n3-monitor/resources.json": "9495974cb754da6ad927f8c01e86f55fa5906fe5c7865c326f7380d58c292f5e",
+    "trials/juice-r50-n3-monitor/result.json": "8572d6332c1e9b0aa2702da9380d8c72923aec0a69588849b67de440209ee651",
+    "trials/juice-r50-n3-proxy/samples.jsonl": "b6d1fb8dee025649ad59aafbf607c6b8652fbf00ca7f3d370418cb7f00ec7e55",
+    "trials/juice-r50-n3-proxy/resources.json": "a3fac5165bc0851c869fd42d910a0608a01293dadc10919364aa1c08fa4b974f",
+    "trials/juice-r50-n3-proxy/result.json": "ed772c7943be802d755c2119fb4a9df6c4f6d9cb73fd3b425e1be8e7965d8c11",
+    "trials/juice-r50-n3-direct/samples.jsonl": "fc562d0b5613b19841a4eb2ccb069b3069213379bd83cf459c78b017ae1c9353",
+    "trials/juice-r50-n3-direct/resources.json": "6e50c0aed3dc3000f8129e421c2d8c702972c8b4ed6fec56260fc993044b6691",
+    "trials/juice-r50-n3-direct/result.json": "27dcc301768a33221fd1a4aa4bd6d3f4438a57d5d93f0e212ce0efbfe62b5146",
+    "trials/juice-r50-n4-proxy/samples.jsonl": "4fa490e0dd1d059462ea92b8f5f4590b0f312a419d13924bbcad6a4e9af12bd1",
+    "trials/juice-r50-n4-proxy/resources.json": "f49e0e05704181dd2b2923ad71e751fe637eb4169b27e6f1e4d6a1d8ff75504d",
+    "trials/juice-r50-n4-proxy/result.json": "e1f7bddff9b4e551475327ad94f61e6131955b97c25a394364dae89a762a0948",
+    "trials/juice-r50-n4-direct/samples.jsonl": "6fdad26e5dcb9f08af0a8bcd86dd817cb8b81fb32d6c68fc3ea98584f058a754",
+    "trials/juice-r50-n4-direct/resources.json": "0c27c73af5c2b1370fb07ad52600effc565062f7bbe7d47c40c4e7fc3d2dde9e",
+    "trials/juice-r50-n4-direct/result.json": "47bf023c5883dc38e1b8dd3c9112215e54ef3114ed87368ef6f68e22fdc70efb",
+    "trials/juice-r50-n4-monitor/samples.jsonl": "b810ec6e69fa9f3dd31fd1ff4bfb070948a81cd968c3c2125fcd600c22748c8d",
+    "trials/juice-r50-n4-monitor/resources.json": "712c8f8739b83a6cd7a461c80330409c200e8a3077e614623f9dbf90049d54fe",
+    "trials/juice-r50-n4-monitor/result.json": "2fc4524494d558aa7e8311e3a288ebb19a01da3b95b43084b1dc70bf11b1478b",
+    "trials/juice-r50-n5-direct/samples.jsonl": "7e6b47da09fa3847da069bc5c84f26832abf2f7e8cf81a4c3adde1c3ce2c1ddc",
+    "trials/juice-r50-n5-direct/resources.json": "2b2fb9fdfe99480b31747e5b13bb215dd67dd369a911f1dfbe703cf544f71cfc",
+    "trials/juice-r50-n5-direct/result.json": "c12adaa9e3abe588a1659c4de564670f48f582dc85aeb9213ab6ab9089b82158",
+    "trials/juice-r50-n5-monitor/samples.jsonl": "4307d4e2da74adf0ad06bdd88fa34bcac07e5894943be64a6efe5123db8ee715",
+    "trials/juice-r50-n5-monitor/resources.json": "bffb9e7eda71d85674996cd6fc225d6fd4bf56302a919c0b55e7a255f220a0a9",
+    "trials/juice-r50-n5-monitor/result.json": "8cf18ea9e155fa6c283d3d02fbb6f12e22129c71d609734bd59284e33f364d1a",
+    "trials/juice-r50-n5-proxy/samples.jsonl": "281e78d6702a736d27e44f4cd54dba56c6d6efb2b3ec734940df09d7d9ad7d50",
+    "trials/juice-r50-n5-proxy/resources.json": "f769b4b3ed844c4ce6c434495cea5174ce399d32403221a9b508cc9325242a53",
+    "trials/juice-r50-n5-proxy/result.json": "c4e0ad77271a4db0dce4a764772956c21aa5d0c9d8cd5db31d14091662c8b3fd",
+    "trials/juice-r100-n0-proxy/samples.jsonl": "2d2c7dba85ae8714764f7d85c5325fc888ab25a0594008b27c10528b3e856574",
+    "trials/juice-r100-n0-proxy/resources.json": "86e0e0d7278b83da7ea16894d97cde5b351a78accf6fb1916089c2efabcbc084",
+    "trials/juice-r100-n0-proxy/result.json": "d96c1d0a91226511ac59a5b05cf38db3a9ee5c72de5a3d99dd553528357ac96f",
+    "trials/juice-r100-n0-monitor/samples.jsonl": "94a02d1608db0e322eba6fe4a29a87c5a5a882b5c8f02de47d21acecd17b261c",
+    "trials/juice-r100-n0-monitor/resources.json": "046fe7f2e9b959f7a4c5647962d0c4ecc4b445c15b9f7bef32ebb8a496befd4d",
+    "trials/juice-r100-n0-monitor/result.json": "d0765be3dc6fb25f8cc462b69c389eddfdd57dfc4f34a83ed9d618751eab195e",
+    "trials/juice-r100-n0-direct/samples.jsonl": "6cf645152c1ca66b62e375d2bb551f29129037d559a479e4a8c13904e5383bee",
+    "trials/juice-r100-n0-direct/resources.json": "867c7fe1102069cc059ec8aaa7bca2101f8faa8cfa4d598ce3d9ce0ea4df2f11",
+    "trials/juice-r100-n0-direct/result.json": "722b70c5021a1b0cadc6a7d31bdd8ad0a3dab16f71a5a160cb8747e04118bc97",
+    "trials/juice-r100-n1-monitor/samples.jsonl": "611f5eed7de0e2585ef5582a9418380ebe946f3923c9b9d6ebcf49f1990a2d6c",
+    "trials/juice-r100-n1-monitor/resources.json": "33835f244ebecd1bd68f974ac77a3d9918d78e8a6634e0015d0a791a0568b9df",
+    "trials/juice-r100-n1-monitor/result.json": "97aa6428096c773c574a9984b7629aac76bfa3096091c7bfa4b0e263a85d908f",
+    "trials/juice-r100-n1-direct/samples.jsonl": "4e565d54a96a1ac949c5eb501d790265f547ecffee241de051e032661f4cfcfa",
+    "trials/juice-r100-n1-direct/resources.json": "fd98110f4fd7cb13e25e7534739f0a5b38c39f2e4e46d8ffe0794dfe34239125",
+    "trials/juice-r100-n1-direct/result.json": "9dc48499a831ef3bbe866e588e354599564f45a740e3a4caf2cf6491b879d7e2",
+    "trials/juice-r100-n1-proxy/samples.jsonl": "45bb96169cc7b19e0a7da3381c6c836f7328528b2aed3c6681dc2f337a3bfbe1",
+    "trials/juice-r100-n1-proxy/resources.json": "37a02975b53d42d55325deb570eaf2c5232616db9adb6729275d4b9f070c04c0",
+    "trials/juice-r100-n1-proxy/result.json": "2960ca0f2fb43647a7b59b5563a07c83f91f9cd494b0a06ceca5cc030d6d1d31",
+    "trials/juice-r100-n2-direct/samples.jsonl": "2ad3a84a133cb91a020efd2b77c30b2f0aaef7ffae623a3a9371ab2bc490107a",
+    "trials/juice-r100-n2-direct/resources.json": "d5a6b752eac33f47fab28ac9b8134e4df81ced9c0fc9d896c1cbea43ab139488",
+    "trials/juice-r100-n2-direct/result.json": "bd5af936fff67b04c14a74bae7245fc691c129dfde63ff059359ca6ebd397757",
+    "trials/juice-r100-n2-proxy/samples.jsonl": "b1c0a93ab2bc060ced2fc4a6525f8e67b1bdf571e395b394d117f52fe8cda52c",
+    "trials/juice-r100-n2-proxy/resources.json": "2243878a3345f242456326ec1a5bdf2183ae741c87de59dbb3e4e0df6634942e",
+    "trials/juice-r100-n2-proxy/result.json": "5aba9ea0c6ad21a99774711cd4ff2a54d7165d7ce0c0db075605995997625b41",
+    "trials/juice-r100-n2-monitor/samples.jsonl": "711cc0f716d0297f76e9bb6d1f3a407ef858aac6a1dcd59d0aa89bdcd7e7a662",
+    "trials/juice-r100-n2-monitor/resources.json": "c1787a634e544f2f259cd8dc949c83826e54750961af57e102abddbe397d0434",
+    "trials/juice-r100-n2-monitor/result.json": "a54cf84ab34db8da482b61c62b35143930bb20815c455d9d47cf533d22e2684f",
+    "trials/juice-r100-n3-proxy/samples.jsonl": "ce84478f47dac1c44fca9f53a8e49dd6139d741c037d3d7ec01148ee0c1d84b1",
+    "trials/juice-r100-n3-proxy/resources.json": "08ca345bd1e19284aba601c4c16e958fed9ccffc9d43e437908e023e7ad32e34",
+    "trials/juice-r100-n3-proxy/result.json": "dbbf3cbc34389392ef0d302226e1580dabb364ca4e9e09fbdd644b931e498a9b",
+    "trials/juice-r100-n3-monitor/samples.jsonl": "9d19f0b3b3281bd57f56fd954d73504365184d967d95013e190cba490ceed0fc",
+    "trials/juice-r100-n3-monitor/resources.json": "1887151db0595d20aacb22fe432e61c04e1eb86fbf799fbffe6c4ab7e2f47f8a",
+    "trials/juice-r100-n3-monitor/result.json": "efac4f0d5a8a194f02d410166b878f8a4790e84401869e7c8712a4ad49ba39c1",
+    "trials/juice-r100-n3-direct/samples.jsonl": "2f8e0471c039fab52e991274c68f2d496e9067f3fd5327a78fa0b4e2997b7102",
+    "trials/juice-r100-n3-direct/resources.json": "071a4ce2ae5e46147eff6bfd5c54ad3c82032d13e0d286116484c64140f55229",
+    "trials/juice-r100-n3-direct/result.json": "d629268d9462bea9ee82d1c02f124efd731f396b43be32571619fe9f6cd1c568",
+    "trials/juice-r100-n4-monitor/samples.jsonl": "b23d683cc9aa83ccc7f12d6ef7fe6896ab45de96cc4027892a8d29d2d663d207",
+    "trials/juice-r100-n4-monitor/resources.json": "2a5ec715b940eee1db39e26cdbb8cd4cdf809f83fe2779831d5cdd6c79156d30",
+    "trials/juice-r100-n4-monitor/result.json": "723ae20dbc6bddfa8bba467d41d2b75435bd388cef679e4e01060323d65b1403",
+    "trials/juice-r100-n4-direct/samples.jsonl": "e85a2c057eedc887151cca1739032c75bf42f2a281bb8abac50ca0ac93205a9f",
+    "trials/juice-r100-n4-direct/resources.json": "675b208e4598a2532cc86a45ad190828a05055bc9f6e10d980648c75eac01174",
+    "trials/juice-r100-n4-direct/result.json": "aea9e9930aa88a37395fdffbdeed92e656e86b80a2247b94938e73a071b867ed",
+    "trials/juice-r100-n4-proxy/samples.jsonl": "52a7afed4f025115b78bdb5b8c8ca2dac1d78b65dd8bfb2b213a42a19ec7fdca",
+    "trials/juice-r100-n4-proxy/resources.json": "05b42e441c3c53a4f8c54feefdedc5aef772fa53ab18105cc2c01a6f3b527fa8",
+    "trials/juice-r100-n4-proxy/result.json": "16d7909195f8ddc74bbb03e8fe39a7cbd1987426dd63683eb8276325296b5030",
+    "trials/juice-r100-n5-direct/samples.jsonl": "5e0f4cfe905ac93238f3a8e7e8c577ce7f9c0166abe1bce5b598233c2a14cb75",
+    "trials/juice-r100-n5-direct/resources.json": "5d71cf0c00653bc031f27018187e8f45da41599e9ff1f68dab755d72bb148a95",
+    "trials/juice-r100-n5-direct/result.json": "2cdd4dd2f6c25de97c1aebd2278207f1a90d9f106360241ba26cb096bdbb452a",
+    "trials/juice-r100-n5-proxy/samples.jsonl": "16ecbfc7edc9303a48659f50e43d567cd0d131e0ab08b5bde9fb431e1aa50dec",
+    "trials/juice-r100-n5-proxy/resources.json": "5b9c599f93b8e7fdbd692a31e8f16c72b607e26a7fc68f15ab4bb987b6b06d3f",
+    "trials/juice-r100-n5-proxy/result.json": "50fc91b7d1f390a9c1934aaeb7b5356e04e2c4ae3bb80bee5901dbe7d9bacb06",
+    "trials/juice-r100-n5-monitor/samples.jsonl": "2c66c7958f9cf5bedcb92d66826ffddc8f12e6582924459d237e8c65e653b8df",
+    "trials/juice-r100-n5-monitor/resources.json": "5ed11bc89bcb76230c7bbbd533ba5f7893e41ebd41b6852428a75e70478e0b3f",
+    "trials/juice-r100-n5-monitor/result.json": "a76a8151b35394dcb4f701a214baca88f3653b4405b3631a92eaf3a85bde42c1",
+    "trials/juice-r200-n0-proxy/samples.jsonl": "09bf31ce2d194e75ec98efb2621d6122233d95f7804ae014f49f6ff626e42d5f",
+    "trials/juice-r200-n0-proxy/resources.json": "6d3634e7615cd62812d48b52009e1b2012be66357d366ed07f47100fbf6a91ac",
+    "trials/juice-r200-n0-proxy/result.json": "00bf318192449ed2f6f9d83eafe3baefbbaeff5abd0403cec20e43e03a58c786",
+    "trials/juice-r200-n0-monitor/samples.jsonl": "8661f9f8bbf593d869b8742e3a17e04d89bc893de9ee9401d0a2d99f403435f3",
+    "trials/juice-r200-n0-monitor/resources.json": "d54dd0f5fc71226e9ffaf4ee5f4873dfd2eea2c10e753d3dce8a15d199b999ff",
+    "trials/juice-r200-n0-monitor/result.json": "4dc9377e441191a5494e748f262d4f6f402459bb58030e77d6435e31b36223ed",
+    "trials/juice-r200-n0-direct/samples.jsonl": "662e4e8b04adf0888f0c4e3c0fcf884219bfb23e8dbbbbb427752a15f64361f0",
+    "trials/juice-r200-n0-direct/resources.json": "6d1f4a364a9ab26d1eeb3194710500ab3705a74a20d2fcd3b83f1f244657945b",
+    "trials/juice-r200-n0-direct/result.json": "f13a2e9841b054b3f76895412081eddf69dbe2704e64d9c9a6c9972fde09b7ab",
+    "trials/juice-r200-n1-monitor/samples.jsonl": "145d57eb7938b0021b46fdef1bdd2c0797690d29015460e2920ee22ef3a08e3a",
+    "trials/juice-r200-n1-monitor/resources.json": "cf2091483d5f2e24cdbcd9da6dc8c004df540022ef8ae3afb5d77ce5934f144c",
+    "trials/juice-r200-n1-monitor/result.json": "8230459501533297f4092f9878387a24d6e7eea3a3c01e5fece655e8c8b7024d",
+    "trials/juice-r200-n1-direct/samples.jsonl": "2dadaea4fc720a60af9c5731636289b110da46b35aed68b1ee15262a4464db18",
+    "trials/juice-r200-n1-direct/resources.json": "c048929f823259129a97e3c8a593cacbb93005de09d3babc9b89ec4ad4785601",
+    "trials/juice-r200-n1-direct/result.json": "7ddf4aca2e0245fb81aaed6e6dccc6e3a450095284b13671e6b26e04fca01534",
+    "trials/juice-r200-n1-proxy/samples.jsonl": "47b504be7ea0b025ac29e8394c1e1cfa3bb1ab805160371666da0eb582372bfc",
+    "trials/juice-r200-n1-proxy/resources.json": "7005d1ac9aa1f0c6f4d4a03831275881df5937ab84f362835f71348e538498dc",
+    "trials/juice-r200-n1-proxy/result.json": "dde64d6fa53199787c0b31678ba327b2794d7049919bf1f20b1f39b7418d5cd4",
+    "trials/juice-r200-n2-direct/samples.jsonl": "2e467893f0c9072bb5f4b389af783596cb498f8be6bb2bbf0ed74452ff117c9a",
+    "trials/juice-r200-n2-direct/resources.json": "69c9695942715895949807b933d01e524dd6c9f8fa319d60f817507f57b60a7e",
+    "trials/juice-r200-n2-direct/result.json": "2a3a05e315dec6f04c711c03f662b8d53fe744d452822f9a96e6c968484d4da4",
+    "trials/juice-r200-n2-proxy/samples.jsonl": "8c5cf5a54140931b081e967a7d77eef9529460dc95bdd1565803f2a1a3409d59",
+    "trials/juice-r200-n2-proxy/resources.json": "a41c4b66bc12ae7514192bc67aa179bfde7b15044910bebdfcb42bb1e2080cd1",
+    "trials/juice-r200-n2-proxy/result.json": "4310ebd4dd5eb6a34563b51fdd50d33c7181ccb071a20cb8b41cf70444f6b714",
+    "trials/juice-r200-n2-monitor/samples.jsonl": "d9be9dc5f1eab07159540e02b33d54ba381f78085b0d39b058a9d47bb01b11b9",
+    "trials/juice-r200-n2-monitor/resources.json": "8bdde6afd91c7a97b4c4022014e0eef1435356e924085384e9195387c1aadc49",
+    "trials/juice-r200-n2-monitor/result.json": "f4d6c90893cfa3befc1eaa273e12cddfb8d3e13d6eaaa7aab4addf505a1cd409",
+    "trials/juice-r200-n3-proxy/samples.jsonl": "86eced0c5741a69cb127b35210c65019e6dccae0ca8ae73f775e7cdc6c4843a0",
+    "trials/juice-r200-n3-proxy/resources.json": "9a97e40d86a4c2dffe44ac06bdcc38c3307a70802c2150e3dff0917a7c9f276d",
+    "trials/juice-r200-n3-proxy/result.json": "9c8358313beab6fa0e6767dabb39a7d3557f258f371fcf04668194067e7e2fef",
+    "trials/juice-r200-n3-monitor/samples.jsonl": "549dfabcb12c3c4d724f31679d4ca667f10eb4947e1ee34bd65a0271508f27d4",
+    "trials/juice-r200-n3-monitor/resources.json": "ba42490474bc060b78efa3abf9f8baa90f3811f05cfa83f2d7c7da175f8e1523",
+    "trials/juice-r200-n3-monitor/result.json": "8fcab0bbf93e9804c24fc9e93542330a1fe738346319fd4650bc8fbaf4118fb0",
+    "trials/juice-r200-n3-direct/samples.jsonl": "5bf033b0124e2e1a5c81bf309e3116f7cfa200d16808dabe84bbb47061c83fd1",
+    "trials/juice-r200-n3-direct/resources.json": "1c21c868e35f4ff114eed1d50890e7ada73bc9b29f7f13ba7e8129ed366207a0",
+    "trials/juice-r200-n3-direct/result.json": "bd566936bc3a6605c3a1684c182eba56459b8a0fc7e2b41f2c2cc444283850b7",
+    "trials/juice-r200-n4-monitor/samples.jsonl": "78bb3683a688ffab5014f32dad8f5382d01aa157d1d15c72d811dbd7136ad080",
+    "trials/juice-r200-n4-monitor/resources.json": "a90ac8e085d8e2259700517b7a972fb1fdcc91abe5f2630b8f2f951e8a52aeed",
+    "trials/juice-r200-n4-monitor/result.json": "901f8ee90f757306eaec3a6b868abba843e9df42b35c339b44bd041c57e180fa",
+    "trials/juice-r200-n4-direct/samples.jsonl": "d97d05df25f3c0e6f3ed4ee8a4ea4cf790b02a324f93819cee4f9cacdb9ebedf",
+    "trials/juice-r200-n4-direct/resources.json": "c91ba22ba9e550e3f24972a8eb22b2393e0f8672422fe5b19211479156b1ce4c",
+    "trials/juice-r200-n4-direct/result.json": "a0ff9a21f892680fad1f9fd642fa5c331eb4c45c1de8409da7aa7c8cf50b5b18",
+    "trials/juice-r200-n4-proxy/samples.jsonl": "b91f720b21beaf27e94f5e40f022719c06921a9aa77c598036f3e379f1f1a923",
+    "trials/juice-r200-n4-proxy/resources.json": "7420eb966194907fa1dfa0c006317333a90256ad434faf89aefa52f2dc7bc8d1",
+    "trials/juice-r200-n4-proxy/result.json": "7b01363cacb917c86dbb447b0c45f6b1c70f0c6ef4474b02643c5576d6754eb9",
+    "trials/juice-r200-n5-direct/samples.jsonl": "d88c6f1a6ec32cceb1f98eb94ef78f605a4a5ab4692f37a3983af570f1ca8bbc",
+    "trials/juice-r200-n5-direct/resources.json": "7a787fac6ecfff15031540a8a198f81846aaf7b24f0b3da83326a550b07c3a67",
+    "trials/juice-r200-n5-direct/result.json": "81973a9f6eb97bbf97d042748df86d5916c9e720c83ec7334beace86b025d997",
+    "trials/juice-r200-n5-proxy/samples.jsonl": "5b6d69c8b250c6df0763395bd34ea6660350e0ec2e6855d69fc0666d118fa54f",
+    "trials/juice-r200-n5-proxy/resources.json": "3370e02ba028f57cb00452054ddde19f20026ae708098e6dc3db0d410d5022d5",
+    "trials/juice-r200-n5-proxy/result.json": "81aa76b080f36e9aaa4758df519253b611a74a63d63d03c77a59395806fa1539",
+    "trials/juice-r200-n5-monitor/samples.jsonl": "f17cebfe281c6ac1114aa40d418af2ad54da37bc9d67b9f8adca02539bf50648",
+    "trials/juice-r200-n5-monitor/resources.json": "ce17313de18f31ae46052c21220a53fc64d8f6ffb9ff8785d3116e4b66e6e14d",
+    "trials/juice-r200-n5-monitor/result.json": "61a93e0ecc1bd4edf72b9872ce9d9e286216f9b0435c2e16f629581a468fb564",
+    "trials/memos-r10-n0-proxy/samples.jsonl": "76bb775283b08444f9bd31958cb2bcf5c72fb469c3bf9713faa82104e624553b",
+    "trials/memos-r10-n0-proxy/resources.json": "e0894896b30a74ee732ab64167a5d52daaa8fcf6d77941c928cef62bbd2e6450",
+    "trials/memos-r10-n0-proxy/result.json": "1965bb0e3cf90c986f4e548059f3f2923a7ebe0531069b7848a4efa22e458de9",
+    "trials/memos-r10-n0-direct/samples.jsonl": "f801fc6517c3d4bb32ec908c72ac207d7268881c0be82e877310ed3467add6eb",
+    "trials/memos-r10-n0-direct/resources.json": "c6aebf673609a6ec4b89ed30f3524f5df205739c591137d3c03f2bb10ebcab2b",
+    "trials/memos-r10-n0-direct/result.json": "748cba23dec7d7adcb938167709cde46d13025e835ef70a2614e4dee2a76822c",
+    "trials/memos-r10-n0-monitor/samples.jsonl": "233017ce014a8c8b37f566eb30d3444ce3651ad8d4a4031d2ee735e27eb944b9",
+    "trials/memos-r10-n0-monitor/resources.json": "a1529a818cdd36b32a452c171671de429a914d83750c8202eda1a6681da09864",
+    "trials/memos-r10-n0-monitor/result.json": "6f9ee1bf7a91f2b420fe316347795cb994ba5df2978eab27649fbb698abebf9a",
+    "trials/memos-r10-n1-direct/samples.jsonl": "2a915cfc04ce69107dfe89fd1c1feeb57e1833bbada508a4bc6f13c8761477ee",
+    "trials/memos-r10-n1-direct/resources.json": "f33ae261d0cac0f737cb033b2c62e5abf346c8bdb42d0b81af59e10a433f357e",
+    "trials/memos-r10-n1-direct/result.json": "dd9061ec3d1660837a89d169f2197dc78ae67fb5bf9fd0b24346e018870a5d3e",
+    "trials/memos-r10-n1-monitor/samples.jsonl": "a6695d1cf7d98aa5d537550bfb00ee05ac863edb4ab8d80fca55cc361c8dfbad",
+    "trials/memos-r10-n1-monitor/resources.json": "e836814cd71530d65ccf555b7471a46603c0ea9820303feb9ffdbedc1d7d35cd",
+    "trials/memos-r10-n1-monitor/result.json": "66bad6fe85934b029a6498f1ff5a4b94365965532def62529c739382335d6233",
+    "trials/memos-r10-n1-proxy/samples.jsonl": "b5664f869dbe8b3f59d088e6dd3239b103fde122018e44cdde84031854702c2a",
+    "trials/memos-r10-n1-proxy/resources.json": "6f131d1d661e2fc26e9f49840a9fe221c549779305b568f0cff9e9b64cb2595f",
+    "trials/memos-r10-n1-proxy/result.json": "b966a84a5b584615a0afa31035ddb41a28c65177a8fc83198683a0b03847451d",
+    "trials/memos-r10-n2-monitor/samples.jsonl": "e57dea3a4f5c302c8639333ae4d6778c5424f187edd82b27c290f510d3a704df",
+    "trials/memos-r10-n2-monitor/resources.json": "4afe39cadab17e50858546665c06b003243b22a5ee3f17cf3e08dd03b88489b8",
+    "trials/memos-r10-n2-monitor/result.json": "2ab76e8dd083d33f7707e1b88699a468fa8d493370a9a65478cd02daccc661c5",
+    "trials/memos-r10-n2-proxy/samples.jsonl": "8c1339ee82157cc72b0a3454633e6097b8644320e5b7456d7434e8b4655417b6",
+    "trials/memos-r10-n2-proxy/resources.json": "fd66dacd1b8a5e2a852dbcfb969a019e88d6531e927b9abe6a5b5a361dc7fbd8",
+    "trials/memos-r10-n2-proxy/result.json": "d680760f47e95930993cc9a81719068d9f330688bdcb821bcbba7c395b309a01",
+    "trials/memos-r10-n2-direct/samples.jsonl": "d6bd8232a7137f37e7e14e87dab4d51a890cc781c2b5c0d740eba51671c6270e",
+    "trials/memos-r10-n2-direct/resources.json": "bb34f6e8b895a3b56d3e7e1a7688d0522bd280010b99dc4f40f1103e8ac6b6a5",
+    "trials/memos-r10-n2-direct/result.json": "fe1672653ce9bf99fe9b6529b46ef22ddcdb0b892f888c9a36f09f02bf34265c",
+    "trials/memos-r10-n3-proxy/samples.jsonl": "cce40117a062fe0074183891cdf7f45183a2b3801d1b0ca6d67e0d407ba35528",
+    "trials/memos-r10-n3-proxy/resources.json": "1e28b596009d7596df33b93facc1f58acb56f1b8bee4507b42bfaa63147f07f2",
+    "trials/memos-r10-n3-proxy/result.json": "9dfeaad8e1cb9546e19238b8cc0d284890790995a01902aece2f8a5b4b706fa8",
+    "trials/memos-r10-n3-direct/samples.jsonl": "826bd304249412e00ccda52c2696cac4e60ce56984138217a9f6bfbda525a996",
+    "trials/memos-r10-n3-direct/resources.json": "33bb0f6522cac4d0a6d53fec0b28034bc25bf40f1d06d01ef18717ece21bdffe",
+    "trials/memos-r10-n3-direct/result.json": "562419e27b60e3af3e0e1807bc5f110efa398f74eb5cc6e581f5718b28e7f683",
+    "trials/memos-r10-n3-monitor/samples.jsonl": "09ada31a942b05cbe0de108ac313c7e71ba4654ab54997eca4d7e9c5f685a020",
+    "trials/memos-r10-n3-monitor/resources.json": "6550fea3b6e90b97c218201bc3f10cbc01837f9d5f97541c302d94283e521c62",
+    "trials/memos-r10-n3-monitor/result.json": "455548ffb8c39937b4f728c52b4593e9773b391b4292af7ba506e24045c55c81",
+    "trials/memos-r10-n4-direct/samples.jsonl": "3dcc3340a80527ba6a58c8418a1761c96e31fd5453ea1e79cf2a6c8c9fdc36b4",
+    "trials/memos-r10-n4-direct/resources.json": "307baaa63f3af3e18e725e5da9d61cb4e32bc673430a6d3f168a5261b96fba98",
+    "trials/memos-r10-n4-direct/result.json": "6c6bcef8210b70b4e1eb71306180dd4751898c876b633e939e776bae6e4000d2",
+    "trials/memos-r10-n4-monitor/samples.jsonl": "e1e93d90766b0fa827b03ecdc25a7da40a7a568b59da0da91c559631a5058802",
+    "trials/memos-r10-n4-monitor/resources.json": "59377c66ddc6f0bc5165969dd2d7682a0fbdf53491202c1f45d6f1b7ea1fb2c8",
+    "trials/memos-r10-n4-monitor/result.json": "bc4dd063b5ba09fd3d4589be0cd78d7f6a80d221562e832f564cd28e17f43e0d",
+    "trials/memos-r10-n4-proxy/samples.jsonl": "88c14c02c865ae2b1f1a6f1954667030c2ed9b61f82bb574e3b618379633222b",
+    "trials/memos-r10-n4-proxy/resources.json": "eeb2fc1f2ca606d9ee1871017e397f24488bb878e1ff0473966598f8c689f4b5",
+    "trials/memos-r10-n4-proxy/result.json": "78be2c901f507847ee3fc999e5501d87d5f93b2b3678a450d62cd7c3171873b8",
+    "trials/memos-r10-n5-monitor/samples.jsonl": "6603dc919e0bad335e30ad6e4d8621cc02301e23207c3d0f75446a01c2f2548c",
+    "trials/memos-r10-n5-monitor/resources.json": "7aa07ea2603bc609eee4d9dfc997c3544ad359cd70f25ccb4c7d157891ca0d3b",
+    "trials/memos-r10-n5-monitor/result.json": "31eb083dbd75c3e18c6a3bd29a582df70422f0ffe6e257fa06ed5e17ec85e86e",
+    "trials/memos-r10-n5-proxy/samples.jsonl": "9b9eccd0365ac53e03c2aebd97f8a8eabd57f9d0d83d58b03b18ef76798aa7b3",
+    "trials/memos-r10-n5-proxy/resources.json": "40ac3de6b87af65791d942c49daa972597952ea94a4fba1728465d01cf6f0a65",
+    "trials/memos-r10-n5-proxy/result.json": "a1dfde73a37fd0df2f04f931f29ac61224da13ddf6d096482f632e5adfd26a03",
+    "trials/memos-r10-n5-direct/samples.jsonl": "b634e37b5e475fcd16431c7067503fbe4bb2469564406e34d86cb5251108079b",
+    "trials/memos-r10-n5-direct/resources.json": "e7b7fe7f17dbff77fb6ac168da787a66f7960de6b64a8d1e3a4abe45d7e0327f",
+    "trials/memos-r10-n5-direct/result.json": "7437aefa6f180e70153d862d6e34b08038067dbb6123137de73dac088216aeab",
+    "trials/memos-r50-n0-direct/samples.jsonl": "8181d2b3ec925d1bf667090f777cc593f48bdfb7f13fce283ba57737fa4045ec",
+    "trials/memos-r50-n0-direct/resources.json": "8ca7ab1dc3e8d0decb190ec3fd8cbb5df50652dc4d76363ad8cba2291381431a",
+    "trials/memos-r50-n0-direct/result.json": "a2ed8cd4eaa5b222c474a26549c9ecee131bf069a9150747726c9d5df535c327",
+    "trials/memos-r50-n0-proxy/samples.jsonl": "01669d3e28777e5b05fa0910c22eb9e5b51c0375171aac2cc4232c4d0c0ae63e",
+    "trials/memos-r50-n0-proxy/resources.json": "1efea9eb991365a9b1a7ca9e4fdee265d13e110a3fa6f3b98cc1e78b50ae00e9",
+    "trials/memos-r50-n0-proxy/result.json": "a302993712f7fdd74fb9d70d0aeaea64aa7cf28d1a0afece7faa87d3703de92c",
+    "trials/memos-r50-n0-monitor/samples.jsonl": "c260f9177d4a1e6f3a1cf2654ff9c5133487bc7572095d6f8ca5e69aeb911a10",
+    "trials/memos-r50-n0-monitor/resources.json": "1572f4ac20ad422e0959429f090fac816e1f734a331b7221255febb9ee2dd088",
+    "trials/memos-r50-n0-monitor/result.json": "db62a29ba3fc88c312f15d473c7fd8ba95dbc60aab3fcb6d2f5eb2c99f97f3fb",
+    "trials/memos-r50-n1-proxy/samples.jsonl": "fe02497a30eddecdebfbcef7d90a265c2173a016a66ea942a3717942e1b12c14",
+    "trials/memos-r50-n1-proxy/resources.json": "647c904eb267e2a47fff920f3586f17dfb2c05fd8f3fb4a31842308801d5c747",
+    "trials/memos-r50-n1-proxy/result.json": "558c89add54a2f1242e687d7c6340a8a1aa0c18673ed95f9877da99538d56f02",
+    "trials/memos-r50-n1-monitor/samples.jsonl": "4fcef7eed71cd91a36a4882ce4719c5428a055aa5b8c2a10b9fabc496cdc90da",
+    "trials/memos-r50-n1-monitor/resources.json": "18bd0420cffb66f7f17ce217877873c1b1f99fc4b6a3336671f7756c82a96411",
+    "trials/memos-r50-n1-monitor/result.json": "6c0fe6f22b4409cb0a80e6cb5bf03d1c0f4f5832c9ee1726f4f7c70810cff85c",
+    "trials/memos-r50-n1-direct/samples.jsonl": "da1ac98e9cb5dcccc39aef6b2468b913d5f7e74e00b3f250a63ab3354f5758c0",
+    "trials/memos-r50-n1-direct/resources.json": "77b0fe188748e6bf5178f1d7f0794da67450b5e987edcba0d6ad41794419748e",
+    "trials/memos-r50-n1-direct/result.json": "a4d29cfd0a60d9e8c8a4eca163a1d689d8bb4a6f28b90d369d813477368a7436",
+    "trials/memos-r50-n2-monitor/samples.jsonl": "4ba3a8b8854f9bc066079aa105c7ec1aa15f5981b56f35de4676d71e180b4b2d",
+    "trials/memos-r50-n2-monitor/resources.json": "f0f80547ae64ac81fe8c7dcfcc85cddefc4fcb4f6095d394ed131ac4ca645272",
+    "trials/memos-r50-n2-monitor/result.json": "815f2fee7a32290227e33740904d9a9a19c9c6effe197a8146e320158f40d381",
+    "trials/memos-r50-n2-direct/samples.jsonl": "588cefb302e6f22d3588dcf3c2d272971150fd137c9cbe06e03d91b03e2523a8",
+    "trials/memos-r50-n2-direct/resources.json": "a4ca1508f8d713990fafb9da8973f2aa4b4a65818a553331c2a80cfb5c4dd08b",
+    "trials/memos-r50-n2-direct/result.json": "139d318f779c24164bed4b920864cb46a9a17702b3a71c7b878d77b70523fa41",
+    "trials/memos-r50-n2-proxy/samples.jsonl": "a1ab7dde00d49b5f43298e0536f0ff6f8e641c283eb413be6b6e4cd5fd873a77",
+    "trials/memos-r50-n2-proxy/resources.json": "6fc934b77e9f407f59356e954e01d726df213e18c3b225cbb0029bd760ddbed7",
+    "trials/memos-r50-n2-proxy/result.json": "c8923e08d687280376898112a8664e5e3a6aaf9de84e3d3390a3acf8c7272113",
+    "trials/memos-r50-n3-direct/samples.jsonl": "46bb5fbdf961d58ccee9d36b621d8d6ea56a3c432c31a6b1173a092e9db3f768",
+    "trials/memos-r50-n3-direct/resources.json": "c324474e05ae452a60764915c74bb6519ba615ad9823dd840d8e83a2f0172c81",
+    "trials/memos-r50-n3-direct/result.json": "93d4a482f2ebeb32c17d6a2e5dd2e8ecb51f1acbeb7e81b2f4e494c3bf6bdff6",
+    "trials/memos-r50-n3-proxy/samples.jsonl": "5be0b05cf34f9144d813b0287eab8c0e8deeaf17eb86c421ae5192af64580c0a",
+    "trials/memos-r50-n3-proxy/resources.json": "60f76e82157f74b3fd8814b6f2a2f99398bfc461db282288eddf46b7b433a946",
+    "trials/memos-r50-n3-proxy/result.json": "0e5c09364d3968520a2543a249d942c0ab7b110e4c806e43816a778aef1d96af",
+    "trials/memos-r50-n3-monitor/samples.jsonl": "afb7f1708244914e78cdc208b943da116c89efc49596e534bd6b3aec13dd0400",
+    "trials/memos-r50-n3-monitor/resources.json": "f724483cc91cf14b2533e4ade9fceb4b755243ef512e8c870cfadee024720624",
+    "trials/memos-r50-n3-monitor/result.json": "90e8f47564caadc32817e55873740af98011e77b9f7b7bca8f6e4362ddf20ffb",
+    "trials/memos-r50-n4-proxy/samples.jsonl": "86a5c62e72ad763dce2a740ce24592d4a3ac9b4cdd2a2a22283487c47e105f38",
+    "trials/memos-r50-n4-proxy/resources.json": "d1ca8a13aebcff2b224ee82a0a0a580af13edd46b03de421d7bb4e60ebb3d008",
+    "trials/memos-r50-n4-proxy/result.json": "f2cb1793da6a32e018b36d59ac4cdf66291360fd6012eec7c00ef0dd161fb975",
+    "trials/memos-r50-n4-monitor/samples.jsonl": "0f54c73974b6334287c233d6cf5de55bbede787064210bbe2dd0cd5afebb95cd",
+    "trials/memos-r50-n4-monitor/resources.json": "8dc154a2a6a7f79c2e446e0a57c139777344e08694fa44cc430f7fa136530810",
+    "trials/memos-r50-n4-monitor/result.json": "9fab662a5937c166110c8a68112a275a4de76ca0a95d16537e9a0a55c009e38f",
+    "trials/memos-r50-n4-direct/samples.jsonl": "54cadcec0ba79b2f150f2df56b86381584765274027bccc887713c29ebd39729",
+    "trials/memos-r50-n4-direct/resources.json": "f005ac84fd1582b54a8fc61cfcb9ff5cf301d207913c3f22d665e8c9319c4dd0",
+    "trials/memos-r50-n4-direct/result.json": "7568ecd124237f26a2f0642e4505fe772fd109ff3fdbbd4ab3003fc067ab53df",
+    "trials/memos-r50-n5-monitor/samples.jsonl": "79e8909d78cbfe2e384b9328a4de2d57c7c72d3fc812078b64958524be2a20ca",
+    "trials/memos-r50-n5-monitor/resources.json": "b9cf89bc3a657526f1a269fb9370fd086464392be8bebe98b74abf41bbca3a16",
+    "trials/memos-r50-n5-monitor/result.json": "b81ad4c3be04040672955e6fee43a7932c8bf23c37ef9123a371e1c4f1cba007",
+    "trials/memos-r50-n5-direct/samples.jsonl": "e3144d38f314a9f8bd3a35f65d8e1347d64b39db6ec2a7b8cc4c0cfcab614561",
+    "trials/memos-r50-n5-direct/resources.json": "0e83f1bd86c288b6be8326646ab3d315335bf22383396423618fa8a8563205c8",
+    "trials/memos-r50-n5-direct/result.json": "067ef4aa58e30a3199c4bb696a583f7706a945316e36934634184e0ef992e844",
+    "trials/memos-r50-n5-proxy/samples.jsonl": "e3668f5b3620e138beef2d8b4e574c8b92496adea84f827a96067c46eb589a6b",
+    "trials/memos-r50-n5-proxy/resources.json": "915a9a2cefdc203b378db5034a668195cc00bfdbbfd8402c8055be0d8f751912",
+    "trials/memos-r50-n5-proxy/result.json": "604e3a632f7ad2e88fab7d9bed495b5df88dd3e3e43f0cb5ffcd89e7ffc85f8e",
+    "trials/memos-r100-n0-proxy/samples.jsonl": "0847af53a4e33cedcb44a6891ea3d734740ed98833e19eccf75309cdade20934",
+    "trials/memos-r100-n0-proxy/resources.json": "e52a77a889ad45a6e2b5e2a0d02a74408922eea9287455c5a4a17b79a039d9db",
+    "trials/memos-r100-n0-proxy/result.json": "004b8805e9baf804b003d52eaa18f567b66e833ee7d0ae87e106874161a69ce0",
+    "trials/memos-r100-n0-monitor/samples.jsonl": "d675d940948015056c6ae473a9b73433ac55b5b68bc6b368917ea1c6e347c573",
+    "trials/memos-r100-n0-monitor/resources.json": "39a7533b7171279cbef8caa4889033a832b90b9f62824d8cbeb2d8c91701bc57",
+    "trials/memos-r100-n0-monitor/result.json": "e78b1108c5a4c29e9ee757ed0e9d01ea522f50167ce470d78598fa7f3f460ca8",
+    "trials/memos-r100-n0-direct/samples.jsonl": "f446468afbaa7bd10e7af7218432605f271ff17223edffd74605313c67b10404",
+    "trials/memos-r100-n0-direct/resources.json": "ba3d6b3c1882b5f09677ce4873542c50b71dbee646005e6666aac7ae28ad0205",
+    "trials/memos-r100-n0-direct/result.json": "b520fc5b8d994b44f63e496803525d13ce0e42f67f9f9cbf16c58f9cef38bc9f",
+    "trials/memos-r100-n1-monitor/samples.jsonl": "7a6cb43bc99c9ce4ba377a5f282b05b958d3654adfa6c21a4e432c2c33dc5a9b",
+    "trials/memos-r100-n1-monitor/resources.json": "d1c529dcc190f0f6b4464268edee76e040c26378bd3a2cc3f6ca345c2f81959b",
+    "trials/memos-r100-n1-monitor/result.json": "a6d75927c1f253e8078a89f9290cddf4d1659bbaec53a154611752bddba0625e",
+    "trials/memos-r100-n1-direct/samples.jsonl": "f33ce2934007f910030abd1a89758cef47cae86c90c14396a34f9593d64f02ce",
+    "trials/memos-r100-n1-direct/resources.json": "6d8d1c588589c3fcd75fd7a4023fcd8e3eaf0fa4065fea934a76610aea8a8357",
+    "trials/memos-r100-n1-direct/result.json": "51f2d0fd4f5bcd0991d7a42f81531c5760ba334da7eeb20efe95b9dcf520c298",
+    "trials/memos-r100-n1-proxy/samples.jsonl": "128b448dd0906b3e2b8eb08f8343ba9c0eab5a065c4e73f25f3a7ed0c13d7ed9",
+    "trials/memos-r100-n1-proxy/resources.json": "9c5d9dda9adbf056957ed2e6ac72c2e5c685661c619212e14bb7199ccb22a748",
+    "trials/memos-r100-n1-proxy/result.json": "477a8e9df753948755fb7ab106bafa3f2ef46644c61ed117c930ecd395051eec",
+    "trials/memos-r100-n2-direct/samples.jsonl": "00ab9dac730658f33478f034685aec65312be3a212b990709f7e1e94e9b35801",
+    "trials/memos-r100-n2-direct/resources.json": "bc12d0cb524f0ccb586808d09840c13ee045bc2f6bb214b4cf01d3b8b38e861b",
+    "trials/memos-r100-n2-direct/result.json": "9b76d253acb385a8d9323da6e7f74d38df366f9b402b296dd65d509699847bab",
+    "trials/memos-r100-n2-proxy/samples.jsonl": "66964f7e63c6b92740566d9d8dbefae79ae6ca2381d55d855406b89daa38ee78",
+    "trials/memos-r100-n2-proxy/resources.json": "496186a0dee4a62790c66fe7d759fdc9646e8410eedbaa97a3cfbaa188acdb01",
+    "trials/memos-r100-n2-proxy/result.json": "00b2883c1f679aea626c41bf1c13c5553409e494c078af1a3fdbd51fa081a374",
+    "trials/memos-r100-n2-monitor/samples.jsonl": "7072a40e26ec38c94632f961eabe22bbc1436eb342e1fd6f9bb7105f774f67bd",
+    "trials/memos-r100-n2-monitor/resources.json": "f6f541274a6785072493a9450671f728292de907602b23e0775476f07299d8eb",
+    "trials/memos-r100-n2-monitor/result.json": "88ae2c4e58ab52ec9348968c1ee47e7e69b64f03bd85178403eb68addc3ff48e",
+    "trials/memos-r100-n3-proxy/samples.jsonl": "960208c26e4cc0098948b520ee680209920f68e38106e950d8b59379275d90a9",
+    "trials/memos-r100-n3-proxy/resources.json": "e03926e4966458097720cc79ad1cf87a1f120132579bf1e54f7654de8fbdaf78",
+    "trials/memos-r100-n3-proxy/result.json": "427da61ef249ca112261c1e8ecbf627b8d9d48e552c3759fb65ccd24660f1781",
+    "trials/memos-r100-n3-monitor/samples.jsonl": "70f9a88735eed400bb84a724e63e618677f534587571af86e583667e822b2103",
+    "trials/memos-r100-n3-monitor/resources.json": "9fc114f62889fc7140da218b57764e0c287dbcdabe559e68e1b19aedc04fb36c",
+    "trials/memos-r100-n3-monitor/result.json": "ef578778bcecd0e8e42ec914fe438f2fc3e09a5b88f3b5722fe48fa45bddea74",
+    "trials/memos-r100-n3-direct/samples.jsonl": "dd5f678f9caf85a56e430b8d5a5fb5e6af700bb409d41f30d622b567d467a917",
+    "trials/memos-r100-n3-direct/resources.json": "076e43b357818c683d5e9814ce4d096f0ea73e25b91240e8a93b34b2ccaedb7c",
+    "trials/memos-r100-n3-direct/result.json": "649d2551402eee13573aa7b7a25e226081aa6e825651da0fe0a382687afd0969",
+    "trials/memos-r100-n4-monitor/samples.jsonl": "ae4c6f0219e408bae008e5516f0bdaaec7b4fc0252446c615a12a8ffe4ba1de9",
+    "trials/memos-r100-n4-monitor/resources.json": "b58c0a269ce3cf737f0ccf80eda4ba1ec09d282fa68dbb7def36e389566dda26",
+    "trials/memos-r100-n4-monitor/result.json": "57afcfa1960121d62c336b7b442a55f7fd2b0356aa0a7a1893258b293c2ba8e2",
+    "trials/memos-r100-n4-direct/samples.jsonl": "471e50a7a8e432c1418e51bed493334af38bc4f5a0589a97cb6bcbffa0ecec16",
+    "trials/memos-r100-n4-direct/resources.json": "c5f3d8139d66932c2fd12646d1d8310c15384979f24e5f33d9a5c4c7f79902c8",
+    "trials/memos-r100-n4-direct/result.json": "cf0518f85926ff4e56e7d2f9d0b543d4689b52f2c7f0565c033716169c48ddcb",
+    "trials/memos-r100-n4-proxy/samples.jsonl": "8df1b7d4d601babbf5e9f41c29a79dfdccd229a950d6995b0e9e38637f1bde7e",
+    "trials/memos-r100-n4-proxy/resources.json": "8e983ade25853cdd59c944137e161c4d9682a3bc3504be7402acb7b6974556a8",
+    "trials/memos-r100-n4-proxy/result.json": "27cd12e546c32dde2b83f280bfaa1f920da3d3217c948d04f1f98b68a2caa96f",
+    "trials/memos-r100-n5-direct/samples.jsonl": "cdc7d4d8bf58e45896e7925213f909eb4f96eb95931be8376c96bb17d904e1de",
+    "trials/memos-r100-n5-direct/resources.json": "343f48894caa1ac45c5a5b5adc77cdde54738d71953b829954cd9d173f8ad4a5",
+    "trials/memos-r100-n5-direct/result.json": "7c3c81e5086a9b58894f44c086dbf10bfd2d2911dd4ee903354ab4a10807d2e1",
+    "trials/memos-r100-n5-proxy/samples.jsonl": "a24a9efe12781b24dd9b4b287a14d68086b37565a990fdff0e0e91b5fe5e0c04",
+    "trials/memos-r100-n5-proxy/resources.json": "7b933ad2d8e3ed4f073b8d03f62d031659d1c0ce9e898ad504015896f12f2df7",
+    "trials/memos-r100-n5-proxy/result.json": "64c568c19469a77c56371a3111e85a013b619a69544c2f41e72a27561f86122a",
+    "trials/memos-r100-n5-monitor/samples.jsonl": "68c71254ad629d3eca3c27f073411e131fc16789dc8f0d5832a54c0d53f6292e",
+    "trials/memos-r100-n5-monitor/resources.json": "f7e3050c3e634ea2c4f02cc6bb6b31bccb5b60f0022640c2f5b8973f39032c40",
+    "trials/memos-r100-n5-monitor/result.json": "96a9f7cc2b3d610890885ea13f21569ccbd7e7345967da4b3effaf727e927644",
+    "trials/memos-r200-n0-proxy/samples.jsonl": "c7c6c433dc869e9eba7780b61f9db7a2e5591a8096436dd84678d3e20b158f80",
+    "trials/memos-r200-n0-proxy/resources.json": "88d5599a5b0ed94b18411ca3df159281bb9eecbad54236ccfa658c2510c917b0",
+    "trials/memos-r200-n0-proxy/result.json": "a50a025fdc7c59a00eacf56cc629be4ae2c943c60f9e9342b23657467cbde584",
+    "trials/memos-r200-n0-monitor/samples.jsonl": "e30780b63eef1c89b27820519de27949d2e0263569e78059631696dfa9b37b5e",
+    "trials/memos-r200-n0-monitor/resources.json": "464c965193952356ab6856bf0f6b6899cdd46be065c39a91aaa7dc71a206e325",
+    "trials/memos-r200-n0-monitor/result.json": "bfee007d00d339c84e35e9ae3af85526d2d2c06b039194b46ae0b948cfe88c57",
+    "trials/memos-r200-n0-direct/samples.jsonl": "bfe92a565084a77c102a64b2f947e60ed904c98a4121c0dfa6a1fb89f2d69652",
+    "trials/memos-r200-n0-direct/resources.json": "ca1b581a5deb6a3e2dbabb1f0eb8172e15495629e1b31e14c5ab9e81840946de",
+    "trials/memos-r200-n0-direct/result.json": "5449dbc5f8d47dccb37dae66685a9c081c773ed05fc3a531fe6151ce3ba75074",
+    "trials/memos-r200-n1-monitor/samples.jsonl": "838046f0d6d9d8554bcecbde8b24118e02ac9c9255a5407646dc4df91fa719dd",
+    "trials/memos-r200-n1-monitor/resources.json": "1162bed73f66798ba3d1b3bce55ef527005bc37971edbe9fca1c6f58731e5cc8",
+    "trials/memos-r200-n1-monitor/result.json": "bed640e84b3d79594c74a4068eab7a9faa3b33352d4fc4f6f7602561e8ff8fe6",
+    "trials/memos-r200-n1-direct/samples.jsonl": "151dc4f3793cbbca7cff1e107969c71822b00d4c12ff2b8e3ad19882910f97ad",
+    "trials/memos-r200-n1-direct/resources.json": "3f4de3b5d224763092af74cfa9bfe5b396e079cdd1bac1a97cb660ac308b35ce",
+    "trials/memos-r200-n1-direct/result.json": "7acce837114cac6a8ef4863a393ad7680032db1334b722e18d6526f022ee78bf",
+    "trials/memos-r200-n1-proxy/samples.jsonl": "2b2f1f53a918914870045d8b27addd63723668d5acaddca60a6f1ae5f8e10715",
+    "trials/memos-r200-n1-proxy/resources.json": "007bcda22607a8e54f7a1b5783cfa65de62179d50f1084de2e2915e6f1a5ad68",
+    "trials/memos-r200-n1-proxy/result.json": "16d86ec7c1bf3a2b3041111883c5db49606ef932bfc83dfc2a65d3a6faf75532",
+    "trials/memos-r200-n2-direct/samples.jsonl": "83937360c405309454f1e7e71d457c4e21fa1de824919ce36209051b12ba2d14",
+    "trials/memos-r200-n2-direct/resources.json": "f9a0f95a7b40c8caf55d3823dcb7feceff7cbf8bfa58107d60fbf8a2006bf257",
+    "trials/memos-r200-n2-direct/result.json": "90aa0abbb313ee9bbcf0be8453a832c2ec3c0ac3ba63983475639d9ae36288c9",
+    "trials/memos-r200-n2-proxy/samples.jsonl": "21618acf94803b4f9c74f298771c0af0adda867ae5aae1b26763d11b94ab1c38",
+    "trials/memos-r200-n2-proxy/resources.json": "373ec6c0c56875ce7fdce82b774612ca9e931112cea2fff89337b5b1a73efed2",
+    "trials/memos-r200-n2-proxy/result.json": "a61a962d15a1ccef6031e6077e23d8b81e141dd9c94d035f6cbcfc1988b62f6c",
+    "trials/memos-r200-n2-monitor/samples.jsonl": "45282f3b57016f7b9f53d4bccd8e0463648c74d8fa4fa260e3c7506c2f9be7e5",
+    "trials/memos-r200-n2-monitor/resources.json": "9b663ee00d61d526566daf7a6f20bf7609a15d1c2071bbe53d19861b83ef622d",
+    "trials/memos-r200-n2-monitor/result.json": "a8236d165f58b8719c08059e632615e1ac9c0811697e5f1b223211b9b2ec8014",
+    "trials/memos-r200-n3-proxy/samples.jsonl": "582cfd736a74977b41feba69992de7edf816a07daf57246bfc4d9bc2d620344e",
+    "trials/memos-r200-n3-proxy/resources.json": "d3127e59df8fbff56de51e2ca95508536ba7178e4f23e5b3effe180b89452fa5",
+    "trials/memos-r200-n3-proxy/result.json": "4b672ebf22b59870b0bce5d3859afc8d2c9107805660e7b8813ca02b8f78d2a9",
+    "trials/memos-r200-n3-monitor/samples.jsonl": "805df22ce3ebbdc9309ee732e234b9c09af0f37ef17be66cf87a330968a3de73",
+    "trials/memos-r200-n3-monitor/resources.json": "defe31ad5999d1627badc9dc45fd94fa8f5cb242c0380d0f276163c69b1fbfb6",
+    "trials/memos-r200-n3-monitor/result.json": "6c7e8f2f6edf75a8b0db6b33e43a19a0a542f5a98e9e9c4aa37d2df9193aa1b4",
+    "trials/memos-r200-n3-direct/samples.jsonl": "5bdf0293d5e73261e87d80424b93205a18dd957c3dd074575db27cbb02bcea70",
+    "trials/memos-r200-n3-direct/resources.json": "6fd30811baa6953138448c92ed1ca67288952c6fad9cd76d21753bd25b08f7cd",
+    "trials/memos-r200-n3-direct/result.json": "d7c7e21c51b9ca73d854114b71a86a8dbdc8db90ba1a0c20c532798adae7b28f",
+    "trials/memos-r200-n4-monitor/samples.jsonl": "d771b03eb7f0b8a015b93276bb756e40336f8602a2df07345f19f0c0c5a1baad",
+    "trials/memos-r200-n4-monitor/resources.json": "90f1fd3d51a5426280ff06e9a3542b486775caac7a40af793eca5a0e030687f3",
+    "trials/memos-r200-n4-monitor/result.json": "bb641385984a31170f3f3b2ac258f60c38b43a71cf2921439ad6e15e6877cf2b",
+    "trials/memos-r200-n4-direct/samples.jsonl": "7accb6ffc0bbd629d5e7e29ddc32921ffecba4b441bbe8d29a5a19606f63eb3d",
+    "trials/memos-r200-n4-direct/resources.json": "209a71e12b36bc99ac8b20b760202f22d8f51f8a3e581d9d5debaddc89fac926",
+    "trials/memos-r200-n4-direct/result.json": "cae22d51b042e9028cd7c58ebce5d93937690ad50faed5059242dfbd0f40db3f",
+    "trials/memos-r200-n4-proxy/samples.jsonl": "7f2c2f148556705bc8e27b094feebc11f737e220cc05052af4a5a8fddc952a40",
+    "trials/memos-r200-n4-proxy/resources.json": "c5b0779be9fc99ce6da3cc7aa590a5879987a2e338203784b0ad3a9623401c37",
+    "trials/memos-r200-n4-proxy/result.json": "510f6f3703272e0380fbe1e1bf16e3cd6625c0c7fd308961fd7e7e825875769e",
+    "trials/memos-r200-n5-direct/samples.jsonl": "f36fc4885da82cb62f751f0a7415c8ba5d03f80a9c6a9e3e2fa296ae6a26323c",
+    "trials/memos-r200-n5-direct/resources.json": "e0814f7ae73ee4b61af45bf18b8ec44104258614df29df7369e32f1180817a55",
+    "trials/memos-r200-n5-direct/result.json": "a2b1c3a69489798dd1b7e268eadc3b2a1578ac096a3c2868658178ef6e8eccd5",
+    "trials/memos-r200-n5-proxy/samples.jsonl": "1d0280842fb8414956f26f4cdf24ce4137b827b6949411b30a21f5844e3ba165",
+    "trials/memos-r200-n5-proxy/resources.json": "2a83f3d6ddce55c54854c79fe66c99af3b422de5e4dabace298bcbfbc195dab0",
+    "trials/memos-r200-n5-proxy/result.json": "e8692db5a03519c4f1833bbfda17f2a8c0481bb7127e199675e101cfd65ff6a7",
+    "trials/memos-r200-n5-monitor/samples.jsonl": "ee7dbd684982d373cc99c4f54d53d5c3da68ffefb4468eda99c14ac930182299",
+    "trials/memos-r200-n5-monitor/resources.json": "1bd24b4673deac702669a8ffc20bac70fbb3c244187835bbaf302a3be991cfd5",
+    "trials/memos-r200-n5-monitor/result.json": "b7925d9cf065cb01608d43c210488ef57a0e3339b37e6d4a66a40c1cb4b55a84"
+  },
+  "index_sha256": "646a82ab0ede081d122722dda77b7bb498e8dd9747624e43384086a2485bce9d",
+  "runtime_by_id": {
+    "juice-r10-n0-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r10-n1-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r10-n2-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r10-n3-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r10-n4-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r10-n5-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n0-monitor": {
+      "decisions": 1499,
+      "classified_by_status": {
+        "fired": 1499
+      },
+      "unindexed_errors_including_setup": {
+        "transport_error": 1
+      },
+      "without_decision": [
+        {
+          "measurement_id": "measure-1187",
+          "http_status": 502,
+          "error_type": null
+        }
+      ],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n1-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 1500
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n2-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 1500
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n3-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 1500
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n4-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 1500
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r50-n5-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 1500
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n0-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n1-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n2-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n3-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n4-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r100-n5-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 3000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n0-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n1-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n2-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n3-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n4-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "juice-r200-n5-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 6000
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n0-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n1-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n2-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n3-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n4-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r10-n5-monitor": {
+      "decisions": 300,
+      "classified_by_status": {
+        "fired": 300
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n0-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n1-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n2-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n3-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n4-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r50-n5-monitor": {
+      "decisions": 1500,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 541
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n0-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n1-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n2-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n3-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n4-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r100-n5-monitor": {
+      "decisions": 3000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 2041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n0-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 5041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n1-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 5041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n2-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 5041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n3-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 5041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n4-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 960,
+        "outside_model": 5040
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    },
+    "memos-r200-n5-monitor": {
+      "decisions": 6000,
+      "classified_by_status": {
+        "fired": 959,
+        "outside_model": 5041
+      },
+      "unindexed_errors_including_setup": {},
+      "without_decision": [],
+      "valid_without_fire": [],
+      "fired_without_valid_response": []
+    }
+  }
+}

@@ -1,0 +1,3935 @@
+{
+  "summary": {
+    "api": {
+      "cpu_seconds": 33.01,
+      "cpu_percent_one_core": 109.98759039638571,
+      "rss_start_bytes": 230428672,
+      "rss_end_bytes": 608534528,
+      "sampled_peak_rss_bytes": 641933312,
+      "samples": 301
+    },
+    "proxy": {
+      "cpu_seconds": 5.1899999999999995,
+      "cpu_percent_one_core": 17.292808062927655,
+      "rss_start_bytes": 73777152,
+      "rss_end_bytes": 77201408,
+      "sampled_peak_rss_bytes": 77201408,
+      "samples": 301
+    }
+  },
+  "samples": [
+    {
+      "at_ns": 41383124153037,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.32,
+          "rss_bytes": 230428672
+        },
+        "proxy": {
+          "cpu_seconds": 0.53,
+          "rss_bytes": 73777152
+        }
+      }
+    },
+    {
+      "at_ns": 41383225034687,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.45,
+          "rss_bytes": 231170048
+        },
+        "proxy": {
+          "cpu_seconds": 0.56,
+          "rss_bytes": 74063872
+        }
+      }
+    },
+    {
+      "at_ns": 41383325435887,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.59,
+          "rss_bytes": 236728320
+        },
+        "proxy": {
+          "cpu_seconds": 0.58,
+          "rss_bytes": 74244096
+        }
+      }
+    },
+    {
+      "at_ns": 41383425748178,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.73,
+          "rss_bytes": 240541696
+        },
+        "proxy": {
+          "cpu_seconds": 0.6,
+          "rss_bytes": 74371072
+        }
+      }
+    },
+    {
+      "at_ns": 41383526041434,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.85,
+          "rss_bytes": 243945472
+        },
+        "proxy": {
+          "cpu_seconds": 0.61,
+          "rss_bytes": 74457088
+        }
+      }
+    },
+    {
+      "at_ns": 41383626346760,
+      "processes": {
+        "api": {
+          "cpu_seconds": 3.99,
+          "rss_bytes": 250093568
+        },
+        "proxy": {
+          "cpu_seconds": 0.62,
+          "rss_bytes": 74510336
+        }
+      }
+    },
+    {
+      "at_ns": 41383726609214,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.12,
+          "rss_bytes": 252882944
+        },
+        "proxy": {
+          "cpu_seconds": 0.63,
+          "rss_bytes": 74584064
+        }
+      }
+    },
+    {
+      "at_ns": 41383826886183,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.26,
+          "rss_bytes": 255483904
+        },
+        "proxy": {
+          "cpu_seconds": 0.64,
+          "rss_bytes": 74641408
+        }
+      }
+    },
+    {
+      "at_ns": 41383927355545,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.4,
+          "rss_bytes": 259428352
+        },
+        "proxy": {
+          "cpu_seconds": 0.66,
+          "rss_bytes": 74727424
+        }
+      }
+    },
+    {
+      "at_ns": 41384027638577,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.55,
+          "rss_bytes": 263258112
+        },
+        "proxy": {
+          "cpu_seconds": 0.68,
+          "rss_bytes": 74772480
+        }
+      }
+    },
+    {
+      "at_ns": 41384128034314,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.69,
+          "rss_bytes": 266924032
+        },
+        "proxy": {
+          "cpu_seconds": 0.71,
+          "rss_bytes": 74809344
+        }
+      }
+    },
+    {
+      "at_ns": 41384228500074,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.82,
+          "rss_bytes": 270471168
+        },
+        "proxy": {
+          "cpu_seconds": 0.72,
+          "rss_bytes": 74809344
+        }
+      }
+    },
+    {
+      "at_ns": 41384328785683,
+      "processes": {
+        "api": {
+          "cpu_seconds": 4.94,
+          "rss_bytes": 276041728
+        },
+        "proxy": {
+          "cpu_seconds": 0.74,
+          "rss_bytes": 74817536
+        }
+      }
+    },
+    {
+      "at_ns": 41384429172056,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.07,
+          "rss_bytes": 279556096
+        },
+        "proxy": {
+          "cpu_seconds": 0.75,
+          "rss_bytes": 74821632
+        }
+      }
+    },
+    {
+      "at_ns": 41384529433937,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.2,
+          "rss_bytes": 283471872
+        },
+        "proxy": {
+          "cpu_seconds": 0.77,
+          "rss_bytes": 74838016
+        }
+      }
+    },
+    {
+      "at_ns": 41384629799164,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.32,
+          "rss_bytes": 287092736
+        },
+        "proxy": {
+          "cpu_seconds": 0.78,
+          "rss_bytes": 74878976
+        }
+      }
+    },
+    {
+      "at_ns": 41384730196540,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.44,
+          "rss_bytes": 290549760
+        },
+        "proxy": {
+          "cpu_seconds": 0.8,
+          "rss_bytes": 74940416
+        }
+      }
+    },
+    {
+      "at_ns": 41384830509486,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.55,
+          "rss_bytes": 294547456
+        },
+        "proxy": {
+          "cpu_seconds": 0.81,
+          "rss_bytes": 75014144
+        }
+      }
+    },
+    {
+      "at_ns": 41384930936897,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.7,
+          "rss_bytes": 299536384
+        },
+        "proxy": {
+          "cpu_seconds": 0.83,
+          "rss_bytes": 75014144
+        }
+      }
+    },
+    {
+      "at_ns": 41385031406404,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.83,
+          "rss_bytes": 305049600
+        },
+        "proxy": {
+          "cpu_seconds": 0.84,
+          "rss_bytes": 75014144
+        }
+      }
+    },
+    {
+      "at_ns": 41385131720894,
+      "processes": {
+        "api": {
+          "cpu_seconds": 5.96,
+          "rss_bytes": 309329920
+        },
+        "proxy": {
+          "cpu_seconds": 0.86,
+          "rss_bytes": 75018240
+        }
+      }
+    },
+    {
+      "at_ns": 41385232039020,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.08,
+          "rss_bytes": 313503744
+        },
+        "proxy": {
+          "cpu_seconds": 0.87,
+          "rss_bytes": 75026432
+        }
+      }
+    },
+    {
+      "at_ns": 41385332412793,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.2,
+          "rss_bytes": 317087744
+        },
+        "proxy": {
+          "cpu_seconds": 0.89,
+          "rss_bytes": 75034624
+        }
+      }
+    },
+    {
+      "at_ns": 41385432732859,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.31,
+          "rss_bytes": 321150976
+        },
+        "proxy": {
+          "cpu_seconds": 0.91,
+          "rss_bytes": 75067392
+        }
+      }
+    },
+    {
+      "at_ns": 41385533063301,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.45,
+          "rss_bytes": 326758400
+        },
+        "proxy": {
+          "cpu_seconds": 0.92,
+          "rss_bytes": 75112448
+        }
+      }
+    },
+    {
+      "at_ns": 41385633420244,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.57,
+          "rss_bytes": 332652544
+        },
+        "proxy": {
+          "cpu_seconds": 0.93,
+          "rss_bytes": 75177984
+        }
+      }
+    },
+    {
+      "at_ns": 41385733764965,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.69,
+          "rss_bytes": 336617472
+        },
+        "proxy": {
+          "cpu_seconds": 0.95,
+          "rss_bytes": 75177984
+        }
+      }
+    },
+    {
+      "at_ns": 41385834091210,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.81,
+          "rss_bytes": 341131264
+        },
+        "proxy": {
+          "cpu_seconds": 0.98,
+          "rss_bytes": 75177984
+        }
+      }
+    },
+    {
+      "at_ns": 41385934438683,
+      "processes": {
+        "api": {
+          "cpu_seconds": 6.93,
+          "rss_bytes": 346284032
+        },
+        "proxy": {
+          "cpu_seconds": 0.99,
+          "rss_bytes": 75186176
+        }
+      }
+    },
+    {
+      "at_ns": 41386034759980,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.06,
+          "rss_bytes": 351363072
+        },
+        "proxy": {
+          "cpu_seconds": 1.03,
+          "rss_bytes": 75190272
+        }
+      }
+    },
+    {
+      "at_ns": 41386135032043,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.2,
+          "rss_bytes": 356945920
+        },
+        "proxy": {
+          "cpu_seconds": 1.05,
+          "rss_bytes": 75198464
+        }
+      }
+    },
+    {
+      "at_ns": 41386235382703,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.32,
+          "rss_bytes": 361537536
+        },
+        "proxy": {
+          "cpu_seconds": 1.06,
+          "rss_bytes": 75255808
+        }
+      }
+    },
+    {
+      "at_ns": 41386335693338,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.45,
+          "rss_bytes": 367308800
+        },
+        "proxy": {
+          "cpu_seconds": 1.09,
+          "rss_bytes": 75333632
+        }
+      }
+    },
+    {
+      "at_ns": 41386436018261,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.72,
+          "rss_bytes": 278335488
+        },
+        "proxy": {
+          "cpu_seconds": 1.1,
+          "rss_bytes": 75333632
+        }
+      }
+    },
+    {
+      "at_ns": 41386536326212,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.84,
+          "rss_bytes": 278335488
+        },
+        "proxy": {
+          "cpu_seconds": 1.11,
+          "rss_bytes": 75333632
+        }
+      }
+    },
+    {
+      "at_ns": 41386636647719,
+      "processes": {
+        "api": {
+          "cpu_seconds": 7.96,
+          "rss_bytes": 278495232
+        },
+        "proxy": {
+          "cpu_seconds": 1.13,
+          "rss_bytes": 75337728
+        }
+      }
+    },
+    {
+      "at_ns": 41386736936444,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.09,
+          "rss_bytes": 278495232
+        },
+        "proxy": {
+          "cpu_seconds": 1.15,
+          "rss_bytes": 75345920
+        }
+      }
+    },
+    {
+      "at_ns": 41386837254596,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.22,
+          "rss_bytes": 278609920
+        },
+        "proxy": {
+          "cpu_seconds": 1.17,
+          "rss_bytes": 75358208
+        }
+      }
+    },
+    {
+      "at_ns": 41386937541046,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.34,
+          "rss_bytes": 278659072
+        },
+        "proxy": {
+          "cpu_seconds": 1.19,
+          "rss_bytes": 75427840
+        }
+      }
+    },
+    {
+      "at_ns": 41387037873241,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.46,
+          "rss_bytes": 278806528
+        },
+        "proxy": {
+          "cpu_seconds": 1.2,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387138451968,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.62,
+          "rss_bytes": 282427392
+        },
+        "proxy": {
+          "cpu_seconds": 1.24,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387238827101,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.73,
+          "rss_bytes": 286486528
+        },
+        "proxy": {
+          "cpu_seconds": 1.26,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387339123989,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.88,
+          "rss_bytes": 292270080
+        },
+        "proxy": {
+          "cpu_seconds": 1.28,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387439476537,
+      "processes": {
+        "api": {
+          "cpu_seconds": 8.99,
+          "rss_bytes": 296566784
+        },
+        "proxy": {
+          "cpu_seconds": 1.3,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387539801901,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.13,
+          "rss_bytes": 300883968
+        },
+        "proxy": {
+          "cpu_seconds": 1.32,
+          "rss_bytes": 75497472
+        }
+      }
+    },
+    {
+      "at_ns": 41387640120706,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.25,
+          "rss_bytes": 307257344
+        },
+        "proxy": {
+          "cpu_seconds": 1.33,
+          "rss_bytes": 75501568
+        }
+      }
+    },
+    {
+      "at_ns": 41387740826824,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.37,
+          "rss_bytes": 311554048
+        },
+        "proxy": {
+          "cpu_seconds": 1.35,
+          "rss_bytes": 75501568
+        }
+      }
+    },
+    {
+      "at_ns": 41387841259506,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.49,
+          "rss_bytes": 315850752
+        },
+        "proxy": {
+          "cpu_seconds": 1.37,
+          "rss_bytes": 75501568
+        }
+      }
+    },
+    {
+      "at_ns": 41387941565927,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.61,
+          "rss_bytes": 320131072
+        },
+        "proxy": {
+          "cpu_seconds": 1.39,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388041950788,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.73,
+          "rss_bytes": 324444160
+        },
+        "proxy": {
+          "cpu_seconds": 1.41,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388142374064,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.85,
+          "rss_bytes": 328806400
+        },
+        "proxy": {
+          "cpu_seconds": 1.43,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388242834192,
+      "processes": {
+        "api": {
+          "cpu_seconds": 9.99,
+          "rss_bytes": 335294464
+        },
+        "proxy": {
+          "cpu_seconds": 1.45,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388343122087,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.11,
+          "rss_bytes": 339636224
+        },
+        "proxy": {
+          "cpu_seconds": 1.48,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388443421092,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.23,
+          "rss_bytes": 343969792
+        },
+        "proxy": {
+          "cpu_seconds": 1.5,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388543851994,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.35,
+          "rss_bytes": 348270592
+        },
+        "proxy": {
+          "cpu_seconds": 1.51,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388644150155,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.48,
+          "rss_bytes": 352378880
+        },
+        "proxy": {
+          "cpu_seconds": 1.54,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388744491993,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.59,
+          "rss_bytes": 356691968
+        },
+        "proxy": {
+          "cpu_seconds": 1.55,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388844844473,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.73,
+          "rss_bytes": 363229184
+        },
+        "proxy": {
+          "cpu_seconds": 1.57,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41388945430632,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.85,
+          "rss_bytes": 367542272
+        },
+        "proxy": {
+          "cpu_seconds": 1.59,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41389045718499,
+      "processes": {
+        "api": {
+          "cpu_seconds": 10.97,
+          "rss_bytes": 371859456
+        },
+        "proxy": {
+          "cpu_seconds": 1.61,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41389146018865,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.09,
+          "rss_bytes": 376254464
+        },
+        "proxy": {
+          "cpu_seconds": 1.63,
+          "rss_bytes": 75522048
+        }
+      }
+    },
+    {
+      "at_ns": 41389246284633,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.2,
+          "rss_bytes": 380633088
+        },
+        "proxy": {
+          "cpu_seconds": 1.66,
+          "rss_bytes": 75526144
+        }
+      }
+    },
+    {
+      "at_ns": 41389346572581,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.32,
+          "rss_bytes": 384983040
+        },
+        "proxy": {
+          "cpu_seconds": 1.67,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389446881292,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.45,
+          "rss_bytes": 392290304
+        },
+        "proxy": {
+          "cpu_seconds": 1.69,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389547181909,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.61,
+          "rss_bytes": 400519168
+        },
+        "proxy": {
+          "cpu_seconds": 1.71,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389647514150,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.73,
+          "rss_bytes": 405594112
+        },
+        "proxy": {
+          "cpu_seconds": 1.73,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389747817305,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.85,
+          "rss_bytes": 410275840
+        },
+        "proxy": {
+          "cpu_seconds": 1.74,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389848152929,
+      "processes": {
+        "api": {
+          "cpu_seconds": 11.99,
+          "rss_bytes": 416149504
+        },
+        "proxy": {
+          "cpu_seconds": 1.76,
+          "rss_bytes": 75530240
+        }
+      }
+    },
+    {
+      "at_ns": 41389948559369,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.12,
+          "rss_bytes": 420491264
+        },
+        "proxy": {
+          "cpu_seconds": 1.78,
+          "rss_bytes": 75534336
+        }
+      }
+    },
+    {
+      "at_ns": 41390048954007,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.24,
+          "rss_bytes": 427216896
+        },
+        "proxy": {
+          "cpu_seconds": 1.8,
+          "rss_bytes": 75542528
+        }
+      }
+    },
+    {
+      "at_ns": 41390149333724,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.37,
+          "rss_bytes": 432820224
+        },
+        "proxy": {
+          "cpu_seconds": 1.83,
+          "rss_bytes": 75575296
+        }
+      }
+    },
+    {
+      "at_ns": 41390249772876,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.48,
+          "rss_bytes": 437350400
+        },
+        "proxy": {
+          "cpu_seconds": 1.84,
+          "rss_bytes": 75575296
+        }
+      }
+    },
+    {
+      "at_ns": 41390350202632,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.6,
+          "rss_bytes": 442322944
+        },
+        "proxy": {
+          "cpu_seconds": 1.86,
+          "rss_bytes": 75575296
+        }
+      }
+    },
+    {
+      "at_ns": 41390450535276,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.73,
+          "rss_bytes": 447569920
+        },
+        "proxy": {
+          "cpu_seconds": 1.88,
+          "rss_bytes": 75575296
+        }
+      }
+    },
+    {
+      "at_ns": 41390550984128,
+      "processes": {
+        "api": {
+          "cpu_seconds": 12.86,
+          "rss_bytes": 453316608
+        },
+        "proxy": {
+          "cpu_seconds": 1.9,
+          "rss_bytes": 75579392
+        }
+      }
+    },
+    {
+      "at_ns": 41390651301126,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.0,
+          "rss_bytes": 458125312
+        },
+        "proxy": {
+          "cpu_seconds": 1.91,
+          "rss_bytes": 75595776
+        }
+      }
+    },
+    {
+      "at_ns": 41390751632567,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.12,
+          "rss_bytes": 463220736
+        },
+        "proxy": {
+          "cpu_seconds": 1.93,
+          "rss_bytes": 75661312
+        }
+      }
+    },
+    {
+      "at_ns": 41390852024836,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.26,
+          "rss_bytes": 470315008
+        },
+        "proxy": {
+          "cpu_seconds": 1.95,
+          "rss_bytes": 75685888
+        }
+      }
+    },
+    {
+      "at_ns": 41390952393489,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.38,
+          "rss_bytes": 475332608
+        },
+        "proxy": {
+          "cpu_seconds": 1.97,
+          "rss_bytes": 75685888
+        }
+      }
+    },
+    {
+      "at_ns": 41391052733610,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.5,
+          "rss_bytes": 480706560
+        },
+        "proxy": {
+          "cpu_seconds": 1.99,
+          "rss_bytes": 75685888
+        }
+      }
+    },
+    {
+      "at_ns": 41391153028970,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.63,
+          "rss_bytes": 485900288
+        },
+        "proxy": {
+          "cpu_seconds": 2.01,
+          "rss_bytes": 75694080
+        }
+      }
+    },
+    {
+      "at_ns": 41391253356892,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.74,
+          "rss_bytes": 490864640
+        },
+        "proxy": {
+          "cpu_seconds": 2.03,
+          "rss_bytes": 75706368
+        }
+      }
+    },
+    {
+      "at_ns": 41391353807526,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.86,
+          "rss_bytes": 495726592
+        },
+        "proxy": {
+          "cpu_seconds": 2.05,
+          "rss_bytes": 75759616
+        }
+      }
+    },
+    {
+      "at_ns": 41391454181973,
+      "processes": {
+        "api": {
+          "cpu_seconds": 13.98,
+          "rss_bytes": 500842496
+        },
+        "proxy": {
+          "cpu_seconds": 2.07,
+          "rss_bytes": 75825152
+        }
+      }
+    },
+    {
+      "at_ns": 41391554593557,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.1,
+          "rss_bytes": 505868288
+        },
+        "proxy": {
+          "cpu_seconds": 2.09,
+          "rss_bytes": 75825152
+        }
+      }
+    },
+    {
+      "at_ns": 41391654884455,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.22,
+          "rss_bytes": 510910464
+        },
+        "proxy": {
+          "cpu_seconds": 2.1,
+          "rss_bytes": 75829248
+        }
+      }
+    },
+    {
+      "at_ns": 41391755217156,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.34,
+          "rss_bytes": 515883008
+        },
+        "proxy": {
+          "cpu_seconds": 2.12,
+          "rss_bytes": 75837440
+        }
+      }
+    },
+    {
+      "at_ns": 41391855523752,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.46,
+          "rss_bytes": 520986624
+        },
+        "proxy": {
+          "cpu_seconds": 2.14,
+          "rss_bytes": 75845632
+        }
+      }
+    },
+    {
+      "at_ns": 41391955800591,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.58,
+          "rss_bytes": 526065664
+        },
+        "proxy": {
+          "cpu_seconds": 2.17,
+          "rss_bytes": 75870208
+        }
+      }
+    },
+    {
+      "at_ns": 41392056534241,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.71,
+          "rss_bytes": 533495808
+        },
+        "proxy": {
+          "cpu_seconds": 2.18,
+          "rss_bytes": 75939840
+        }
+      }
+    },
+    {
+      "at_ns": 41392156884093,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.83,
+          "rss_bytes": 538550272
+        },
+        "proxy": {
+          "cpu_seconds": 2.2,
+          "rss_bytes": 75980800
+        }
+      }
+    },
+    {
+      "at_ns": 41392257293370,
+      "processes": {
+        "api": {
+          "cpu_seconds": 14.95,
+          "rss_bytes": 543608832
+        },
+        "proxy": {
+          "cpu_seconds": 2.22,
+          "rss_bytes": 75980800
+        }
+      }
+    },
+    {
+      "at_ns": 41392357610808,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.07,
+          "rss_bytes": 548671488
+        },
+        "proxy": {
+          "cpu_seconds": 2.24,
+          "rss_bytes": 75984896
+        }
+      }
+    },
+    {
+      "at_ns": 41392457918051,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.19,
+          "rss_bytes": 553795584
+        },
+        "proxy": {
+          "cpu_seconds": 2.26,
+          "rss_bytes": 75993088
+        }
+      }
+    },
+    {
+      "at_ns": 41392558258675,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.31,
+          "rss_bytes": 558817280
+        },
+        "proxy": {
+          "cpu_seconds": 2.28,
+          "rss_bytes": 76005376
+        }
+      }
+    },
+    {
+      "at_ns": 41392658586789,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.44,
+          "rss_bytes": 564346880
+        },
+        "proxy": {
+          "cpu_seconds": 2.3,
+          "rss_bytes": 76050432
+        }
+      }
+    },
+    {
+      "at_ns": 41392758855689,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.56,
+          "rss_bytes": 569212928
+        },
+        "proxy": {
+          "cpu_seconds": 2.32,
+          "rss_bytes": 76128256
+        }
+      }
+    },
+    {
+      "at_ns": 41392859195151,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.68,
+          "rss_bytes": 574201856
+        },
+        "proxy": {
+          "cpu_seconds": 2.33,
+          "rss_bytes": 76128256
+        }
+      }
+    },
+    {
+      "at_ns": 41392959643435,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.81,
+          "rss_bytes": 579653632
+        },
+        "proxy": {
+          "cpu_seconds": 2.35,
+          "rss_bytes": 76132352
+        }
+      }
+    },
+    {
+      "at_ns": 41393060111297,
+      "processes": {
+        "api": {
+          "cpu_seconds": 15.92,
+          "rss_bytes": 586719232
+        },
+        "proxy": {
+          "cpu_seconds": 2.38,
+          "rss_bytes": 76136448
+        }
+      }
+    },
+    {
+      "at_ns": 41393160544639,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.05,
+          "rss_bytes": 591765504
+        },
+        "proxy": {
+          "cpu_seconds": 2.39,
+          "rss_bytes": 76148736
+        }
+      }
+    },
+    {
+      "at_ns": 41393260818313,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.2,
+          "rss_bytes": 598401024
+        },
+        "proxy": {
+          "cpu_seconds": 2.41,
+          "rss_bytes": 76165120
+        }
+      }
+    },
+    {
+      "at_ns": 41393361169857,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.32,
+          "rss_bytes": 602755072
+        },
+        "proxy": {
+          "cpu_seconds": 2.43,
+          "rss_bytes": 76234752
+        }
+      }
+    },
+    {
+      "at_ns": 41393461471706,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.44,
+          "rss_bytes": 607318016
+        },
+        "proxy": {
+          "cpu_seconds": 2.45,
+          "rss_bytes": 76283904
+        }
+      }
+    },
+    {
+      "at_ns": 41393561769308,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.59,
+          "rss_bytes": 613314560
+        },
+        "proxy": {
+          "cpu_seconds": 2.46,
+          "rss_bytes": 76283904
+        }
+      }
+    },
+    {
+      "at_ns": 41393662125280,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.71,
+          "rss_bytes": 617361408
+        },
+        "proxy": {
+          "cpu_seconds": 2.48,
+          "rss_bytes": 76283904
+        }
+      }
+    },
+    {
+      "at_ns": 41393762477406,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.83,
+          "rss_bytes": 622133248
+        },
+        "proxy": {
+          "cpu_seconds": 2.5,
+          "rss_bytes": 76296192
+        }
+      }
+    },
+    {
+      "at_ns": 41393862806867,
+      "processes": {
+        "api": {
+          "cpu_seconds": 16.95,
+          "rss_bytes": 627396608
+        },
+        "proxy": {
+          "cpu_seconds": 2.52,
+          "rss_bytes": 76300288
+        }
+      }
+    },
+    {
+      "at_ns": 41393963180092,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.07,
+          "rss_bytes": 632299520
+        },
+        "proxy": {
+          "cpu_seconds": 2.54,
+          "rss_bytes": 76324864
+        }
+      }
+    },
+    {
+      "at_ns": 41394063594517,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.32,
+          "rss_bytes": 641933312
+        },
+        "proxy": {
+          "cpu_seconds": 2.55,
+          "rss_bytes": 76353536
+        }
+      }
+    },
+    {
+      "at_ns": 41394164366843,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.5,
+          "rss_bytes": 341696512
+        },
+        "proxy": {
+          "cpu_seconds": 2.56,
+          "rss_bytes": 76394496
+        }
+      }
+    },
+    {
+      "at_ns": 41394264709106,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.62,
+          "rss_bytes": 341696512
+        },
+        "proxy": {
+          "cpu_seconds": 2.57,
+          "rss_bytes": 76435456
+        }
+      }
+    },
+    {
+      "at_ns": 41394365069283,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.75,
+          "rss_bytes": 341696512
+        },
+        "proxy": {
+          "cpu_seconds": 2.59,
+          "rss_bytes": 76435456
+        }
+      }
+    },
+    {
+      "at_ns": 41394465391373,
+      "processes": {
+        "api": {
+          "cpu_seconds": 17.87,
+          "rss_bytes": 341819392
+        },
+        "proxy": {
+          "cpu_seconds": 2.61,
+          "rss_bytes": 76439552
+        }
+      }
+    },
+    {
+      "at_ns": 41394565824884,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.0,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.63,
+          "rss_bytes": 76439552
+        }
+      }
+    },
+    {
+      "at_ns": 41394666219588,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.12,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.64,
+          "rss_bytes": 76455936
+        }
+      }
+    },
+    {
+      "at_ns": 41394766489065,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.24,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.66,
+          "rss_bytes": 76513280
+        }
+      }
+    },
+    {
+      "at_ns": 41394866992583,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.35,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.68,
+          "rss_bytes": 76578816
+        }
+      }
+    },
+    {
+      "at_ns": 41394967482332,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.48,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.7,
+          "rss_bytes": 76578816
+        }
+      }
+    },
+    {
+      "at_ns": 41395067890834,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.6,
+          "rss_bytes": 341835776
+        },
+        "proxy": {
+          "cpu_seconds": 2.72,
+          "rss_bytes": 76582912
+        }
+      }
+    },
+    {
+      "at_ns": 41395168307423,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.72,
+          "rss_bytes": 342175744
+        },
+        "proxy": {
+          "cpu_seconds": 2.74,
+          "rss_bytes": 76587008
+        }
+      }
+    },
+    {
+      "at_ns": 41395268629633,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.84,
+          "rss_bytes": 346165248
+        },
+        "proxy": {
+          "cpu_seconds": 2.76,
+          "rss_bytes": 76599296
+        }
+      }
+    },
+    {
+      "at_ns": 41395368991901,
+      "processes": {
+        "api": {
+          "cpu_seconds": 18.97,
+          "rss_bytes": 352567296
+        },
+        "proxy": {
+          "cpu_seconds": 2.78,
+          "rss_bytes": 76652544
+        }
+      }
+    },
+    {
+      "at_ns": 41395469319977,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.1,
+          "rss_bytes": 356933632
+        },
+        "proxy": {
+          "cpu_seconds": 2.8,
+          "rss_bytes": 76722176
+        }
+      }
+    },
+    {
+      "at_ns": 41395569650023,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.21,
+          "rss_bytes": 361373696
+        },
+        "proxy": {
+          "cpu_seconds": 2.82,
+          "rss_bytes": 76726272
+        }
+      }
+    },
+    {
+      "at_ns": 41395669965258,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.33,
+          "rss_bytes": 365510656
+        },
+        "proxy": {
+          "cpu_seconds": 2.84,
+          "rss_bytes": 76730368
+        }
+      }
+    },
+    {
+      "at_ns": 41395770448668,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.46,
+          "rss_bytes": 369827840
+        },
+        "proxy": {
+          "cpu_seconds": 2.85,
+          "rss_bytes": 76738560
+        }
+      }
+    },
+    {
+      "at_ns": 41395870759051,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.58,
+          "rss_bytes": 373719040
+        },
+        "proxy": {
+          "cpu_seconds": 2.88,
+          "rss_bytes": 76742656
+        }
+      }
+    },
+    {
+      "at_ns": 41395971120053,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.7,
+          "rss_bytes": 377757696
+        },
+        "proxy": {
+          "cpu_seconds": 2.9,
+          "rss_bytes": 76763136
+        }
+      }
+    },
+    {
+      "at_ns": 41396071457884,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.83,
+          "rss_bytes": 381263872
+        },
+        "proxy": {
+          "cpu_seconds": 2.92,
+          "rss_bytes": 76836864
+        }
+      }
+    },
+    {
+      "at_ns": 41396171769453,
+      "processes": {
+        "api": {
+          "cpu_seconds": 19.94,
+          "rss_bytes": 384573440
+        },
+        "proxy": {
+          "cpu_seconds": 2.94,
+          "rss_bytes": 76865536
+        }
+      }
+    },
+    {
+      "at_ns": 41396272185526,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.06,
+          "rss_bytes": 386777088
+        },
+        "proxy": {
+          "cpu_seconds": 2.96,
+          "rss_bytes": 76869632
+        }
+      }
+    },
+    {
+      "at_ns": 41396372486382,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.17,
+          "rss_bytes": 388182016
+        },
+        "proxy": {
+          "cpu_seconds": 2.97,
+          "rss_bytes": 76873728
+        }
+      }
+    },
+    {
+      "at_ns": 41396472800483,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.27,
+          "rss_bytes": 389472256
+        },
+        "proxy": {
+          "cpu_seconds": 2.99,
+          "rss_bytes": 76873728
+        }
+      }
+    },
+    {
+      "at_ns": 41396573162074,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.37,
+          "rss_bytes": 390750208
+        },
+        "proxy": {
+          "cpu_seconds": 3.01,
+          "rss_bytes": 76881920
+        }
+      }
+    },
+    {
+      "at_ns": 41396673483667,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.47,
+          "rss_bytes": 392032256
+        },
+        "proxy": {
+          "cpu_seconds": 3.03,
+          "rss_bytes": 76886016
+        }
+      }
+    },
+    {
+      "at_ns": 41396773793819,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.56,
+          "rss_bytes": 393302016
+        },
+        "proxy": {
+          "cpu_seconds": 3.04,
+          "rss_bytes": 76890112
+        }
+      }
+    },
+    {
+      "at_ns": 41396874116882,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.66,
+          "rss_bytes": 394596352
+        },
+        "proxy": {
+          "cpu_seconds": 3.06,
+          "rss_bytes": 76894208
+        }
+      }
+    },
+    {
+      "at_ns": 41396974453938,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.75,
+          "rss_bytes": 395862016
+        },
+        "proxy": {
+          "cpu_seconds": 3.07,
+          "rss_bytes": 76898304
+        }
+      }
+    },
+    {
+      "at_ns": 41397074773761,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.87,
+          "rss_bytes": 397180928
+        },
+        "proxy": {
+          "cpu_seconds": 3.09,
+          "rss_bytes": 76902400
+        }
+      }
+    },
+    {
+      "at_ns": 41397175290801,
+      "processes": {
+        "api": {
+          "cpu_seconds": 20.97,
+          "rss_bytes": 398462976
+        },
+        "proxy": {
+          "cpu_seconds": 3.1,
+          "rss_bytes": 76906496
+        }
+      }
+    },
+    {
+      "at_ns": 41397275544852,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.06,
+          "rss_bytes": 399749120
+        },
+        "proxy": {
+          "cpu_seconds": 3.12,
+          "rss_bytes": 76914688
+        }
+      }
+    },
+    {
+      "at_ns": 41397375796053,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.16,
+          "rss_bytes": 401031168
+        },
+        "proxy": {
+          "cpu_seconds": 3.14,
+          "rss_bytes": 76918784
+        }
+      }
+    },
+    {
+      "at_ns": 41397476192396,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.27,
+          "rss_bytes": 402432000
+        },
+        "proxy": {
+          "cpu_seconds": 3.15,
+          "rss_bytes": 76926976
+        }
+      }
+    },
+    {
+      "at_ns": 41397576441031,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.36,
+          "rss_bytes": 403714048
+        },
+        "proxy": {
+          "cpu_seconds": 3.18,
+          "rss_bytes": 76935168
+        }
+      }
+    },
+    {
+      "at_ns": 41397676704408,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.45,
+          "rss_bytes": 405106688
+        },
+        "proxy": {
+          "cpu_seconds": 3.19,
+          "rss_bytes": 76939264
+        }
+      }
+    },
+    {
+      "at_ns": 41397776978607,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.55,
+          "rss_bytes": 406388736
+        },
+        "proxy": {
+          "cpu_seconds": 3.21,
+          "rss_bytes": 76943360
+        }
+      }
+    },
+    {
+      "at_ns": 41397877405056,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.65,
+          "rss_bytes": 407674880
+        },
+        "proxy": {
+          "cpu_seconds": 3.23,
+          "rss_bytes": 76947456
+        }
+      }
+    },
+    {
+      "at_ns": 41397977730362,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.75,
+          "rss_bytes": 409063424
+        },
+        "proxy": {
+          "cpu_seconds": 3.24,
+          "rss_bytes": 76951552
+        }
+      }
+    },
+    {
+      "at_ns": 41398078037102,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.85,
+          "rss_bytes": 410345472
+        },
+        "proxy": {
+          "cpu_seconds": 3.26,
+          "rss_bytes": 76955648
+        }
+      }
+    },
+    {
+      "at_ns": 41398178342910,
+      "processes": {
+        "api": {
+          "cpu_seconds": 21.95,
+          "rss_bytes": 411627520
+        },
+        "proxy": {
+          "cpu_seconds": 3.27,
+          "rss_bytes": 76963840
+        }
+      }
+    },
+    {
+      "at_ns": 41398278646075,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.04,
+          "rss_bytes": 412901376
+        },
+        "proxy": {
+          "cpu_seconds": 3.29,
+          "rss_bytes": 76963840
+        }
+      }
+    },
+    {
+      "at_ns": 41398379074291,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.13,
+          "rss_bytes": 414179328
+        },
+        "proxy": {
+          "cpu_seconds": 3.3,
+          "rss_bytes": 76963840
+        }
+      }
+    },
+    {
+      "at_ns": 41398479382272,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.23,
+          "rss_bytes": 415473664
+        },
+        "proxy": {
+          "cpu_seconds": 3.32,
+          "rss_bytes": 76967936
+        }
+      }
+    },
+    {
+      "at_ns": 41398579795752,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.33,
+          "rss_bytes": 416796672
+        },
+        "proxy": {
+          "cpu_seconds": 3.34,
+          "rss_bytes": 76972032
+        }
+      }
+    },
+    {
+      "at_ns": 41398680231318,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.43,
+          "rss_bytes": 418107392
+        },
+        "proxy": {
+          "cpu_seconds": 3.36,
+          "rss_bytes": 76972032
+        }
+      }
+    },
+    {
+      "at_ns": 41398780560481,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.52,
+          "rss_bytes": 419385344
+        },
+        "proxy": {
+          "cpu_seconds": 3.37,
+          "rss_bytes": 76972032
+        }
+      }
+    },
+    {
+      "at_ns": 41398880900238,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.62,
+          "rss_bytes": 420655104
+        },
+        "proxy": {
+          "cpu_seconds": 3.39,
+          "rss_bytes": 76980224
+        }
+      }
+    },
+    {
+      "at_ns": 41398981314624,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.71,
+          "rss_bytes": 421933056
+        },
+        "proxy": {
+          "cpu_seconds": 3.4,
+          "rss_bytes": 76980224
+        }
+      }
+    },
+    {
+      "at_ns": 41399081718642,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.82,
+          "rss_bytes": 423227392
+        },
+        "proxy": {
+          "cpu_seconds": 3.42,
+          "rss_bytes": 76980224
+        }
+      }
+    },
+    {
+      "at_ns": 41399182128212,
+      "processes": {
+        "api": {
+          "cpu_seconds": 22.91,
+          "rss_bytes": 424628224
+        },
+        "proxy": {
+          "cpu_seconds": 3.43,
+          "rss_bytes": 76980224
+        }
+      }
+    },
+    {
+      "at_ns": 41399282523783,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.02,
+          "rss_bytes": 425922560
+        },
+        "proxy": {
+          "cpu_seconds": 3.45,
+          "rss_bytes": 76988416
+        }
+      }
+    },
+    {
+      "at_ns": 41399382906080,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.13,
+          "rss_bytes": 427225088
+        },
+        "proxy": {
+          "cpu_seconds": 3.47,
+          "rss_bytes": 76988416
+        }
+      }
+    },
+    {
+      "at_ns": 41399483292934,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.23,
+          "rss_bytes": 428498944
+        },
+        "proxy": {
+          "cpu_seconds": 3.49,
+          "rss_bytes": 76992512
+        }
+      }
+    },
+    {
+      "at_ns": 41399583635418,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.31,
+          "rss_bytes": 429846528
+        },
+        "proxy": {
+          "cpu_seconds": 3.5,
+          "rss_bytes": 76992512
+        }
+      }
+    },
+    {
+      "at_ns": 41399683981009,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.41,
+          "rss_bytes": 431271936
+        },
+        "proxy": {
+          "cpu_seconds": 3.52,
+          "rss_bytes": 76996608
+        }
+      }
+    },
+    {
+      "at_ns": 41399784341813,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.51,
+          "rss_bytes": 432578560
+        },
+        "proxy": {
+          "cpu_seconds": 3.54,
+          "rss_bytes": 76996608
+        }
+      }
+    },
+    {
+      "at_ns": 41399884752361,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.61,
+          "rss_bytes": 433926144
+        },
+        "proxy": {
+          "cpu_seconds": 3.55,
+          "rss_bytes": 77000704
+        }
+      }
+    },
+    {
+      "at_ns": 41399985139263,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.71,
+          "rss_bytes": 434638848
+        },
+        "proxy": {
+          "cpu_seconds": 3.57,
+          "rss_bytes": 77000704
+        }
+      }
+    },
+    {
+      "at_ns": 41400085438394,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.8,
+          "rss_bytes": 436064256
+        },
+        "proxy": {
+          "cpu_seconds": 3.58,
+          "rss_bytes": 77000704
+        }
+      }
+    },
+    {
+      "at_ns": 41400185732600,
+      "processes": {
+        "api": {
+          "cpu_seconds": 23.91,
+          "rss_bytes": 437395456
+        },
+        "proxy": {
+          "cpu_seconds": 3.6,
+          "rss_bytes": 77008896
+        }
+      }
+    },
+    {
+      "at_ns": 41400286040987,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.01,
+          "rss_bytes": 438710272
+        },
+        "proxy": {
+          "cpu_seconds": 3.62,
+          "rss_bytes": 77008896
+        }
+      }
+    },
+    {
+      "at_ns": 41400386396788,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.1,
+          "rss_bytes": 440029184
+        },
+        "proxy": {
+          "cpu_seconds": 3.64,
+          "rss_bytes": 77012992
+        }
+      }
+    },
+    {
+      "at_ns": 41400486714680,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.2,
+          "rss_bytes": 441344000
+        },
+        "proxy": {
+          "cpu_seconds": 3.66,
+          "rss_bytes": 77012992
+        }
+      }
+    },
+    {
+      "at_ns": 41400587023496,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.3,
+          "rss_bytes": 442695680
+        },
+        "proxy": {
+          "cpu_seconds": 3.67,
+          "rss_bytes": 77017088
+        }
+      }
+    },
+    {
+      "at_ns": 41400687294456,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.4,
+          "rss_bytes": 444026880
+        },
+        "proxy": {
+          "cpu_seconds": 3.69,
+          "rss_bytes": 77017088
+        }
+      }
+    },
+    {
+      "at_ns": 41400787592752,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.49,
+          "rss_bytes": 445464576
+        },
+        "proxy": {
+          "cpu_seconds": 3.7,
+          "rss_bytes": 77021184
+        }
+      }
+    },
+    {
+      "at_ns": 41400887900520,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.59,
+          "rss_bytes": 446775296
+        },
+        "proxy": {
+          "cpu_seconds": 3.72,
+          "rss_bytes": 77021184
+        }
+      }
+    },
+    {
+      "at_ns": 41400988238497,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.68,
+          "rss_bytes": 448094208
+        },
+        "proxy": {
+          "cpu_seconds": 3.73,
+          "rss_bytes": 77029376
+        }
+      }
+    },
+    {
+      "at_ns": 41401088551237,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.78,
+          "rss_bytes": 449413120
+        },
+        "proxy": {
+          "cpu_seconds": 3.76,
+          "rss_bytes": 77029376
+        }
+      }
+    },
+    {
+      "at_ns": 41401188852007,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.89,
+          "rss_bytes": 450764800
+        },
+        "proxy": {
+          "cpu_seconds": 3.78,
+          "rss_bytes": 77029376
+        }
+      }
+    },
+    {
+      "at_ns": 41401289171515,
+      "processes": {
+        "api": {
+          "cpu_seconds": 24.97,
+          "rss_bytes": 452194304
+        },
+        "proxy": {
+          "cpu_seconds": 3.79,
+          "rss_bytes": 77029376
+        }
+      }
+    },
+    {
+      "at_ns": 41401389498291,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.07,
+          "rss_bytes": 453533696
+        },
+        "proxy": {
+          "cpu_seconds": 3.81,
+          "rss_bytes": 77037568
+        }
+      }
+    },
+    {
+      "at_ns": 41401489812554,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.17,
+          "rss_bytes": 454836224
+        },
+        "proxy": {
+          "cpu_seconds": 3.82,
+          "rss_bytes": 77037568
+        }
+      }
+    },
+    {
+      "at_ns": 41401590137550,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.27,
+          "rss_bytes": 456167424
+        },
+        "proxy": {
+          "cpu_seconds": 3.84,
+          "rss_bytes": 77037568
+        }
+      }
+    },
+    {
+      "at_ns": 41401690459710,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.36,
+          "rss_bytes": 457486336
+        },
+        "proxy": {
+          "cpu_seconds": 3.85,
+          "rss_bytes": 77041664
+        }
+      }
+    },
+    {
+      "at_ns": 41401790763686,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.46,
+          "rss_bytes": 458919936
+        },
+        "proxy": {
+          "cpu_seconds": 3.87,
+          "rss_bytes": 77045760
+        }
+      }
+    },
+    {
+      "at_ns": 41401891122686,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.57,
+          "rss_bytes": 460242944
+        },
+        "proxy": {
+          "cpu_seconds": 3.88,
+          "rss_bytes": 77045760
+        }
+      }
+    },
+    {
+      "at_ns": 41401991472414,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.67,
+          "rss_bytes": 461684736
+        },
+        "proxy": {
+          "cpu_seconds": 3.9,
+          "rss_bytes": 77045760
+        }
+      }
+    },
+    {
+      "at_ns": 41402091783612,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.77,
+          "rss_bytes": 462991360
+        },
+        "proxy": {
+          "cpu_seconds": 3.91,
+          "rss_bytes": 77053952
+        }
+      }
+    },
+    {
+      "at_ns": 41402192089028,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.86,
+          "rss_bytes": 464318464
+        },
+        "proxy": {
+          "cpu_seconds": 3.93,
+          "rss_bytes": 77058048
+        }
+      }
+    },
+    {
+      "at_ns": 41402292390030,
+      "processes": {
+        "api": {
+          "cpu_seconds": 25.96,
+          "rss_bytes": 465641472
+        },
+        "proxy": {
+          "cpu_seconds": 3.94,
+          "rss_bytes": 77062144
+        }
+      }
+    },
+    {
+      "at_ns": 41402392675629,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.06,
+          "rss_bytes": 466952192
+        },
+        "proxy": {
+          "cpu_seconds": 3.96,
+          "rss_bytes": 77062144
+        }
+      }
+    },
+    {
+      "at_ns": 41402492964310,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.14,
+          "rss_bytes": 468262912
+        },
+        "proxy": {
+          "cpu_seconds": 3.98,
+          "rss_bytes": 77062144
+        }
+      }
+    },
+    {
+      "at_ns": 41402593265728,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.24,
+          "rss_bytes": 469585920
+        },
+        "proxy": {
+          "cpu_seconds": 3.99,
+          "rss_bytes": 77070336
+        }
+      }
+    },
+    {
+      "at_ns": 41402693589893,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.34,
+          "rss_bytes": 470908928
+        },
+        "proxy": {
+          "cpu_seconds": 4.01,
+          "rss_bytes": 77070336
+        }
+      }
+    },
+    {
+      "at_ns": 41402793911203,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.43,
+          "rss_bytes": 472240128
+        },
+        "proxy": {
+          "cpu_seconds": 4.02,
+          "rss_bytes": 77070336
+        }
+      }
+    },
+    {
+      "at_ns": 41402894357443,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.53,
+          "rss_bytes": 473550848
+        },
+        "proxy": {
+          "cpu_seconds": 4.04,
+          "rss_bytes": 77070336
+        }
+      }
+    },
+    {
+      "at_ns": 41402994664605,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.63,
+          "rss_bytes": 474890240
+        },
+        "proxy": {
+          "cpu_seconds": 4.05,
+          "rss_bytes": 77078528
+        }
+      }
+    },
+    {
+      "at_ns": 41403094968914,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.72,
+          "rss_bytes": 476213248
+        },
+        "proxy": {
+          "cpu_seconds": 4.08,
+          "rss_bytes": 77078528
+        }
+      }
+    },
+    {
+      "at_ns": 41403195621765,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.81,
+          "rss_bytes": 477507584
+        },
+        "proxy": {
+          "cpu_seconds": 4.09,
+          "rss_bytes": 77082624
+        }
+      }
+    },
+    {
+      "at_ns": 41403296135724,
+      "processes": {
+        "api": {
+          "cpu_seconds": 26.91,
+          "rss_bytes": 478838784
+        },
+        "proxy": {
+          "cpu_seconds": 4.11,
+          "rss_bytes": 77082624
+        }
+      }
+    },
+    {
+      "at_ns": 41403396564814,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.0,
+          "rss_bytes": 480169984
+        },
+        "proxy": {
+          "cpu_seconds": 4.12,
+          "rss_bytes": 77082624
+        }
+      }
+    },
+    {
+      "at_ns": 41403496873302,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.11,
+          "rss_bytes": 481509376
+        },
+        "proxy": {
+          "cpu_seconds": 4.14,
+          "rss_bytes": 77082624
+        }
+      }
+    },
+    {
+      "at_ns": 41403597180841,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.21,
+          "rss_bytes": 482836480
+        },
+        "proxy": {
+          "cpu_seconds": 4.15,
+          "rss_bytes": 77090816
+        }
+      }
+    },
+    {
+      "at_ns": 41403697506592,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.3,
+          "rss_bytes": 484179968
+        },
+        "proxy": {
+          "cpu_seconds": 4.17,
+          "rss_bytes": 77090816
+        }
+      }
+    },
+    {
+      "at_ns": 41403798025112,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.39,
+          "rss_bytes": 485507072
+        },
+        "proxy": {
+          "cpu_seconds": 4.19,
+          "rss_bytes": 77090816
+        }
+      }
+    },
+    {
+      "at_ns": 41403898326223,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.49,
+          "rss_bytes": 486940672
+        },
+        "proxy": {
+          "cpu_seconds": 4.2,
+          "rss_bytes": 77099008
+        }
+      }
+    },
+    {
+      "at_ns": 41403998662312,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.59,
+          "rss_bytes": 488263680
+        },
+        "proxy": {
+          "cpu_seconds": 4.22,
+          "rss_bytes": 77099008
+        }
+      }
+    },
+    {
+      "at_ns": 41404098984568,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.69,
+          "rss_bytes": 489594880
+        },
+        "proxy": {
+          "cpu_seconds": 4.23,
+          "rss_bytes": 77099008
+        }
+      }
+    },
+    {
+      "at_ns": 41404199348316,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.79,
+          "rss_bytes": 490926080
+        },
+        "proxy": {
+          "cpu_seconds": 4.25,
+          "rss_bytes": 77103104
+        }
+      }
+    },
+    {
+      "at_ns": 41404299666181,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.88,
+          "rss_bytes": 492232704
+        },
+        "proxy": {
+          "cpu_seconds": 4.27,
+          "rss_bytes": 77107200
+        }
+      }
+    },
+    {
+      "at_ns": 41404399955647,
+      "processes": {
+        "api": {
+          "cpu_seconds": 27.98,
+          "rss_bytes": 493551616
+        },
+        "proxy": {
+          "cpu_seconds": 4.28,
+          "rss_bytes": 77107200
+        }
+      }
+    },
+    {
+      "at_ns": 41404500268375,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.08,
+          "rss_bytes": 494874624
+        },
+        "proxy": {
+          "cpu_seconds": 4.31,
+          "rss_bytes": 77111296
+        }
+      }
+    },
+    {
+      "at_ns": 41404600585432,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.18,
+          "rss_bytes": 495603712
+        },
+        "proxy": {
+          "cpu_seconds": 4.33,
+          "rss_bytes": 77111296
+        }
+      }
+    },
+    {
+      "at_ns": 41404700910775,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.28,
+          "rss_bytes": 497291264
+        },
+        "proxy": {
+          "cpu_seconds": 4.34,
+          "rss_bytes": 77115392
+        }
+      }
+    },
+    {
+      "at_ns": 41404801282455,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.37,
+          "rss_bytes": 498360320
+        },
+        "proxy": {
+          "cpu_seconds": 4.36,
+          "rss_bytes": 77119488
+        }
+      }
+    },
+    {
+      "at_ns": 41404901689166,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.46,
+          "rss_bytes": 500289536
+        },
+        "proxy": {
+          "cpu_seconds": 4.37,
+          "rss_bytes": 77119488
+        }
+      }
+    },
+    {
+      "at_ns": 41405002030969,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.56,
+          "rss_bytes": 501600256
+        },
+        "proxy": {
+          "cpu_seconds": 4.39,
+          "rss_bytes": 77119488
+        }
+      }
+    },
+    {
+      "at_ns": 41405102415672,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.66,
+          "rss_bytes": 502923264
+        },
+        "proxy": {
+          "cpu_seconds": 4.4,
+          "rss_bytes": 77123584
+        }
+      }
+    },
+    {
+      "at_ns": 41405202766804,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.76,
+          "rss_bytes": 504242176
+        },
+        "proxy": {
+          "cpu_seconds": 4.42,
+          "rss_bytes": 77127680
+        }
+      }
+    },
+    {
+      "at_ns": 41405303053415,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.85,
+          "rss_bytes": 505556992
+        },
+        "proxy": {
+          "cpu_seconds": 4.43,
+          "rss_bytes": 77127680
+        }
+      }
+    },
+    {
+      "at_ns": 41405403388341,
+      "processes": {
+        "api": {
+          "cpu_seconds": 28.95,
+          "rss_bytes": 506867712
+        },
+        "proxy": {
+          "cpu_seconds": 4.45,
+          "rss_bytes": 77127680
+        }
+      }
+    },
+    {
+      "at_ns": 41405503706925,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.05,
+          "rss_bytes": 508198912
+        },
+        "proxy": {
+          "cpu_seconds": 4.46,
+          "rss_bytes": 77139968
+        }
+      }
+    },
+    {
+      "at_ns": 41405604124284,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.14,
+          "rss_bytes": 509517824
+        },
+        "proxy": {
+          "cpu_seconds": 4.48,
+          "rss_bytes": 77139968
+        }
+      }
+    },
+    {
+      "at_ns": 41405704437824,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.23,
+          "rss_bytes": 510828544
+        },
+        "proxy": {
+          "cpu_seconds": 4.49,
+          "rss_bytes": 77139968
+        }
+      }
+    },
+    {
+      "at_ns": 41405804770942,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.34,
+          "rss_bytes": 512151552
+        },
+        "proxy": {
+          "cpu_seconds": 4.51,
+          "rss_bytes": 77144064
+        }
+      }
+    },
+    {
+      "at_ns": 41405905039495,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.43,
+          "rss_bytes": 513470464
+        },
+        "proxy": {
+          "cpu_seconds": 4.53,
+          "rss_bytes": 77144064
+        }
+      }
+    },
+    {
+      "at_ns": 41406005616997,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.52,
+          "rss_bytes": 514789376
+        },
+        "proxy": {
+          "cpu_seconds": 4.55,
+          "rss_bytes": 77152256
+        }
+      }
+    },
+    {
+      "at_ns": 41406105928144,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.61,
+          "rss_bytes": 516108288
+        },
+        "proxy": {
+          "cpu_seconds": 4.57,
+          "rss_bytes": 77152256
+        }
+      }
+    },
+    {
+      "at_ns": 41406206316396,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.71,
+          "rss_bytes": 517439488
+        },
+        "proxy": {
+          "cpu_seconds": 4.58,
+          "rss_bytes": 77152256
+        }
+      }
+    },
+    {
+      "at_ns": 41406306598963,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.8,
+          "rss_bytes": 518750208
+        },
+        "proxy": {
+          "cpu_seconds": 4.6,
+          "rss_bytes": 77152256
+        }
+      }
+    },
+    {
+      "at_ns": 41406406893803,
+      "processes": {
+        "api": {
+          "cpu_seconds": 29.89,
+          "rss_bytes": 520065024
+        },
+        "proxy": {
+          "cpu_seconds": 4.61,
+          "rss_bytes": 77160448
+        }
+      }
+    },
+    {
+      "at_ns": 41406507163203,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.0,
+          "rss_bytes": 521392128
+        },
+        "proxy": {
+          "cpu_seconds": 4.63,
+          "rss_bytes": 77160448
+        }
+      }
+    },
+    {
+      "at_ns": 41406607443474,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.09,
+          "rss_bytes": 522711040
+        },
+        "proxy": {
+          "cpu_seconds": 4.64,
+          "rss_bytes": 77164544
+        }
+      }
+    },
+    {
+      "at_ns": 41406707845116,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.18,
+          "rss_bytes": 524029952
+        },
+        "proxy": {
+          "cpu_seconds": 4.66,
+          "rss_bytes": 77164544
+        }
+      }
+    },
+    {
+      "at_ns": 41406808273671,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.28,
+          "rss_bytes": 525352960
+        },
+        "proxy": {
+          "cpu_seconds": 4.67,
+          "rss_bytes": 77168640
+        }
+      }
+    },
+    {
+      "at_ns": 41406908664780,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.37,
+          "rss_bytes": 526073856
+        },
+        "proxy": {
+          "cpu_seconds": 4.69,
+          "rss_bytes": 77168640
+        }
+      }
+    },
+    {
+      "at_ns": 41407008982385,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.47,
+          "rss_bytes": 527519744
+        },
+        "proxy": {
+          "cpu_seconds": 4.71,
+          "rss_bytes": 77168640
+        }
+      }
+    },
+    {
+      "at_ns": 41407109308503,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.56,
+          "rss_bytes": 528842752
+        },
+        "proxy": {
+          "cpu_seconds": 4.73,
+          "rss_bytes": 77168640
+        }
+      }
+    },
+    {
+      "at_ns": 41407209622565,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.66,
+          "rss_bytes": 530280448
+        },
+        "proxy": {
+          "cpu_seconds": 4.75,
+          "rss_bytes": 77168640
+        }
+      }
+    },
+    {
+      "at_ns": 41407309924884,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.76,
+          "rss_bytes": 531599360
+        },
+        "proxy": {
+          "cpu_seconds": 4.76,
+          "rss_bytes": 77172736
+        }
+      }
+    },
+    {
+      "at_ns": 41407410251136,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.86,
+          "rss_bytes": 533049344
+        },
+        "proxy": {
+          "cpu_seconds": 4.78,
+          "rss_bytes": 77172736
+        }
+      }
+    },
+    {
+      "at_ns": 41407510680366,
+      "processes": {
+        "api": {
+          "cpu_seconds": 30.96,
+          "rss_bytes": 534360064
+        },
+        "proxy": {
+          "cpu_seconds": 4.79,
+          "rss_bytes": 77172736
+        }
+      }
+    },
+    {
+      "at_ns": 41407611008796,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.06,
+          "rss_bytes": 535707648
+        },
+        "proxy": {
+          "cpu_seconds": 4.81,
+          "rss_bytes": 77176832
+        }
+      }
+    },
+    {
+      "at_ns": 41407711311102,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.16,
+          "rss_bytes": 537022464
+        },
+        "proxy": {
+          "cpu_seconds": 4.82,
+          "rss_bytes": 77176832
+        }
+      }
+    },
+    {
+      "at_ns": 41407811641385,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.25,
+          "rss_bytes": 538329088
+        },
+        "proxy": {
+          "cpu_seconds": 4.84,
+          "rss_bytes": 77176832
+        }
+      }
+    },
+    {
+      "at_ns": 41407911949376,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.35,
+          "rss_bytes": 539660288
+        },
+        "proxy": {
+          "cpu_seconds": 4.85,
+          "rss_bytes": 77176832
+        }
+      }
+    },
+    {
+      "at_ns": 41408012268044,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.45,
+          "rss_bytes": 541097984
+        },
+        "proxy": {
+          "cpu_seconds": 4.87,
+          "rss_bytes": 77180928
+        }
+      }
+    },
+    {
+      "at_ns": 41408112582015,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.54,
+          "rss_bytes": 542404608
+        },
+        "proxy": {
+          "cpu_seconds": 4.89,
+          "rss_bytes": 77180928
+        }
+      }
+    },
+    {
+      "at_ns": 41408212879029,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.63,
+          "rss_bytes": 543727616
+        },
+        "proxy": {
+          "cpu_seconds": 4.91,
+          "rss_bytes": 77180928
+        }
+      }
+    },
+    {
+      "at_ns": 41408313185536,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.73,
+          "rss_bytes": 545046528
+        },
+        "proxy": {
+          "cpu_seconds": 4.93,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408413515222,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.83,
+          "rss_bytes": 546361344
+        },
+        "proxy": {
+          "cpu_seconds": 4.94,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408513815138,
+      "processes": {
+        "api": {
+          "cpu_seconds": 31.92,
+          "rss_bytes": 547684352
+        },
+        "proxy": {
+          "cpu_seconds": 4.96,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408614123122,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.02,
+          "rss_bytes": 549011456
+        },
+        "proxy": {
+          "cpu_seconds": 4.97,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408714443129,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.11,
+          "rss_bytes": 550346752
+        },
+        "proxy": {
+          "cpu_seconds": 4.99,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408814705407,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.2,
+          "rss_bytes": 551686144
+        },
+        "proxy": {
+          "cpu_seconds": 5.01,
+          "rss_bytes": 77185024
+        }
+      }
+    },
+    {
+      "at_ns": 41408915068545,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.29,
+          "rss_bytes": 552992768
+        },
+        "proxy": {
+          "cpu_seconds": 5.03,
+          "rss_bytes": 77189120
+        }
+      }
+    },
+    {
+      "at_ns": 41409015497752,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.4,
+          "rss_bytes": 554323968
+        },
+        "proxy": {
+          "cpu_seconds": 5.04,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409115762106,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.49,
+          "rss_bytes": 555757568
+        },
+        "proxy": {
+          "cpu_seconds": 5.06,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409216039289,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.59,
+          "rss_bytes": 557076480
+        },
+        "proxy": {
+          "cpu_seconds": 5.07,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409316320265,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.68,
+          "rss_bytes": 558411776
+        },
+        "proxy": {
+          "cpu_seconds": 5.09,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409416620325,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.78,
+          "rss_bytes": 559730688
+        },
+        "proxy": {
+          "cpu_seconds": 5.1,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409516921710,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.88,
+          "rss_bytes": 561045504
+        },
+        "proxy": {
+          "cpu_seconds": 5.12,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409617527576,
+      "processes": {
+        "api": {
+          "cpu_seconds": 32.98,
+          "rss_bytes": 562372608
+        },
+        "proxy": {
+          "cpu_seconds": 5.14,
+          "rss_bytes": 77193216
+        }
+      }
+    },
+    {
+      "at_ns": 41409717921638,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.07,
+          "rss_bytes": 563687424
+        },
+        "proxy": {
+          "cpu_seconds": 5.16,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41409818247230,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.16,
+          "rss_bytes": 565125120
+        },
+        "proxy": {
+          "cpu_seconds": 5.18,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41409918574372,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.26,
+          "rss_bytes": 566456320
+        },
+        "proxy": {
+          "cpu_seconds": 5.19,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410018862881,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.35,
+          "rss_bytes": 567771136
+        },
+        "proxy": {
+          "cpu_seconds": 5.2,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410119182487,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.46,
+          "rss_bytes": 568496128
+        },
+        "proxy": {
+          "cpu_seconds": 5.22,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410219504716,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.56,
+          "rss_bytes": 569933824
+        },
+        "proxy": {
+          "cpu_seconds": 5.24,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410319831601,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.65,
+          "rss_bytes": 571248640
+        },
+        "proxy": {
+          "cpu_seconds": 5.25,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410420146557,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.74,
+          "rss_bytes": 572559360
+        },
+        "proxy": {
+          "cpu_seconds": 5.27,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410520468790,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.84,
+          "rss_bytes": 573865984
+        },
+        "proxy": {
+          "cpu_seconds": 5.29,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410620792912,
+      "processes": {
+        "api": {
+          "cpu_seconds": 33.93,
+          "rss_bytes": 575184896
+        },
+        "proxy": {
+          "cpu_seconds": 5.31,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410721184137,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.04,
+          "rss_bytes": 576516096
+        },
+        "proxy": {
+          "cpu_seconds": 5.32,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410821492480,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.13,
+          "rss_bytes": 577847296
+        },
+        "proxy": {
+          "cpu_seconds": 5.34,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41410921799570,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.22,
+          "rss_bytes": 579153920
+        },
+        "proxy": {
+          "cpu_seconds": 5.35,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411022144659,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.32,
+          "rss_bytes": 580476928
+        },
+        "proxy": {
+          "cpu_seconds": 5.37,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411122475464,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.42,
+          "rss_bytes": 582381568
+        },
+        "proxy": {
+          "cpu_seconds": 5.39,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411222820204,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.51,
+          "rss_bytes": 583704576
+        },
+        "proxy": {
+          "cpu_seconds": 5.41,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411323188830,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.6,
+          "rss_bytes": 584433664
+        },
+        "proxy": {
+          "cpu_seconds": 5.42,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411423509145,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.71,
+          "rss_bytes": 585760768
+        },
+        "proxy": {
+          "cpu_seconds": 5.44,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411523853081,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.8,
+          "rss_bytes": 587190272
+        },
+        "proxy": {
+          "cpu_seconds": 5.45,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411624340274,
+      "processes": {
+        "api": {
+          "cpu_seconds": 34.9,
+          "rss_bytes": 588505088
+        },
+        "proxy": {
+          "cpu_seconds": 5.47,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411724669689,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.0,
+          "rss_bytes": 589836288
+        },
+        "proxy": {
+          "cpu_seconds": 5.48,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411824946064,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.09,
+          "rss_bytes": 591159296
+        },
+        "proxy": {
+          "cpu_seconds": 5.5,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41411925565158,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.19,
+          "rss_bytes": 592482304
+        },
+        "proxy": {
+          "cpu_seconds": 5.51,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41412026013073,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.28,
+          "rss_bytes": 593793024
+        },
+        "proxy": {
+          "cpu_seconds": 5.54,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41412126287985,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.38,
+          "rss_bytes": 595124224
+        },
+        "proxy": {
+          "cpu_seconds": 5.55,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41412226558257,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.48,
+          "rss_bytes": 596430848
+        },
+        "proxy": {
+          "cpu_seconds": 5.57,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41412326867821,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.57,
+          "rss_bytes": 597757952
+        },
+        "proxy": {
+          "cpu_seconds": 5.59,
+          "rss_bytes": 77197312
+        }
+      }
+    },
+    {
+      "at_ns": 41412427149999,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.67,
+          "rss_bytes": 599195648
+        },
+        "proxy": {
+          "cpu_seconds": 5.6,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41412527452974,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.76,
+          "rss_bytes": 600506368
+        },
+        "proxy": {
+          "cpu_seconds": 5.62,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41412627758611,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.85,
+          "rss_bytes": 601841664
+        },
+        "proxy": {
+          "cpu_seconds": 5.63,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41412728016538,
+      "processes": {
+        "api": {
+          "cpu_seconds": 35.95,
+          "rss_bytes": 603152384
+        },
+        "proxy": {
+          "cpu_seconds": 5.64,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41412828342885,
+      "processes": {
+        "api": {
+          "cpu_seconds": 36.05,
+          "rss_bytes": 604471296
+        },
+        "proxy": {
+          "cpu_seconds": 5.66,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41412928666231,
+      "processes": {
+        "api": {
+          "cpu_seconds": 36.14,
+          "rss_bytes": 605786112
+        },
+        "proxy": {
+          "cpu_seconds": 5.68,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41413029027569,
+      "processes": {
+        "api": {
+          "cpu_seconds": 36.23,
+          "rss_bytes": 607109120
+        },
+        "proxy": {
+          "cpu_seconds": 5.7,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41413134478454,
+      "processes": {
+        "api": {
+          "cpu_seconds": 36.33,
+          "rss_bytes": 608534528
+        },
+        "proxy": {
+          "cpu_seconds": 5.72,
+          "rss_bytes": 77201408
+        }
+      }
+    },
+    {
+      "at_ns": 41413136629791,
+      "processes": {
+        "api": {
+          "cpu_seconds": 36.33,
+          "rss_bytes": 608534528
+        },
+        "proxy": {
+          "cpu_seconds": 5.72,
+          "rss_bytes": 77201408
+        }
+      }
+    }
+  ]
+}

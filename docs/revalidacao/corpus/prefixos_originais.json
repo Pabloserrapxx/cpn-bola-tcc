@@ -1,0 +1,112 @@
+{
+  "reference": "d6092c3d85adaf96a0e83a90a3bd2d287cd51325",
+  "profile": "links2cpn",
+  "identity_field": "ip",
+  "backend": "snakes",
+  "cases": [
+    {
+      "case": "original-contas",
+      "spec": "BOLA_Example_login_and_accounts_id.yaml",
+      "logs": "combined_bola_example.json",
+      "sha256": {
+        "BOLA_Example_login_and_accounts_id.yaml": "d3ae08d87aed97e4a184b48b39e7d74d27d2cf893f6b0654fb449549f0ecee63",
+        "combined_bola_example.json": "37f68c2ce0480e43b3ed18b8cdab68840b2b1a003e49f025ae6ddd8dd4435f7b"
+      },
+      "prefixes": 4,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-view-legitimo",
+      "spec": "JuiceShop.yaml",
+      "logs": "combined_login.json",
+      "sha256": {
+        "JuiceShop.yaml": "9969c127b6f55453f45da54a4048670bd00ad9b0907f406ebba1152713f028d0",
+        "combined_login.json": "06360674922a5118b75eaf43b07999ba85c0c3fd23f11cf558c7470afb692abd"
+      },
+      "prefixes": 4,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-view-multiusuario",
+      "spec": "JuiceShop.yaml",
+      "logs": "combined_login_multiuser.json",
+      "sha256": {
+        "JuiceShop.yaml": "9969c127b6f55453f45da54a4048670bd00ad9b0907f406ebba1152713f028d0",
+        "combined_login_multiuser.json": "f48b9c7c14782c706c338375dde4e2f2f4ae657e537189ce3d5e568a3750d6fb"
+      },
+      "prefixes": 8,
+      "sessions": 2,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-view-ataque",
+      "spec": "JuiceShop.yaml",
+      "logs": "real_logs_juice_shop_signup_view_basket.log",
+      "sha256": {
+        "JuiceShop.yaml": "9969c127b6f55453f45da54a4048670bd00ad9b0907f406ebba1152713f028d0",
+        "real_logs_juice_shop_signup_view_basket.log": "4e7803563417ebb32a99995a912e3286dfabbcff123491745611f9f8b6eafe2d"
+      },
+      "prefixes": 30,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-manipulate",
+      "spec": "OWASP-Juice-Shop-manipulate-basket.yaml",
+      "logs": "real_log_Juice_Shop_manipulate_basket.log",
+      "sha256": {
+        "OWASP-Juice-Shop-manipulate-basket.yaml": "59b6f4f1436beeb2926fb4b3e77225e2bf99c0fd5005443ac74d046755bc93c5",
+        "real_log_Juice_Shop_manipulate_basket.log": "839cff2512009b36f374c4ecf321ae360d5d1d625078a059c7c59d67de8fe312"
+      },
+      "prefixes": 23,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-experimento",
+      "spec": "OWASP-Juice-Shop-experiment.yaml",
+      "logs": "real_logs_experiment.log",
+      "sha256": {
+        "OWASP-Juice-Shop-experiment.yaml": "b04f95b09ff4126544906dddf54b58b4724855105d347f407c961008c3924151",
+        "real_logs_experiment.log": "f610d1270180ad5d50749040aa2479e63bc842501642feaee40337e7a81a5c68"
+      },
+      "prefixes": 150,
+      "sessions": 2,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-memos-legitimo",
+      "spec": "memos-API-3.0.yml",
+      "logs": "memos_login_create_archieve.json",
+      "sha256": {
+        "memos-API-3.0.yml": "e11dbb29e7edd7486dce10d5e50ad2171720cf2a85aa8aec2be3f80d18c8b567",
+        "memos_login_create_archieve.json": "8e944dcf7d705c58be50ea3ce4b6fd132c7248eef5353d41e2734c6842083069"
+      },
+      "prefixes": 16,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    },
+    {
+      "case": "original-memos-ataque",
+      "spec": "memos-API-3.0.yml",
+      "logs": "memos_login_and_attack_log.json",
+      "sha256": {
+        "memos-API-3.0.yml": "e11dbb29e7edd7486dce10d5e50ad2171720cf2a85aa8aec2be3f80d18c8b567",
+        "memos_login_and_attack_log.json": "7c83ed698ae07830d23e39891ffdc75a8b311d82c47af43447f79d8879a1ef10"
+      },
+      "prefixes": 11,
+      "sessions": 1,
+      "mismatches": 0,
+      "equivalent": true
+    }
+  ]
+}

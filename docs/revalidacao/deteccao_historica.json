@@ -1,0 +1,114 @@
+{
+  "scope": "Reclassificação de decisões históricas, com reconciliação pelo case_id.",
+  "inputs": {
+    "resultado.json": "6259e4b68fc3c9878b4f629d63cf839c3e85e132e60594636356381c009448ae",
+    "gabarito.jsonl": "faf4d8d9ec902e2b90c68134fe7d04243e9f2b9208ebd947bf13c9f34c94e0e4",
+    "eventos_rotulados.jsonl": "c4f85a28c36dd6410f81a80df6da0d036104342c738d38b6e937125a782d98cb"
+  },
+  "matching_labels": 140,
+  "outcomes": {
+    "legitimate": 60,
+    "successful": 60,
+    "denied": 20
+  },
+  "metrics": {
+    "overall": {
+      "total": 140,
+      "attacks": 80,
+      "legitimate": 60,
+      "classified": 140,
+      "unclassified": 0,
+      "coverage": 1.0,
+      "TP": 80,
+      "FP": 0,
+      "FN": 0,
+      "TN": 60,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "end_to_end_attack_detection": 1.0
+    },
+    "by_scenario": {
+      "juice_manipulate_basket": {
+        "total": 40,
+        "attacks": 20,
+        "legitimate": 20,
+        "classified": 40,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 20,
+        "FP": 0,
+        "FN": 0,
+        "TN": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": 1.0
+      },
+      "juice_manipulate_denied": {
+        "total": 20,
+        "attacks": 20,
+        "legitimate": 0,
+        "classified": 20,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 20,
+        "FP": 0,
+        "FN": 0,
+        "TN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": 1.0
+      },
+      "juice_view_basket": {
+        "total": 40,
+        "attacks": 20,
+        "legitimate": 20,
+        "classified": 40,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 20,
+        "FP": 0,
+        "FN": 0,
+        "TN": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": 1.0
+      },
+      "memos_archive": {
+        "total": 40,
+        "attacks": 20,
+        "legitimate": 20,
+        "classified": 40,
+        "unclassified": 0,
+        "coverage": 1.0,
+        "TP": 20,
+        "FP": 0,
+        "FN": 0,
+        "TN": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "end_to_end_attack_detection": 1.0
+      }
+    }
+  },
+  "metrics_match": true,
+  "historical_source_differences": {
+    "scripts/real_apps.py": {
+      "historical": "87bab3880bd793ac3b928d7fc33c9bbe07412bc2d1d6283704345dd0ff6ab068",
+      "current": "e9b03d0d73b0e079ff08e756aaf06e6dc6aef52e0af6d837b821457e71bb492d"
+    },
+    "cpn_runtime.py": {
+      "historical": "2df4a0c264e6cd7db3578c683c36db6ee86361587810ca5abfde923aa6ab3249",
+      "current": "5363c68122c7a85bbd5f74f7cc10a8c6edc9d8da104ce973a875e4cc39b760c2"
+    }
+  }
+}

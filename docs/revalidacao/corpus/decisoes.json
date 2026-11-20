@@ -1,0 +1,604 @@
+{
+  "reference": "d6092c3d85adaf96a0e83a90a3bd2d287cd51325",
+  "profile": "strict",
+  "policy": "Identidades substituídas por sessão local ao arquivo. Ordem original. Igualdade por registro de status, disparo, tipo de divergência, alerta e marcações.",
+  "cases": {
+    "original-view-legitimo": {
+      "model": "juice.openapi.json",
+      "model_sha256": "026349730363f86eca6be9e1d31b5f61c7c0312fb050de763c58a3a332bcf495",
+      "input": "original-view-legitimo.jsonl",
+      "input_sha256": "6774ffaee8ac9c343b307b611190785e229fcddbc99da39bf6d58c7c084ed71d",
+      "original_log_sha256": "06360674922a5118b75eaf43b07999ba85c0c3fd23f11cf558c7470afb692abd",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 2,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 3,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        }
+      ]
+    },
+    "original-view-multiusuario": {
+      "model": "juice.openapi.json",
+      "model_sha256": "026349730363f86eca6be9e1d31b5f61c7c0312fb050de763c58a3a332bcf495",
+      "input": "original-view-multiusuario.jsonl",
+      "input_sha256": "dcd20d2ffdb35fb18ba167f29d17fb7885924fef8c120edd6101ea14b37460a2",
+      "original_log_sha256": "f48b9c7c14782c706c338375dde4e2f2f4ae657e537189ce3d5e568a3750d6fb",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 2,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "57997c488d0804a801c8101cca5660a6d7ca5247af1b7dec250b6b8365729206"
+        },
+        {
+          "record": 3,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "b12ebca6149beeefad12c6aad350ea8751b829976d5b71dfb95566014e3d5e62"
+        },
+        {
+          "record": 4,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "592c6de480be589e1865beae6bf5d17149716633f3d53a4ba6f893f532c043bb"
+        },
+        {
+          "record": 5,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "592c6de480be589e1865beae6bf5d17149716633f3d53a4ba6f893f532c043bb"
+        },
+        {
+          "record": 6,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "592c6de480be589e1865beae6bf5d17149716633f3d53a4ba6f893f532c043bb"
+        },
+        {
+          "record": 7,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "592c6de480be589e1865beae6bf5d17149716633f3d53a4ba6f893f532c043bb"
+        },
+        {
+          "record": 8,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "592c6de480be589e1865beae6bf5d17149716633f3d53a4ba6f893f532c043bb"
+        }
+      ]
+    },
+    "original-view-ataque": {
+      "model": "juice.openapi.json",
+      "model_sha256": "026349730363f86eca6be9e1d31b5f61c7c0312fb050de763c58a3a332bcf495",
+      "input": "original-view-ataque.jsonl",
+      "input_sha256": "f23cfe80cf7c77772dfe72e0dbec54eccef43873dabeb82b3ae8b082e2c31dde",
+      "original_log_sha256": "4e7803563417ebb32a99995a912e3286dfabbcff123491745611f9f8b6eafe2d",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 2,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 3,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 4,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 5,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 6,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 7,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 8,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 9,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 10,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 11,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 12,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 13,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 14,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 15,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 16,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 17,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 18,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 19,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 20,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 21,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 22,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "5992d66dd6dcf999aff7675da42303f756cbbc12af2f5c20639d27b73de7e60f"
+        },
+        {
+          "record": 23,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 24,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 25,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 26,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 27,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 28,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 29,
+          "status": "divergent",
+          "fired": false,
+          "kind": "DIVERGENCIA_FLUXO_DADOS",
+          "predicted_bola": true,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        },
+        {
+          "record": 30,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0593039479b311cb07aa2c7f6c72437b82cfc90a66a2d5c893e99b0dc6cf407c"
+        }
+      ]
+    },
+    "original-memos-legitimo": {
+      "model": "memos.openapi.json",
+      "model_sha256": "c5cf8a9fb55825bca3cb112795c533ff132d5ae3ee1b021b5cf0eda19202a0c2",
+      "input": "original-memos-legitimo.jsonl",
+      "input_sha256": "d0aced6d7c82aceb856278bcebe584543bb98aba8c0c75a2799872323e2b6688",
+      "original_log_sha256": "8e944dcf7d705c58be50ea3ce4b6fd132c7248eef5353d41e2734c6842083069",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 2,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 3,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 4,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 5,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 6,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 7,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 8,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 9,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "3cd0c6a78dfc3cd33d35c2be23ae1b5dc0d5724e1e2cee91c66924ebe7bf9d15"
+        },
+        {
+          "record": 10,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "3cd0c6a78dfc3cd33d35c2be23ae1b5dc0d5724e1e2cee91c66924ebe7bf9d15"
+        },
+        {
+          "record": 11,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "651c823a5b51f99f3226afc08a56089ae5c5caf478cf8d71b580d72c5783f7a4"
+        },
+        {
+          "record": 12,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "651c823a5b51f99f3226afc08a56089ae5c5caf478cf8d71b580d72c5783f7a4"
+        },
+        {
+          "record": 13,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "c81b0d10fe99fb3142c9c374db032630b8f7d59a0efd37236040ffdeca3d7d4a"
+        },
+        {
+          "record": 14,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "c81b0d10fe99fb3142c9c374db032630b8f7d59a0efd37236040ffdeca3d7d4a"
+        },
+        {
+          "record": 15,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "c81b0d10fe99fb3142c9c374db032630b8f7d59a0efd37236040ffdeca3d7d4a"
+        },
+        {
+          "record": 16,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "c81b0d10fe99fb3142c9c374db032630b8f7d59a0efd37236040ffdeca3d7d4a"
+        }
+      ]
+    },
+    "original-memos-ataque": {
+      "model": "memos.openapi.json",
+      "model_sha256": "c5cf8a9fb55825bca3cb112795c533ff132d5ae3ee1b021b5cf0eda19202a0c2",
+      "input": "original-memos-ataque.jsonl",
+      "input_sha256": "ff800fe32f5c9053d9b753799def8e35b44dbf14d6802b90f25f7a8dc26a857c",
+      "original_log_sha256": "7c83ed698ae07830d23e39891ffdc75a8b311d82c47af43447f79d8879a1ef10",
+      "decisions": [
+        {
+          "record": 1,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 2,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 3,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 4,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 5,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 6,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 7,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 8,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "af2177379845bdb5e072934d06a8d00a04344aff62c8a17e6c1b2e080aae51c8"
+        },
+        {
+          "record": 9,
+          "status": "fired",
+          "fired": true,
+          "kind": null,
+          "predicted_bola": false,
+          "state_sha256": "0350a60a8da399b2383a79828f9680c79c27600abb2d2b2ff7f3f3f55ab34843"
+        },
+        {
+          "record": 10,
+          "status": "outside_model",
+          "fired": false,
+          "kind": null,
+          "predicted_bola": null,
+          "state_sha256": "0350a60a8da399b2383a79828f9680c79c27600abb2d2b2ff7f3f3f55ab34843"
+        },
+        {
+          "record": 11,
+          "status": "divergent",
+          "fired": false,
+          "kind": "DIVERGENCIA_FLUXO_DADOS",
+          "predicted_bola": true,
+          "state_sha256": "0350a60a8da399b2383a79828f9680c79c27600abb2d2b2ff7f3f3f55ab34843"
+        }
+      ]
+    }
+  }
+}

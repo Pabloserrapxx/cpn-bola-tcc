@@ -2,6 +2,8 @@
 
 Implementação independente em Python dos fluxos centrais dos Algoritmos 1 e 2 da tese de Ailton da Silva dos Santos Filho (2025), com quatro exemplos executáveis. A transformação lê os `links` de uma especificação OpenAPI; o replay compara os recursos observados com tokens associados a cada usuário.
 
+A [metodologia do TCC](docs/metodologia.md) reúne o delineamento, os critérios de comparação e as evidências das cinco etapas. Os comandos e os artefatos da nova rodada estão no [registro de revalidação](docs/revalidacao/README.md).
+
 **O replay usa SNAKES por padrão.** A emissão de tokens segue a semântica de multiconjuntos, sem deduplicação dependente da marcação. Há análise de alcançabilidade, vivacidade, deadlocks e limitabilidade para um catálogo finito de bindings, com limites e provas explicitados no relatório. Veja a [semântica e o alcance da análise](docs/semantica_snakes.md).
 
 **A implementação e os exemplos estão executáveis. A avaliação estatística completa da tese não foi reproduzida.** Veja a [análise da tese e do código](docs/analise_tese.md) para o mapeamento, as adaptações e o trabalho experimental restante.
