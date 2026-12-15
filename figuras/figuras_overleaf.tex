@@ -1,0 +1,37 @@
+% No preâmbulo: \usepackage{graphicx}
+% Copie os três PDFs para figuras/ no projeto Overleaf.
+% Insira cada ambiente na seção indicada. Os números das figuras são automáticos.
+
+% Geração da CPN (seção 3.2 da Metodologia)
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth,height=.67\textheight,keepaspectratio]{figuras/cpn_gerada.pdf}
+  \caption{Rede de Petri Colorida derivada da OpenAPI de contas, com os lugares
+  vazios antes da abertura da sessão. A figura mantém as dependências entre
+  login e consulta e instancia o arco produtor com o ID 6 da resposta sintética.
+  Os numerais dentro dos lugares indicam a quantidade de tokens.}
+  \label{fig:cpn-contas-gerada}
+  \par\small Fonte: Elaborado pelos autores (2026).
+\end{figure}
+
+% Processamento incremental (seção 3.3 da Metodologia)
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth,height=.74\textheight,keepaspectratio]{figuras/cpn_antes_depois.pdf}
+  \caption{Marcações da CPN antes ($M_0$) e depois ($M_1$) do login sintético.
+  O disparo preserva o token de Alice e acrescenta ao lugar \texttt{id} o
+  recurso de identificador 6 associado à usuária.}
+  \label{fig:cpn-contas-replay}
+  \par\small Fonte: Elaborado pelos autores (2026).
+\end{figure}
+
+% Avaliação da detecção (seção 3.5 da Metodologia)
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{figuras/cpn_divergencia.pdf}
+  \caption{Consulta conforme e consulta com divergência de fluxo de dados
+  em replays independentes. Ambas registram HTTP 200 no log sintético e
+  começam e terminam em $M_1$.}
+  \label{fig:cpn-contas-divergencia}
+  \par\small Fonte: Elaborado pelos autores (2026).
+\end{figure}

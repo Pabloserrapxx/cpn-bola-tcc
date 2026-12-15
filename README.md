@@ -1,35 +1,53 @@
-# Redes de Petri coloridas para análise de conformidade de APIs
+# Extensão Online de Redes de Petri Coloridas para Detecção de Vulnerabilidades Lógicas de Adulteração de Parâmetros e Controles de Acesso em APIs REST
 
-Implementação independente em Python dos fluxos centrais dos Algoritmos 1 e 2 da tese de Ailton da Silva dos Santos Filho (2025), com quatro exemplos executáveis. A transformação lê os `links` de uma especificação OpenAPI; o replay compara os recursos observados com tokens associados a cada usuário.
+**Pablo Serra Carvalho e Mateus Villela Consorte**
 
-A [metodologia do TCC](docs/metodologia.md) reúne o delineamento, os critérios de comparação e as evidências das cinco etapas. Os comandos e os artefatos da nova rodada estão no [registro de revalidação](docs/revalidacao/README.md).
+Engenharia de Software · Faculdade de Ciências e Tecnologias em Engenharia (FCTE) · Universidade de Brasília (UnB) · TCC 1, 2026
 
-**O replay usa SNAKES por padrão.** A emissão de tokens segue a semântica de multiconjuntos, sem deduplicação dependente da marcação. Há análise de alcançabilidade, vivacidade, deadlocks e limitabilidade para um catálogo finito de bindings, com limites e provas explicitados no relatório. Veja a [semântica e o alcance da análise](docs/semantica_snakes.md).
+O trabalho reimplementa em Python a abordagem de Santos Filho, Rodríguez e Feitosa (2025), que deriva Redes de Petri Coloridas (CPNs) de especificações OpenAPI e usa os objetos Link para relacionar operações que produzem e consomem recursos. A extensão introduz replay incremental com SNAKES, mantém a marcação da rede por sessão entre eventos e integra o monitor a um proxy reverso para analisar interações HTTP durante a execução da API. [Artigo de referência](https://doi.org/10.1007/s10207-024-00970-5)
 
-**A implementação e os exemplos estão executáveis. A avaliação estatística completa da tese não foi reproduzida.** Veja a [análise da tese e do código](docs/analise_tese.md) para o mapeamento, as adaptações e o trabalho experimental restante.
+No **TCC 1**, o proxy encaminha a requisição à API e analisa a interação assim que recebe a resposta, antes de devolvê-la ao cliente. O monitor registra divergências de controle ou de dados como alertas de possível BOLA. O proxy entrega a resposta da API, inclusive quando há alerta. A verificação de operações consumidoras **antes do encaminhamento da requisição** está prevista para avaliação no TCC 2. [Integração HTTP](docs/integracao_runtime.md)
 
-**Há um perfil opcional compatível com o Links2CPN.** Nos oito pares originais, ele reproduziu todos os desfechos por registro e as mesmas falhas; o modo rigoroso continua sendo o padrão. Permanecem diferenças de representação em listas unitárias do Memos e diferenças em quatro controles que exercitam peculiaridades da referência. Consulte o [relatório comparativo](docs/comparacao_links2cpn.md), a [linha de base rigorosa](docs/comparacao_links2cpn/README.md) e o [resultado do perfil compatível](docs/comparacao_links2cpn_compat/README.md).
+## Versões e evidências do TCC 1
 
-## Executar neste ambiente
+- **Núcleo experimental revalidado.** O commit [`77458ebba3a14a8b2f116af2320659f04aee8f61`](https://github.com/Pabloserrapxx/cpn-bola-tcc/tree/77458ebba3a14a8b2f116af2320659f04aee8f61) coincide com os 23 arquivos identificados no registro de proveniência e é o alvo da tag `tcc-base-experimental-2026-11-20`. [Proveniência](docs/revalidacao/proveniencia.json)
+- **Arquivo da revalidação.** O commit [`66733333ecd51f7ccb8a3cb5fbbe6ece5c6537fc`](https://github.com/Pabloserrapxx/cpn-bola-tcc/tree/66733333ecd51f7ccb8a3cb5fbbe6ece5c6537fc) acrescenta as evidências revalidadas, incluindo os 144 ensaios de 30 s. [Registro da revalidação](docs/revalidacao/README.md)
+- **Versão entregue à banca: pendente de confirmação.** O Apêndice A do PDF aponta para o repositório sem fixar uma revisão. Falta um registro de entrega, um snapshot ou uma confirmação dos autores que vincule o PDF e os artefatos enviados a um SHA. A tag proposta `tcc1` e as notas da release aguardam essa confirmação e autorização para publicação. [Registro da entrega](docs/entrega_tcc1.md)
 
-O ambiente `.venv` já está preparado:
+Consulte o [índice de evidências por tabela da monografia](docs/evidencias_tcc1.md), a [metodologia](docs/metodologia.md), a [auditoria técnica](docs/auditoria_tecnica.md), os [diagramas das redes](redes/index.html) e as [figuras para o Overleaf](figuras/README.md). As etapas estão documentadas em [comparação com a Links2CPN](docs/comparacao_links2cpn.md), [replay incremental](docs/processamento_incremental.md), [integração com o proxy](docs/integracao_runtime.md), [detecção](docs/avaliacao_deteccao.md) e [desempenho](docs/avaliacao_desempenho.md).
+
+## Instalação a partir de um clone limpo
+
+Use Git e **Python 3.12.3**, versão utilizada para conferir os dois ambientes nesta revisão. Em Debian/Ubuntu, instale o pacote `python3.12-venv` da mesma distribuição para criar ambientes com pip. O arquivo [requirements.lock.txt](requirements.lock.txt) fixa as dependências do núcleo, incluindo SNAKES 0.9.33. O [requirements.txt](requirements.txt) descreve as faixas do núcleo.
+
+```bash
+git clone https://github.com/Pabloserrapxx/cpn-bola-tcc.git
+cd cpn-bola-tcc
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.lock.txt
+.venv/bin/python -m pip check
+```
+
+Para a integração HTTP em Linux, crie um ambiente separado com [requirements.runtime.lock.txt](requirements.runtime.lock.txt), que fixa o mitmproxy 12.3.0 e as suas dependências.
+
+```bash
+python3.12 -m venv .venv-runtime
+.venv-runtime/bin/python -m pip install -r requirements.runtime.lock.txt
+.venv-runtime/bin/python -m pip check
+```
+
+## Executar com o ambiente preparado
+
+Na raiz do repositório, execute a demonstração ou os testes unitários de transformação OpenAPI–CPN, marcações e replay com dados sintéticos locais.
 
 ```bash
 .venv/bin/python cpn_bola.py demo
-.venv/bin/python cpn_bola.py demo --analyze
-.venv/bin/python -m unittest discover -s tests -v
+PYTHONPATH=tests .venv/bin/python -m unittest -v \
+  test_cpn.TransformationTests test_cpn.CoreTests test_cpn.ReplayTests \
+  test_incremental.IncrementalTests test_snakes_analysis.SnakesBackendTests
 ```
 
-Sem argumentos, `cpn_bola.py` também executa a demonstração. Ela contém divergências intencionais; encontrar essas divergências é o comportamento esperado.
-
-Em uma instalação nova com Python 3.10 ou superior:
-
-```bash
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.lock.txt
-```
-
-Em Debian/Ubuntu, `python3-venv` precisa estar instalado para criar o ambiente. O desenvolvimento foi validado com Python 3.12.3. `requirements.lock.txt` registra as versões utilizadas; `requirements.txt` descreve as faixas de dependências.
+Sem argumentos, `cpn_bola.py` também executa a demonstração. Os exemplos incluem divergências intencionais. O [relatório de semântica do SNAKES](docs/semantica_snakes.md) explica os multiconjuntos e as propriedades analisadas com `demo --analyze`.
 
 ## Redes disponíveis
 
@@ -137,9 +155,7 @@ com o replay offline preservado:
 .venv/bin/python scripts/check_incremental.py
 ```
 
-As 34 combinações locais avaliadas coincidiram nos dois modos. JSONL é lido linha
-a linha; a integração com uma API ainda não faz parte desta etapa. Consulte o
-[funcionamento, resultados e limites](docs/processamento_incremental.md).
+Os 370 prefixos compararam o incremental com o offline da própria reimplementação. Foram 124 prefixos de 34 combinações locais e 246 prefixos de oito logs publicados, todos com concordância nas decisões e marcações. A integração HTTP foi avaliada separadamente. [Procedimento](docs/processamento_incremental.md) · [Índice da evidência](docs/evidencias_tcc1.md)
 
 ## Etapa 3: proxy e análise HTTP ao vivo
 
@@ -155,42 +171,13 @@ O ambiente separado usa `requirements.runtime.lock.txt`. Veja os comandos para
 [iniciar a API, o proxy e os cenários](docs/integracao_runtime.md), incluindo
 identidade, expiração de sessões, resultados e limites de concorrência.
 
-## Etapa 4: avaliação de detecção
+## Etapa 4 — Avaliação de detecção
 
-A avaliação rotulada executa leituras e alterações legítimas e BOLA em uma API
-local, incluindo tentativas negadas, compartilhamento e contexto incompleto:
+As duas rodadas históricas registraram 180 requisições de laboratório, com 80 VP, 80 VN, 20 FP e 0 FN, e 140 em Juice Shop e Memos, com 80 VP, 60 VN, 0 FP e 0 FN. A avaliação histórica de detecção ainda precisa ser repetida integralmente no núcleo revalidado. [Laboratório](docs/avaliacao_deteccao/README.md) · [Aplicações](docs/avaliacao_deteccao_real/README.md) · [Proveniência e limites](docs/evidencias_tcc1.md)
 
-```bash
-.venv-runtime/bin/python scripts/evaluate_detection.py --repetitions 10 --output redes/deteccao-experimento-1
-```
+## Etapa 5 — Desempenho e overhead
 
-O experimento registrado tem 180 requisições: 80 TP, 80 TN e 20 FP, sem FN,
-com cobertura de 100%. Os falsos positivos expõem limitações de modelo/contexto.
-Os três modos concordaram nas decisões. Consulte a [metodologia e os limites](docs/avaliacao_deteccao.md)
-e os [resultados por cenário](docs/avaliacao_deteccao/README.md). A avaliação posterior também executou Juice Shop e Memos reais: 140
-requisições, 80 TP e 60 TN, sem FP/FN nos roteiros privados com contexto completo.
-Veja [versões, comandos, adaptações e limites](docs/avaliacao_aplicacoes_reais.md)
-e a [tabela das aplicações reais](docs/avaliacao_deteccao_real/README.md).
-
-```bash
-.venv-runtime/bin/python scripts/setup_real_apps.py
-.venv-runtime/bin/python scripts/evaluate_real_detection.py --repetitions 10 --output redes/deteccao-real-experimento-1
-```
-
-## Etapa 5: desempenho e overhead
-
-O benchmark compara API direta, proxy puro e proxy com monitor, com aplicações
-recriadas a cada ensaio, aquecimento, cargas e repetições balanceadas:
-
-```bash
-.venv-runtime/bin/python scripts/benchmark_runtime.py --output redes/desempenho-experimento-1
-```
-
-O protocolo padrão tem 72 ensaios nas duas aplicações reais, taxas de 10/50/100/200
-req/s e três repetições. Registra latência, vazão válida, erros, tempo interno,
-CPU/RSS e um experimento complementar de crescimento de tokens. Consulte a
-[metodologia e os limites](docs/avaliacao_desempenho.md) e os
-[resultados registrados](docs/avaliacao_desempenho/README.md).
+A monografia distingue a rodada exploratória de 72 ensaios com janelas de 3 s da rodada ampliada de 144 ensaios com janelas de 30 s. Ambas comparam API direta, proxy puro e proxy com monitor, em quatro taxas de chegada. As tabelas de latência, vazão e tempo interno de replay do Capítulo 5 usam a rodada ampliada e suas amostras preservadas. [Protocolo](docs/avaliacao_desempenho.md) · [Piloto](docs/avaliacao_desempenho/README.md) · [Rodada ampliada](docs/revalidacao/desempenho_30s/README.md)
 
 ## Organização
 

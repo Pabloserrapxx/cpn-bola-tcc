@@ -1,0 +1,261 @@
+{
+  "model": {
+    "places": [
+      "p_user",
+      "p:[\"getAccount\", \"path\", \"id\"]"
+    ],
+    "transitions": {
+      "post-/login-200": {
+        "operation": "login",
+        "method": "post",
+        "path": "/login",
+        "status": "200",
+        "guards": "schemas de requisição/parâmetros",
+        "checks": {}
+      },
+      "get-/accounts/{id}-200": {
+        "operation": "getAccount",
+        "method": "get",
+        "path": "/accounts/{id}",
+        "status": "200",
+        "guards": "schemas de requisição/parâmetros",
+        "checks": {
+          "/id": "$request.path.id"
+        }
+      }
+    },
+    "fields": {
+      "p:[\"getAccount\", \"path\", \"id\"]": {
+        "operation": "getAccount",
+        "location": "path",
+        "name": "id",
+        "schema": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "arcs": [
+      {
+        "source": "p_user",
+        "target": "post-/login-200",
+        "label": "USER"
+      },
+      {
+        "source": "post-/login-200",
+        "target": "p_user",
+        "label": "USER"
+      },
+      {
+        "source": "post-/login-200",
+        "target": "p:[\"getAccount\", \"path\", \"id\"]",
+        "label": "$response.body#/authentication/id"
+      },
+      {
+        "source": "p_user",
+        "target": "get-/accounts/{id}-200",
+        "label": "USER"
+      },
+      {
+        "source": "get-/accounts/{id}-200",
+        "target": "p_user",
+        "label": "USER"
+      },
+      {
+        "source": "p:[\"getAccount\", \"path\", \"id\"]",
+        "target": "get-/accounts/{id}-200",
+        "label": "path:id"
+      },
+      {
+        "source": "get-/accounts/{id}-200",
+        "target": "p:[\"getAccount\", \"path\", \"id\"]",
+        "label": "preserva recurso"
+      }
+    ]
+  },
+  "states": {
+    "template": {
+      "p_user": [],
+      "p:[\"getAccount\", \"path\", \"id\"]": []
+    },
+    "M0": {
+      "p_user": [
+        {
+          "color": "USER",
+          "value": "alice"
+        }
+      ],
+      "p:[\"getAccount\", \"path\", \"id\"]": []
+    },
+    "M1": {
+      "p_user": [
+        {
+          "color": "USER",
+          "value": "alice"
+        }
+      ],
+      "p:[\"getAccount\", \"path\", \"id\"]": [
+        {
+          "color": "RESOURCE",
+          "value": [
+            "alice",
+            [
+              "int",
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "queries": [
+    {
+      "trace": "legitimo",
+      "index_in_trace": 2,
+      "method": "GET",
+      "path": "/accounts/6",
+      "http_status": 200,
+      "activity": "get-/accounts/{id}-200",
+      "required_place": "p:[\"getAccount\", \"path\", \"id\"]",
+      "required_token": {
+        "color": "RESOURCE",
+        "value": [
+          "alice",
+          [
+            "int",
+            6
+          ]
+        ]
+      },
+      "before": {
+        "p_user": [
+          {
+            "color": "USER",
+            "value": "alice"
+          }
+        ],
+        "p:[\"getAccount\", \"path\", \"id\"]": [
+          {
+            "color": "RESOURCE",
+            "value": [
+              "alice",
+              [
+                "int",
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "after": {
+        "p_user": [
+          {
+            "color": "USER",
+            "value": "alice"
+          }
+        ],
+        "p:[\"getAccount\", \"path\", \"id\"]": [
+          {
+            "color": "RESOURCE",
+            "value": [
+              "alice",
+              [
+                "int",
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "enabled": true,
+      "fired": true,
+      "status": "fired",
+      "divergence": null,
+      "bola_alert": false
+    },
+    {
+      "trace": "bola-id-alheio",
+      "index_in_trace": 2,
+      "method": "GET",
+      "path": "/accounts/9",
+      "http_status": 200,
+      "activity": "get-/accounts/{id}-200",
+      "required_place": "p:[\"getAccount\", \"path\", \"id\"]",
+      "required_token": {
+        "color": "RESOURCE",
+        "value": [
+          "alice",
+          [
+            "int",
+            9
+          ]
+        ]
+      },
+      "before": {
+        "p_user": [
+          {
+            "color": "USER",
+            "value": "alice"
+          }
+        ],
+        "p:[\"getAccount\", \"path\", \"id\"]": [
+          {
+            "color": "RESOURCE",
+            "value": [
+              "alice",
+              [
+                "int",
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "after": {
+        "p_user": [
+          {
+            "color": "USER",
+            "value": "alice"
+          }
+        ],
+        "p:[\"getAccount\", \"path\", \"id\"]": [
+          {
+            "color": "RESOURCE",
+            "value": [
+              "alice",
+              [
+                "int",
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "enabled": false,
+      "fired": false,
+      "status": "divergent",
+      "divergence": {
+        "kind": "DIVERGENCIA_FLUXO_DADOS",
+        "trace_id": "bola-id-alheio",
+        "event_index": 1,
+        "activity": "get-/accounts/{id}-200",
+        "message": "p:[\"getAccount\", \"path\", \"id\"]: observado=RESOURCE:('alice', ('int', 9)); recursos permitidos para alice=[\"RESOURCE:('alice', ('int', 6))\"]."
+      },
+      "bola_alert": true
+    }
+  ],
+  "trace": "legitimo",
+  "event": {
+    "index_in_trace": 1,
+    "activity": "post-/login-200",
+    "status": "fired"
+  },
+  "backend": "snakes",
+  "profile": "strict",
+  "producer": {
+    "openapi_expression": "$response.body#/authentication/id",
+    "observed_id": 6,
+    "cpn_tools_inscription": "(u,6)",
+    "cpn_tools_representation": "instantiated"
+  }
+}

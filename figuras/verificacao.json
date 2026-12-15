@@ -1,0 +1,105 @@
+{
+  "implementation_revision": "77458ebba3a14a8b2f116af2320659f04aee8f61",
+  "python": "3.12.3",
+  "snakes": "0.9.33",
+  "cpn_tools": "2.3.5 Linux, Net > Print",
+  "ghostscript": "10.02.1",
+  "poppler": "pdftocairo version 24.02.0",
+  "input_sha256": {
+    "cpn_bola.py": "786ced6ff7ccf016ab941dd09797e0838df92b49997957514a9017c1d2ca7b8b",
+    "cpn_detection.py": "acfcc88251b0c59d3caf4e80f1efc32aa109b4a1b2d1dc997a342fa55de6f5d6",
+    "cpn_export.py": "4e3a215f7c9ceed2b96e93fa7da4ab7311156374f75bafada3440bbcdc0f1346",
+    "cpn_incremental.py": "5547950dacc2a0319b80579ef2db1f29897ace53f38efa92058d93ee75d32aeb",
+    "cpn_logs.py": "7fc9080946e8e4b2bc32eeed5e1ead6ab5fe74a796e107ae21798de57841e6ea",
+    "cpn_openapi.py": "16addc62f3810a228d47b89ec955da6e232f17485bf2870ad2f9047ce0c90298",
+    "cpn_snakes.py": "be8e2a98de5d7aa8297d63f1633f5268ea9e61b72793f575178fe616b5032690",
+    "examples/contas.openapi.json": "a9f73b036a5140774833506f7f9f8b179f3c1dc96406a0e8f0a33806218104f0",
+    "examples/contas.logs.json": "dc939d0cbe8759d5a15246f275104a73c3402fa18c854bd63c65ec988aaad81c",
+    "redes/contas/rede.json": "1473febe16db2faace7ad045ef14140ca0988f51190a5e459749528ef795c85a",
+    "figuras/cpn_tools/contas.cpn": "c4671657e9b6067260879ea8dd2c5ecbae28a8b320ead20146daa006916c00dc",
+    "figuras/figuras_overleaf.tex": "e3b52cb5301200479047ff165281017b29bb75bf5c63b47f8c461e48fe4919a7",
+    "scripts/gerar_figuras_cpn.py": "22761c895411aaa53acdfe4e5dcc37b3418fd66feca8224635dea232932ca877"
+  },
+  "template_matches_archived_json": true,
+  "session_markings_match_native_snakes": true,
+  "M1_matches_offline_first_step": true,
+  "queries_verified": 2,
+  "producer": {
+    "openapi_expression": "$response.body#/authentication/id",
+    "observed_id": 6,
+    "cpn_tools_inscription": "(u,6)",
+    "cpn_tools_representation": "instantiated"
+  },
+  "figures": {
+    "cpn_gerada": {
+      "states": [
+        "template"
+      ],
+      "arcs_per_panel": 7,
+      "places_per_panel": 2,
+      "transitions_per_panel": 2,
+      "printed_arrow_endpoints_checked": true,
+      "native_page_and_printed_text_checked": true,
+      "vector_pdf": true,
+      "a4_preview_width_mm": 150,
+      "a4_preview_height_mm": 77.3,
+      "png_dimensions_300dpi": [
+        2492,
+        1284
+      ]
+    },
+    "cpn_antes_depois": {
+      "states": [
+        "M0",
+        "M1"
+      ],
+      "arcs_per_panel": 7,
+      "places_per_panel": 2,
+      "transitions_per_panel": 2,
+      "printed_arrow_endpoints_checked": true,
+      "native_page_and_printed_text_checked": true,
+      "vector_pdf": true,
+      "a4_preview_width_mm": 150,
+      "a4_preview_height_mm": 164.5,
+      "png_dimensions_300dpi": [
+        2492,
+        2734
+      ]
+    },
+    "cpn_divergencia": {
+      "states": [
+        "M1"
+      ],
+      "arcs_per_panel": 7,
+      "places_per_panel": 2,
+      "transitions_per_panel": 2,
+      "printed_arrow_endpoints_checked": true,
+      "native_page_and_printed_text_checked": true,
+      "vector_pdf": true,
+      "a4_preview_width_mm": 150,
+      "a4_preview_height_mm": 99.1,
+      "png_dimensions_300dpi": [
+        2492,
+        1646
+      ]
+    }
+  },
+  "output_sha256": {
+    "marcacoes.json": "51ed222724a35f391b3030d0b500419f3f1839a35c0842117f949f93335e0d9d",
+    "cpn_tools/cpn_gerada.cpn": "c1278c561fc4707df41053f687188cecfa551465971e5365ee2ec03e36c88d6c",
+    "cpn_tools/cpn_gerada.eps": "08c4ace873ebb575e15e353d05d0281dda6fcccce333e08a48938f5f4723d7c6",
+    "cpn_gerada.pdf": "3ba981a15fce4b474b06a7bffba79a3988826cd95ea74b4bb3ff68c3758ff8f9",
+    "cpn_gerada.svg": "4a7b52a64ae4f5cdbe5d90d21bd2fb3d5ee4945c43d7317852db0565f2774fac",
+    "cpn_gerada.png": "098a101e19665aa38332992ad17cbd3a49a14c5f3361971b6652d0e5003cb21b",
+    "cpn_tools/cpn_antes_depois.cpn": "b64c8b53af22eb35d0c450137d47db810065e502ed36d22aecf4735b3c5ff4e6",
+    "cpn_tools/cpn_antes_depois.eps": "b4990c273b0239fd219adfc2e5e04cbcfba5a805d5b93e3b039f36de48bd8785",
+    "cpn_antes_depois.pdf": "4b39bd611efd8e8f3245a57426a5c1a5f26cf5bb9b4a93c3bf64a19eb9a74c81",
+    "cpn_antes_depois.svg": "7cfbe978085270d2a8dfc7d9e0e62fc910fd4a5ffe36ab03fc5ba9be1e88a8f4",
+    "cpn_antes_depois.png": "c129a577a9915aea93f59b4664110e482cf29c58cd467db8dd1ba0ec74345116",
+    "cpn_tools/cpn_divergencia.cpn": "a315873de7f528af95865ef55bdf5fc984ebfb2df058d6101ac7b4573acca398",
+    "cpn_tools/cpn_divergencia.eps": "4b9bd33e0406be9b9e0615028b9872a5098e16d60328138b07c7483819ca0b2c",
+    "cpn_divergencia.pdf": "2dd1af70ec6f28a99f9841857f5815ec12e1ec718bb13f968a68fbafa9f1c446",
+    "cpn_divergencia.svg": "3405180e08a2bfd8534e2a08232a673f5952e4a1209f878cc42171864f89bd24",
+    "cpn_divergencia.png": "a59c8dcd0cd84693ef73ef723fc72d9f8094dc5f07ffc9d102a374940a8cf203"
+  }
+}
